@@ -1,0 +1,2217 @@
+{
+ "id": "mat",
+ "nome": "Matemática",
+ "curto": "Matemática",
+ "docente": "Maria de Fátima Pina",
+ "cor": "#5e5a52",
+ "exames": [
+  {
+   "fase": "1.ª fase (frequência)",
+   "data": "2027-01-21",
+   "peso": "60% da nota",
+   "principal": true
+  },
+  {
+   "fase": "2.ª fase / melhoria",
+   "data": "2027-01-25",
+   "peso": "100% da nota"
+  }
+ ],
+ "formato": "Vais por frequência. Frequência de 1h15 a 1h30, exame de 2h com o mesmo enunciado e um grupo extra. Sempre 8 valores de escolha múltipla e 12 de resposta aberta. Sem calculadora, com formulário. A matriz da frequência é tudo o que foi dado depois das matrizes.",
+ "dicas": [
+  "A professora nunca foge do que faz em aula: resolve <b>todos</b> os exercícios das fichas e dos «Parte aula», e depois repete-os com números diferentes.",
+  "Nos ficheiros «Parte aula…», o olho desenhado e a sigla <b>VIP</b> marcam o que é importante.",
+  "Não sai a definição de derivada; sai a relação entre continuidade e diferenciabilidade.",
+  "Taylor: a fórmula vem no enunciado. MacLaurin é Taylor com a = 0.",
+  "Áreas: desenha sempre as curvas e encontra as interseções primeiro."
+ ],
+ "leiturasTodas": [
+  {
+   "t": "Formulário de derivadas (permitido na prova)",
+   "u": "https://drive.google.com/file/d/1px_NUxf8eqOvR-tM3vNi7prbw94KZ29L/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Formulário de primitivas (permitido na prova)",
+   "u": "https://drive.google.com/file/d/1Z7ERLEY937l1uCw-Qb5Nu3secsdkCcze/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Propriedades do integral definido",
+   "u": "https://drive.google.com/file/d/1w5cLfe6QXgIuh2kRag_wKehvBKHBS5YZ/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Matriz para o teste final (as tuas notas)",
+   "u": "https://docs.google.com/document/d/1nJQoyFV_-JVd8U2mTrYDvfHm8tG6HjNl0ndrX0pSnDQ/edit",
+   "tipo": "obrigatório"
+  }
+ ],
+ "slidesTodos": [
+  {
+   "t": "8 – Cálculo diferencial em IR (teoria)",
+   "u": "https://drive.google.com/file/d/1I88vQhVGXnbGsN5wM83NsXgEDg4gh59f/view"
+  },
+  {
+   "t": "9 – Cálculo integral em IR e aplicações (teoria)",
+   "u": "https://drive.google.com/file/d/1QmzYnnLIdz-7RZaW8_PqHFQYlSF3XYnw/view"
+  },
+  {
+   "t": "Parte aula 6 nov (VIP)",
+   "u": "https://drive.google.com/file/d/15ksatwAoeBkJIdr4BTAVJNbyEqgDyZlu/view"
+  },
+  {
+   "t": "Parte aula 13 nov (VIP)",
+   "u": "https://drive.google.com/file/d/1nzSZdUxb-Q-FJSrPF5rcTeCXh5eJ2h0z/view"
+  },
+  {
+   "t": "Parte aula 4 dez (VIP)",
+   "u": "https://drive.google.com/file/d/1xddRks5Eg7jXMi-z-p07RwuUqjFC4CrU/view"
+  },
+  {
+   "t": "Parte aula 11 dez (VIP)",
+   "u": "https://drive.google.com/file/d/1hyQt_sx8A8A73-vco-cXoe4jHJK4Phql/view"
+  },
+  {
+   "t": "Parte aula 11 dez – continuação (VIP)",
+   "u": "https://drive.google.com/file/d/1Wby3dkdX3XHlpZsJpsBoRyQ6Hxf4k8XD/view"
+  },
+  {
+   "t": "Parte aula 18 dez (VIP)",
+   "u": "https://drive.google.com/file/d/1_WWimB3BuKzaBj-sF4HeSPHPDXetzXIK/view"
+  }
+ ],
+ "fichas": [
+  {
+   "t": "Exercícios – Cálculo diferencial em IR",
+   "u": "https://drive.google.com/file/d/1d4FZVFMdEiOXDXl0Ii9eBJ0pCqLu6Xqk/view"
+  },
+  {
+   "t": "Exercícios – Técnicas de primitivação",
+   "u": "https://drive.google.com/file/d/1NfAeLholU9fV7wZ4lBvjMsb4d6CZquCR/view"
+  },
+  {
+   "t": "Exercícios – Cálculo integral e aplicações",
+   "u": "https://drive.google.com/file/d/1s3LwA3miOfO_yyJIWAV7R1RI0VH_CmUJ/view"
+  },
+  {
+   "t": "Trabalho Autónomo 3",
+   "u": "https://drive.google.com/file/d/1rlsAeeY_i9PPjYGZWgLTfLUBhLB2za63/view"
+  }
+ ],
+ "temas": [
+  {
+   "id": "m1",
+   "titulo": "Domínio de funções",
+   "aula": "Cálculo diferencial",
+   "min": 40,
+   "guia": "<p>O domínio é o conjunto de valores de $x$ para os quais todas as partes da expressão estão definidas. Escreve as condições, resolve cada uma e faz a <b>interseção</b>.</p>\n<table><tr><th>Aparece</th><th>Condição</th></tr>\n<tr><td>$\\dfrac{A}{B}$</td><td>$B\\neq 0$</td></tr>\n<tr><td>$\\sqrt{A}$ (índice par)</td><td>$A\\ge 0$</td></tr>\n<tr><td>$\\sqrt[5]{A}$, $\\sqrt[3]{A}$ (índice ímpar)</td><td>nenhuma</td></tr>\n<tr><td>$\\ln(A)$</td><td>$A>0$</td></tr>\n<tr><td>$\\arcsin(A)$, $\\arccos(A)$</td><td>$-1\\le A\\le 1$</td></tr>\n<tr><td>$e^{A}$, $\\sin A$, $\\cos A$, $\\arctan A$</td><td>nenhuma (para além de $A$ existir)</td></tr></table>\n<p><b>Armadilhas da professora:</b> denominadores que nunca se anulam ($x^2+9$, $e^{x-1}$) e raízes de índice ímpar ($\\sqrt[5]{2x-e^x}$) <b>não restringem nada</b>. No TA3 e na frequência de 2026, a única condição útil era a do arccos.</p>\n<p>Exemplo: $h(x)=\\dfrac{\\arccos(3x-2)}{x^2+9}+\\dfrac{e^{\\sin(3x^3+5)}}{\\pi}-\\sqrt[5]{2x-e^x}$ → $-1\\le 3x-2\\le 1 \\Leftrightarrow \\tfrac13\\le x\\le 1$. Domínio: $\\left[\\tfrac13,1\\right]$.</p><!--aula--><h4>Da «Parte aula» de 13 nov (o que a professora marcou com o olho)</h4>\n<ul><li>Num denominador, $\\sqrt{f}$ de <b>índice par</b> exige $f>0$ (basta isso, já garante $\\neq0$).</li><li>Num denominador, $\\sqrt{f}+c$ com índice par exige $f\\ge0$ <b>e</b> $\\sqrt{f}+c\\neq0$.</li><li>Num denominador, $\\sqrt[n]{f}$ de <b>índice ímpar</b> só exige $f\\neq0$.</li><li>Notação: $\\arccos=\\cos^{-1}$, $\\arcsin=\\sin^{-1}$.</li><li>Num enquadramento $-1\\le 3x+8\\le1$ o objetivo é «isolar o $x$ no meio»: subtrai-se 8 aos três membros e divide-se por 3.</li><li>Atenção ao sinal: ao dividir uma inequação por um número <b>negativo</b>, o sentido inverte-se ($-2x>-1 \\Leftrightarrow x<\\tfrac12$).</li><li>O resultado escreve-se com intervalos e «exceto»: $[-5,\\tfrac12[\\setminus\\{-2\\}$ ou, equivalentemente, $[-5,-2[\\,\\cup\\,]-2,\\tfrac12[$.</li></ul>",
+   "conceitos": [
+    [
+     "Domínio",
+     "Conjunto de valores de x onde a expressão está definida."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "m1a",
+     "tipo": "mc",
+     "enunciado": "Qual o domínio de $f(x)=\\ln(x-2)+\\sqrt{6-x}$?",
+     "opcoes": [
+      "$]2,6]$",
+      "$[2,6]$",
+      "$]2,6[$",
+      "$]-\\infty,6]$"
+     ],
+     "correta": 0,
+     "explicacao": "$x-2>0 \\Rightarrow x>2$ e $6-x\\ge0 \\Rightarrow x\\le 6$. Interseção: $]2,6]$."
+    },
+    {
+     "id": "m1b",
+     "tipo": "mc",
+     "enunciado": "Qual o domínio de $f(x)=\\arcsin(2x-1)$?",
+     "opcoes": [
+      "$[-1,1]$",
+      "$[0,1]$",
+      "$[-\\tfrac12,\\tfrac12]$",
+      "$\\mathbb{R}$"
+     ],
+     "correta": 1,
+     "explicacao": "$-1\\le 2x-1\\le 1 \\Leftrightarrow 0\\le 2x\\le 2 \\Leftrightarrow 0\\le x\\le 1$."
+    },
+    {
+     "id": "m1c",
+     "tipo": "mc",
+     "enunciado": "Qual o domínio de $f(x)=\\dfrac{\\arccos(x/2)}{e^x-1}$?",
+     "opcoes": [
+      "$[-2,2]$",
+      "$[-2,0[\\,\\cup\\,]0,2]$",
+      "$]0,2]$",
+      "$\\mathbb{R}\\setminus\\{0\\}$"
+     ],
+     "correta": 1,
+     "explicacao": "$-1\\le x/2\\le1 \\Leftrightarrow -2\\le x\\le 2$ e $e^x-1\\ne0 \\Leftrightarrow x\\ne0$."
+    },
+    {
+     "id": "m1d",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Determine o domínio de $h(x)=\\dfrac{\\sqrt{x+3}}{x-1}+\\ln(5-x)$.",
+     "criterios": [
+      "$x+3\\ge0$",
+      "$x-1\\ne0$",
+      "$5-x>0$",
+      "Interseção correta: $[-3,1[\\cup]1,5[$"
+     ],
+     "modelo": "<p>Condições: $x+3\\ge0\\Leftrightarrow x\\ge-3$; $x-1\\neq0\\Leftrightarrow x\\ne1$; $5-x>0\\Leftrightarrow x<5$.</p><p>$D_h=[-3,1[\\,\\cup\\,]1,5[$.</p>"
+    },
+    {
+     "id": "m1e",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Determine o domínio de $g(x)=\\dfrac{\\arccos(2x+1)}{x^2+4}-\\sqrt[3]{x-e^x}+\\ln(x+1)$.",
+     "criterios": [
+      "Denominador nunca se anula",
+      "Raiz cúbica sem condição",
+      "$-1\\le 2x+1\\le 1$",
+      "$x+1>0$",
+      "Interseção: $]-1,0]$"
+     ],
+     "modelo": "<p>$x^2+4>0$ sempre; a raiz cúbica não impõe condição. Resta: $-1\\le2x+1\\le1\\Leftrightarrow -1\\le x\\le 0$ e $x+1>0\\Leftrightarrow x>-1$.</p><p>$D_g=]-1,0]$.</p>"
+    },
+    {
+     "id": "f5",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "<b>Ficha da professora, ex. 5.</b> Determine analiticamente o domínio de $g(x)=\\dfrac{x+3}{\\sqrt{x-2}}-\\ln(-x+5)+e^{x^2-9}$.",
+     "criterios": [
+      "$x-2>0$ (raiz no denominador)",
+      "$-x+5>0$",
+      "Exponencial sem condição",
+      "$D=]2,5[$"
+     ],
+     "modelo": "<p>$x-2>0\\Leftrightarrow x>2$ (a raiz está no denominador, não pode ser 0); $-x+5>0\\Leftrightarrow x<5$. $D_g=]2,5[$.</p>"
+    },
+    {
+     "id": "f6",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "<b>Ficha da professora, ex. 6.</b> Determine o domínio de $g(x)=\\log_5(5x-4)+\\dfrac{x\\sqrt{9-3x}}{x^2-4x+3}-3$.",
+     "criterios": [
+      "$5x-4>0\\Rightarrow x>\\frac45$",
+      "$9-3x\\ge0\\Rightarrow x\\le3$",
+      "$x^2-4x+3\\ne0\\Rightarrow x\\ne1,\\ x\\ne3$",
+      "$D=]\\frac45,1[\\cup]1,3[$"
+     ],
+     "modelo": "<p>$x>\\frac45$; $x\\le3$; $x^2-4x+3=(x-1)(x-3)\\ne0\\Rightarrow x\\ne1$ e $x\\ne3$.</p><p>$D_g=\\left]\\frac45,1\\right[\\cup\\,]1,3[$.</p>"
+    },
+    {
+     "id": "f7",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "<b>Ficha da professora, ex. 7.</b> Determine o domínio de $g(x)=\\dfrac{x(x-3)}{x^2-2x+1}-\\sqrt{9x-27}\\,\\log_7x$.",
+     "criterios": [
+      "$(x-1)^2\\ne0\\Rightarrow x\\ne1$",
+      "$9x-27\\ge0\\Rightarrow x\\ge3$",
+      "$x>0$",
+      "$D=[3,+\\infty[$"
+     ],
+     "modelo": "<p>$x^2-2x+1=(x-1)^2\\ne0\\Rightarrow x\\ne1$; $9x-27\\ge0\\Rightarrow x\\ge3$; $x>0$. $D_g=[3,+\\infty[$.</p>"
+    },
+    {
+     "id": "f8",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "<b>Ficha da professora, ex. 8.</b> Determine o domínio de $f(x)=\\log_7(1-2x)-\\dfrac{e^{3x}}{2+x}+\\sqrt{x+5}$.",
+     "criterios": [
+      "$1-2x>0\\Rightarrow x<\\frac12$",
+      "$x\\ne-2$",
+      "$x\\ge-5$",
+      "$D=[-5,-2[\\cup]-2,\\frac12[$"
+     ],
+     "modelo": "<p>$x<\\frac12$; $x\\ne-2$; $x\\ge-5$. $D_f=[-5,-2[\\,\\cup\\,]-2,\\tfrac12[$.</p>"
+    },
+    {
+     "id": "f9",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "<b>Ficha da professora, ex. 9.</b> Determine o domínio de $f(x)=\\dfrac{\\arccos(3x+8)}{3\\pi}+\\dfrac{e^{\\sin(2x^3+5)}}{\\sqrt[3]{1354}}-\\sqrt[5]{2x-6}$.",
+     "criterios": [
+      "Denominadores constantes não nulos",
+      "Raiz de índice 5 sem condição",
+      "$-1\\le3x+8\\le1$",
+      "$D=[-3,-\\frac73]$"
+     ],
+     "modelo": "<p>Os denominadores são constantes diferentes de zero e a raiz de índice 5 não impõe condição. Fica $-1\\le3x+8\\le1\\Leftrightarrow-9\\le3x\\le-7\\Leftrightarrow-3\\le x\\le-\\frac73$.</p><p>$D_f=\\left[-3,-\\frac73\\right]$.</p>"
+    },
+    {
+     "id": "ma13a",
+     "tipo": "mc",
+     "enunciado": "Determine o domínio de $f(x)=\\dfrac{\\arccos(3x+8)}{3\\pi}+\\dfrac{e^{\\sin(4x^2-4\\pi x)}}{\\sqrt[3]{1257}}$.",
+     "opcoes": [
+      "$\\left[-3,-\\tfrac73\\right]$",
+      "$\\left]-3,-\\tfrac73\\right[$",
+      "$[-1,1]$",
+      "$\\mathbb{R}$"
+     ],
+     "correta": 0,
+     "explicacao": "Só o $\\arccos$ impõe condição: $-1\\le3x+8\\le1\\Leftrightarrow-9\\le3x\\le-7\\Leftrightarrow-3\\le x\\le-\\tfrac73$. O denominador $\\sqrt[3]{1257}$ é uma constante não nula."
+    },
+    {
+     "id": "ma13b",
+     "tipo": "mc",
+     "enunciado": "Determine o domínio de $f(x)=\\log_7(1-2x)-\\dfrac{e^{3x}}{2+x}+\\sqrt{x+5}$.",
+     "opcoes": [
+      "$[-5,\\tfrac12[\\setminus\\{-2\\}$",
+      "$]-5,\\tfrac12]$",
+      "$]-\\infty,\\tfrac12[$",
+      "$[-5,+\\infty[\\setminus\\{-2\\}$"
+     ],
+     "correta": 0,
+     "explicacao": "$1-2x>0\\Leftrightarrow x<\\tfrac12$; $2+x\\ne0\\Leftrightarrow x\\ne-2$; $x+5\\ge0\\Leftrightarrow x\\ge-5$. Interseção: $[-5,\\tfrac12[\\setminus\\{-2\\}$."
+    },
+    {
+     "id": "ma13c",
+     "tipo": "mc",
+     "enunciado": "Determine o domínio de $g(x)=\\log_5(5x-4)+\\dfrac{x\\sqrt[4]{9-3x}}{x^2-4x+3}-3$.",
+     "opcoes": [
+      "$]\\tfrac45,3[\\setminus\\{1\\}$",
+      "$]\\tfrac45,3]$",
+      "$]\\tfrac45,3]\\setminus\\{1\\}$",
+      "$[\\tfrac45,3[$"
+     ],
+     "correta": 0,
+     "explicacao": "$5x-4>0\\Rightarrow x>\\tfrac45$; $9-3x\\ge0\\Rightarrow x\\le3$; $x^2-4x+3\\ne0\\Rightarrow x\\ne1\\wedge x\\ne3$. O 3 sai por anular o denominador: $]\\tfrac45,3[\\setminus\\{1\\}$."
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "titulo": "Limites e continuidade",
+   "aula": "Cálculo diferencial",
+   "min": 50,
+   "guia": "<h4>Limites</h4><ul><li>Substitui primeiro. Se der número, é o limite.</li><li>Indeterminações $\\frac00$, $\\frac\\infty\\infty$: fatoriza, multiplica pelo conjugado ou usa a <b>regra de Cauchy</b>.</li><li>Quociente de polinómios no infinito: comanda o termo de maior grau.</li></ul>\n<h4>Continuidade num ponto $a$</h4><p>$f$ é contínua em $a$ se $\\displaystyle\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)=f(a)$.</p>\n<p>Em funções definidas por ramos com parâmetro $k$: calcula os dois limites laterais e $f(a)$, iguala e resolve em $k$.</p>\n<p>Ex. (frequência 2026): $f(x)=\\ln\\frac{x+k}{7}+x^2e^x$ ($x\\ge0$), $2x+\\sqrt{-x}$ ($x<0$). À esquerda o limite é $0$; $f(0)=\\ln\\frac k7$. Logo $\\ln\\frac k7=0\\Leftrightarrow k=7$.</p>\n<p><b>Atenção:</b> diferenciável ⇒ contínua, mas contínua ⇏ diferenciável (ex.: $|x|$ em $0$).</p><!--aula--><h4>Da «Parte aula» de 6 e 13 nov</h4>\n<table><tr><th>Valores a saber</th><th>Regras com infinito</th></tr><tr><td>$e^0=1$, $e^1=e$, $e^{+\\infty}=+\\infty$, $e^{-\\infty}=0$<br>$\\ln 1=0$, $\\ln e=1$, $\\ln(+\\infty)=+\\infty$, $\\ln(0^+)=-\\infty$<br>$a^0=1$ ($a\\ne0$), $a^{-p}=\\dfrac1{a^p}$, $e^{-1}=\\dfrac1e$</td><td>$\\pm\\infty\\pm c=\\pm\\infty$; $\\dfrac{a}{\\pm\\infty}=0$; $\\dfrac{0}{\\pm\\infty}=0$<br>$c\\times(+\\infty)=+\\infty$ se $c>0$, $-\\infty$ se $c<0$<br>$c\\times(-\\infty)=-\\infty$ se $c>0$, $+\\infty$ se $c<0$</td></tr></table>\n<p><b>Indeterminações:</b> $\\tfrac00$, $\\infty-\\infty$, $0\\times\\infty$, $\\tfrac\\infty\\infty$, … <b>$\\dfrac{a}{0}$</b> com $a\\ne0$ não é indeterminação mas é preciso o sinal: $\\dfrac{a}{0^+}=+\\infty$ se $a>0$ e $-\\infty$ se $a<0$; $\\dfrac{a}{0^-}=-\\infty$ se $a>0$ e $+\\infty$ se $a<0$. Sem sinal, $\\tfrac a0$ não está definido (N.D.).</p>\n<p><b>Truque da professora para o sinal do zero:</b> se $x\\to2^-$, pensa em $x=1{,}999\\ldots$; então $x-2\\to0^-$ mas $2-x\\to0^+$ (o ⚠ do caderno é exatamente este troca de sinal).</p>\n<p><b>Continuidade num ponto:</b> $f$ é contínua em $x=a$ se $\\displaystyle\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)=f(a)$. Numa função definida por ramos, cada limite lateral usa o ramo desse lado, e $f(a)$ usa o ramo que inclui o $a$ (o do «$\\ge$»).</p><!--aula4-->",
+   "conceitos": [
+    [
+     "Continuidade",
+     "Limites laterais iguais ao valor da função no ponto."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "m2a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to2}\\frac{x^2-4}{x-2}$.",
+     "resposta": 4,
+     "tol": 0.001,
+     "explicacao": "$\\frac{(x-2)(x+2)}{x-2}=x+2\\to4$."
+    },
+    {
+     "id": "m2b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to0}\\frac{\\sqrt{x+9}-3}{x}$ (dá a resposta em decimal).",
+     "resposta": 0.16667,
+     "tol": 0.002,
+     "explicacao": "Multiplica pelo conjugado: $\\frac{x}{x(\\sqrt{x+9}+3)}=\\frac1{\\sqrt{x+9}+3}\\to\\frac16\\approx0{,}1667$."
+    },
+    {
+     "id": "m2c",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to+\\infty}\\frac{3x^2+1}{x^2-5x}$.",
+     "resposta": 3,
+     "tol": 0.001,
+     "explicacao": "Comandam os termos de grau 2: $\\frac{3x^2}{x^2}=3$."
+    },
+    {
+     "id": "m2d",
+     "tipo": "mc",
+     "enunciado": "Seja $f(x)=x^2+k$ se $x<1$ e $f(x)=3x-1$ se $x\\ge1$. Para que valor de $k$ é $f$ contínua em $x=1$?",
+     "opcoes": [
+      "$k=0$",
+      "$k=1$",
+      "$k=2$",
+      "$k=-1$"
+     ],
+     "correta": 1,
+     "explicacao": "À esquerda: $1+k$. À direita e $f(1)$: $2$. Então $1+k=2\\Leftrightarrow k=1$."
+    },
+    {
+     "id": "m2e",
+     "tipo": "mc",
+     "enunciado": "Seja $f(x)=\\ln\\!\\left(\\frac{x+k}{7}\\right)+x^2e^x$ se $x\\ge0$ e $f(x)=2x+\\sqrt{-x}$ se $x<0$, com $k>0$. Para que $k$ é $f$ contínua em $0$?",
+     "opcoes": [
+      "$-3$",
+      "$7$",
+      "$6$",
+      "$-4$"
+     ],
+     "correta": 1,
+     "explicacao": "Limite à esquerda $=0$; $f(0)=\\ln\\frac k7$. $\\ln\\frac k7=0\\Leftrightarrow k=7$."
+    },
+    {
+     "id": "m2f",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Estude a continuidade em $x=0$ de $f(x)=\\dfrac{e^x-1}{x}$ se $x\\ne0$ e $f(0)=1$.",
+     "criterios": [
+      "Calcular $\\lim_{x\\to0}\\frac{e^x-1}{x}$",
+      "Indeterminação 0/0 e Cauchy (ou limite notável): $=1$",
+      "Comparar com $f(0)=1$",
+      "Concluir: contínua"
+     ],
+     "modelo": "<p>$\\lim_{x\\to0}\\frac{e^x-1}{x}$ é $\\frac00$. Pela regra de Cauchy: $\\lim\\frac{e^x}{1}=1$. Como $f(0)=1$, o limite é igual ao valor da função: $f$ é <b>contínua</b> em $x=0$.</p>"
+    },
+    {
+     "id": "f1",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "<b>Ficha da professora, ex. 1.</b> Seja $h(x)=-\\ln(2-x)+2x$ se $x<1$ e $h(x)=e^{1-x}+\\frac1x$ se $x\\ge1$. (a) Calcule $h(0)$, $h(2)$ e $h(1)$. (b) Calcule $\\lim_{x\\to+\\infty}h(x)$ e $\\lim_{x\\to-\\infty}h(x)$. (c) Estude a continuidade de $h$ em $x=1$.",
+     "criterios": [
+      "$h(0)=-\\ln2$; $h(2)=e^{-1}+\\frac12$; $h(1)=2$",
+      "$\\lim_{+\\infty}h=0$",
+      "$\\lim_{-\\infty}h=-\\infty$",
+      "Limites laterais em 1 iguais a 2 = h(1): contínua"
+     ],
+     "modelo": "<p>(a) $h(0)=-\\ln2+0=-\\ln 2$; $h(2)=e^{-1}+\\frac12$; $h(1)=e^0+1=2$.</p><p>(b) $\\lim_{x\\to+\\infty}(e^{1-x}+\\frac1x)=0+0=0$. $\\lim_{x\\to-\\infty}(-\\ln(2-x)+2x)=-\\infty$, porque $2x$ domina o logaritmo.</p><p>(c) $\\lim_{x\\to1^-}h(x)=-\\ln1+2=2$ e $\\lim_{x\\to1^+}h(x)=2=h(1)$: $h$ é contínua em $x=1$.</p>"
+    },
+    {
+     "id": "f2a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "<b>Ficha da professora, ex. 2(a).</b> $f(x)=\\dfrac{10+\\ln(1-3x)}{e^x+1}$ se $x\\ne0$ e $f(0)=k$. Qual o valor de $k$ para $f$ ser contínua em $0$?",
+     "resposta": 5,
+     "tol": 0.001,
+     "explicacao": "$\\lim_{x\\to0}\\frac{10+\\ln1}{1+1}=\\frac{10}{2}=5$, logo $k=5$."
+    },
+    {
+     "id": "f2b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "<b>Ficha da professora, ex. 2(b).</b> $f(x)=\\frac x2+\\ln(e-x)$ se $x\\le0$ e $f(x)=2k-e^{-1/x}-2^{x-1}$ se $x>0$. Qual o valor de $k$ (em decimal) para $f$ ser contínua em $0$?",
+     "resposta": 0.75,
+     "tol": 0.001,
+     "explicacao": "$f(0)=0+\\ln e=1$. À direita: $-1/x\\to-\\infty$, $e^{-1/x}\\to0$ e $2^{-1}=\\frac12$, logo o limite é $2k-\\frac12$. $2k-\\frac12=1\\Leftrightarrow k=\\frac34$."
+    },
+    {
+     "id": "f3",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "<b>Ficha da professora, ex. 3.</b> Seja $h(x)=k+2e^x+e^{1/x}$ se $x<0$ e $h(x)=1+x-\\ln(1+x)$ se $x\\ge0$. (a) Calcule $h(0)$ e $\\lim_{x\\to-\\infty}h(x)$. (b) Determine $k$ de modo que $h$ seja contínua em $x=0$.",
+     "criterios": [
+      "$h(0)=1$",
+      "$\\lim_{-\\infty}h=k+1$ (porque $e^{1/x}\\to e^0=1$)",
+      "Limite à esquerda de 0: $k+2$ (porque $e^{1/x}\\to0$)",
+      "$k+2=1\\Rightarrow k=-1$"
+     ],
+     "modelo": "<p>(a) $h(0)=1+0-\\ln1=1$. Quando $x\\to-\\infty$: $2e^x\\to0$ e $\\frac1x\\to0$, logo $e^{1/x}\\to1$: $\\lim h=k+1$.</p><p>(b) Quando $x\\to0^-$, $\\frac1x\\to-\\infty$ e $e^{1/x}\\to0$: o limite é $k+2$. Continuidade: $k+2=1\\Leftrightarrow k=-1$.</p>"
+    },
+    {
+     "id": "f4",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "<b>Ficha da professora, ex. 4.</b> Seja $h(x)=\\frac kx+e^{1/x}$ se $x<-1$ e $h(x)=\\ln(2+x)+2^{-x}$ se $x\\ge-1$. (a) Calcule $h(-1)$ e $\\lim_{x\\to-\\infty}h(x)$. (b) Determine $k$ para $h$ ser contínua em $x=-1$.",
+     "criterios": [
+      "$h(-1)=\\ln1+2=2$",
+      "$\\lim_{-\\infty}h=0+e^0=1$",
+      "Limite à esquerda de $-1$: $-k+e^{-1}$",
+      "$k=e^{-1}-2$"
+     ],
+     "modelo": "<p>(a) $h(-1)=\\ln1+2^{1}=2$. Quando $x\\to-\\infty$: $\\frac kx\\to0$ e $e^{1/x}\\to1$, logo o limite é $1$.</p><p>(b) $\\lim_{x\\to-1^-}h(x)=-k+e^{-1}$. Continuidade: $-k+e^{-1}=2\\Leftrightarrow k=\\frac1e-2$.</p>"
+    },
+    {
+     "id": "ma6a",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to+\\infty}\\left(\\frac{e^{-x}}{x^2+7}+\\frac{\\pi e^{-x+2}}{4}\\right)$.",
+     "opcoes": [
+      "$+\\infty$",
+      "$-\\infty$",
+      "$0$",
+      "não existe"
+     ],
+     "correta": 2,
+     "explicacao": "$e^{-\\infty}=0$, logo $\\tfrac0{+\\infty}+\\tfrac{\\pi\\cdot0}4=0$."
+    },
+    {
+     "id": "ma6b",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to+\\infty}\\left(\\ln(2x-7)+e^{-x+\\pi}\\right)$.",
+     "opcoes": [
+      "$+\\infty$",
+      "$-\\infty$",
+      "$0$",
+      "não existe"
+     ],
+     "correta": 0,
+     "explicacao": "$\\ln(+\\infty)+e^{-\\infty}=+\\infty+0=+\\infty$."
+    },
+    {
+     "id": "ma6c",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to2^-}\\frac{x^2-2x+3x^3}{(x-2)\\pi}$.",
+     "opcoes": [
+      "$+\\infty$",
+      "$-\\infty$",
+      "$0$",
+      "não existe"
+     ],
+     "correta": 1,
+     "explicacao": "Numerador $\\to 4-4+24=24$; denominador $\\to 0^-\\times\\pi=0^-$ (com $x=1{,}999$, $x-2<0$). $\\tfrac{24}{0^-}=-\\infty$."
+    },
+    {
+     "id": "ma6d",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to2^+}\\frac{x+3}{x-2}$.",
+     "opcoes": [
+      "$+\\infty$",
+      "$-\\infty$",
+      "$0$",
+      "não existe"
+     ],
+     "correta": 0,
+     "explicacao": "$\\tfrac{5}{0^+}=+\\infty$."
+    },
+    {
+     "id": "ma6e",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to2^-}\\frac{x+3}{x-2}$.",
+     "opcoes": [
+      "$+\\infty$",
+      "$-\\infty$",
+      "$0$",
+      "não existe"
+     ],
+     "correta": 1,
+     "explicacao": "$\\tfrac{5}{0^-}=-\\infty$."
+    },
+    {
+     "id": "ma6f",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to2^+}\\frac{x+3}{2-x}$.",
+     "opcoes": [
+      "$+\\infty$",
+      "$-\\infty$",
+      "$0$",
+      "não existe"
+     ],
+     "correta": 1,
+     "explicacao": "⚠ Com $x=2{,}1$, $2-x<0$: $\\tfrac{5}{0^-}=-\\infty$."
+    },
+    {
+     "id": "ma6g",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to2^-}\\frac{x+3}{2-x}$.",
+     "opcoes": [
+      "$+\\infty$",
+      "$-\\infty$",
+      "$0$",
+      "não existe"
+     ],
+     "correta": 0,
+     "explicacao": "Com $x=1{,}9$, $2-x>0$: $\\tfrac5{0^+}=+\\infty$."
+    },
+    {
+     "id": "ma13d",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Seja $h(x)=-\\ln(2-x)+2x$ se $x<1$ e $h(x)=e^{1-x}+\\frac1x$ se $x\\ge1$. Calcule $h(0)$ (com 4 casas decimais).",
+     "resposta": -0.6931,
+     "tol": 0.0005,
+     "explicacao": "$h(0)=-\\ln 2+0=-\\ln2\\approx-0{,}6931$."
+    },
+    {
+     "id": "ma13e",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Com a mesma $h$, calcule $h(2)$ (com 4 casas decimais).",
+     "resposta": 0.8679,
+     "tol": 0.0005,
+     "explicacao": "$h(2)=e^{-1}+\\tfrac12=\\tfrac1e+\\tfrac12=\\tfrac{2+e}{2e}\\approx0{,}8679$."
+    },
+    {
+     "id": "ma13f",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Com a mesma $h$, calcule $h(1)$.",
+     "resposta": 2,
+     "tol": 0.001,
+     "explicacao": "$x=1$ usa o ramo $x\\ge1$: $e^{0}+1=2$."
+    },
+    {
+     "id": "ma13g",
+     "tipo": "mc",
+     "enunciado": "Com a mesma $h$, calcule $\\displaystyle\\lim_{x\\to+\\infty}h(x)$ e $\\displaystyle\\lim_{x\\to-\\infty}h(x)$.",
+     "opcoes": [
+      "$0$ e $-\\infty$",
+      "$+\\infty$ e $-\\infty$",
+      "$0$ e $+\\infty$",
+      "$1$ e $-\\infty$"
+     ],
+     "correta": 0,
+     "explicacao": "$+\\infty$: $e^{1-\\infty}+\\tfrac1{+\\infty}=0+0=0$. $-\\infty$: $-\\ln(2+\\infty)+2(-\\infty)=-\\infty-\\infty=-\\infty$."
+    },
+    {
+     "id": "ma13h",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Com a mesma $h$, estude a continuidade de $h$ em $x=1$.",
+     "criterios": [
+      "Condição: $\\lim_{x\\to1^-}=\\lim_{x\\to1^+}=h(1)$",
+      "$h(1)=2$",
+      "$\\lim_{x\\to1^-}(-\\ln(2-x)+2x)=-\\ln1+2=2$",
+      "$\\lim_{x\\to1^+}(e^{1-x}+\\frac1x)=1+1=2$",
+      "Conclusão"
+     ],
+     "modelo": "<p>$h$ é contínua em $x=1$ se $\\lim_{x\\to1^-}h(x)=\\lim_{x\\to1^+}h(x)=h(1)$. Temos $h(1)=e^0+1=2$; $\\lim_{x\\to1^-}h(x)=-\\ln(2-1)+2=-\\ln1+2=2$; $\\lim_{x\\to1^+}h(x)=e^{0}+1=2$. Como os três são iguais a 2, $h$ é contínua em $x=1$.</p>"
+    },
+    {
+     "id": "ma13i",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Seja $h(x)=\\frac{k}{x}+e^{1/x}$ se $x<-1$ e $h(x)=\\ln(2+x)+2^{-x}$ se $x\\ge-1$. Calcule $h(-1)$.",
+     "resposta": 2,
+     "tol": 0.001,
+     "explicacao": "$\\ln(1)+2^{1}=0+2=2$."
+    },
+    {
+     "id": "ma13j",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Com a mesma $h$, calcule $\\displaystyle\\lim_{x\\to-\\infty}h(x)$.",
+     "resposta": 1,
+     "tol": 0.001,
+     "explicacao": "$\\tfrac{k}{-\\infty}+e^{1/(-\\infty)}=0+e^0=1$."
+    },
+    {
+     "id": "ma13k",
+     "tipo": "num",
+     "pontos": 2,
+     "enunciado": "Com a mesma $h$, determine $k$ de modo que $h$ seja contínua em $x=-1$ (com 4 casas decimais).",
+     "resposta": -1.6321,
+     "tol": 0.0005,
+     "explicacao": "$\\lim_{x\\to-1^-}h(x)=-k+e^{-1}$ tem de ser igual a $h(-1)=2$: $-k+\\tfrac1e=2\\Leftrightarrow k=-2+\\tfrac1e\\approx-1{,}6321$."
+    },
+    {
+     "id": "ma18h",
+     "tipo": "num",
+     "pontos": 2,
+     "enunciado": "Seja $f(x)=\\ln\\left(\\frac{x+k}5\\right)+x^2e^x$ se $x\\ge0$ e $f(x)=3x+\\sqrt{-x}$ se $x<0$. Determine $k$ para que $f$ seja contínua em $x=0$.",
+     "resposta": 5,
+     "tol": 0.001,
+     "explicacao": "$f(0)=\\lim_{x\\to0^+}f=\\ln\\frac k5$; $\\lim_{x\\to0^-}f=0$. Logo $\\ln\\frac k5=0\\Leftrightarrow\\frac k5=e^0=1\\Leftrightarrow k=5$."
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "titulo": "Derivadas: regras e regra da cadeia",
+   "aula": "Cálculo diferencial",
+   "min": 60,
+   "guia": "<p>Não sai a definição de derivada: tudo por <b>regras de derivação</b> (tens o formulário).</p>\n<table><tr><th>Função</th><th>Derivada</th></tr>\n<tr><td>$u^n$</td><td>$n\\,u^{n-1}u'$</td></tr><tr><td>$\\sqrt u$</td><td>$\\dfrac{u'}{2\\sqrt u}$</td></tr>\n<tr><td>$e^u$</td><td>$u'e^u$</td></tr><tr><td>$\\ln u$</td><td>$\\dfrac{u'}{u}$</td></tr>\n<tr><td>$\\sin u$ / $\\cos u$</td><td>$u'\\cos u$ / $-u'\\sin u$</td></tr>\n<tr><td>$\\arcsin u$ / $\\arccos u$</td><td>$\\dfrac{u'}{\\sqrt{1-u^2}}$ / $-\\dfrac{u'}{\\sqrt{1-u^2}}$</td></tr>\n<tr><td>$\\arctan u$</td><td>$\\dfrac{u'}{1+u^2}$</td></tr>\n<tr><td>$u\\cdot v$ / $\\frac uv$</td><td>$u'v+uv'$ / $\\dfrac{u'v-uv'}{v^2}$</td></tr></table>\n<p><b>Regra da cadeia (derivada da função composta):</b> $(f\\circ g)'(x)=f'(g(x))\\cdot g'(x)$.</p>\n<p>Ex. (frequência 2026): $f(x)=\\sin(\\ln x)+\\cos(\\sqrt{x-2})$ → $f'(x)=\\dfrac{\\cos(\\ln x)}{x}-\\dfrac{\\sin\\sqrt{x-2}}{2\\sqrt{x-2}}$.</p><!--formulario--><h4>O formulário de derivadas (permitido na prova)</h4><p>Regras: $(f\\pm g)'=f'\\pm g'$; $(fg)'=f'g+fg'$; $\\left(\\dfrac fg\\right)'=\\dfrac{f'g-fg'}{g^2}$. Com $k\\in\\mathbb R$, $a\\in\\mathbb R^+\\setminus\\{1\\}$:</p>\n<table><tr><th>Função</th><th>Derivada</th><th>Função</th><th>Derivada</th></tr><tr><td>$f^k$</td><td>$kf^{k-1}f'$</td><td>$\\sqrt[n]{f}$</td><td>$\\dfrac{f'}{n\\sqrt[n]{f^{n-1}}}$</td></tr><tr><td>$a^f$</td><td>$f'a^f\\ln a$</td><td>$e^f$</td><td>$f'e^f$</td></tr><tr><td>$\\log_a f$</td><td>$\\dfrac{f'}{f\\ln a}$</td><td>$\\ln f$</td><td>$\\dfrac{f'}{f}$</td></tr><tr><td>$\\sin f$</td><td>$f'\\cos f$</td><td>$\\cos f$</td><td>$-f'\\sin f$</td></tr><tr><td>$\\tan f$</td><td>$f'\\sec^2 f$</td><td>$\\cot f$</td><td>$-f'\\csc^2 f$</td></tr><tr><td>$\\sec f$</td><td>$f'\\sec f\\tan f$</td><td>$\\csc f$</td><td>$-f'\\csc f\\cot f$</td></tr><tr><td>$\\arcsin f$</td><td>$\\dfrac{f'}{\\sqrt{1-f^2}}$</td><td>$\\arccos f$</td><td>$\\dfrac{-f'}{\\sqrt{1-f^2}}$</td></tr><tr><td>$\\arctan f$</td><td>$\\dfrac{f'}{1+f^2}$</td><td>$\\text{arccot}\\, f$</td><td>$\\dfrac{-f'}{1+f^2}$</td></tr></table>\n<p><b>Regra da cadeia:</b> $(f(g(x)))'=f'(g(x))\\cdot g'(x)$; em Leibniz $\\dfrac{dy}{dx}=\\dfrac{dy}{du}\\dfrac{du}{dx}$. Exemplo: $F(x)=\\sqrt{x^2+1}\\Rightarrow F'(x)=\\dfrac{x}{\\sqrt{x^2+1}}$.</p>\n<h4>Derivação implícita (teoria 8)</h4><p>Quando $y$ não está isolado ($x^2+y^2=25$, $xy+y^3=4$): (1) deriva os dois lados em ordem a $x$; (2) sempre que aparece $y$, aplica a regra da cadeia: $\\frac{d}{dx}(y^2)=2y\\frac{dy}{dx}$; (3) isola $\\frac{dy}{dx}$. Ex.: $x^2+y^2=25\\Rightarrow\\frac{dy}{dx}=-\\frac xy$; a tangente em $(3,4)$ tem declive $-\\frac34$: $3x+4y=25$.</p><!--aula2--><h4>Regras de derivação tal como a professora as deu (13 nov e 4 dez)</h4>\n<ol><li>$(k)'=0$ — a derivada de uma constante é zero: $(3)'=0$, $\\left(\\frac{\\sqrt[3]{\\pi}}{135}\\right)'=0$, $\\left(\\sqrt[3]{\\frac{\\ln 3}{7}}\\right)'=0$.</li>\n<li>$(x)'=1$</li><li>$(kx)'=k$: $(3x)'=3$, $\\left(\\frac x2\\right)'=\\left(\\frac12x\\right)'=\\frac12$.</li>\n<li>$(mx+b)'=m$: $(2x+7)'=2$, $\\left(\\frac37x-\\pi\\right)'=\\frac37$.</li>\n<li>$(x^n)'=nx^{n-1}$: $(x^{-4})'=-4x^{-5}=-\\frac4{x^5}$; $(x^{3/2})'=\\frac32x^{1/2}=\\frac32\\sqrt x$.</li>\n<li>⭐ VIP: $(kx^n)'=knx^{n-1}$: $\\left(\\frac23x^3\\right)'=2x^2$, $(4x^7)'=28x^6$.</li>\n<li>$(f\\pm g)'=f'\\pm g'$: $\\left(\\frac12x^4-x\\right)'=2x^3-1$.</li>\n<li>$(fg)'=f'g+fg'$: $[(x^2+4)(-7x+4x^2)]'=16x^3-21x^2+32x-28$.</li>\n<li>$(kf)'=kf'$: $[3(2x^4-3x)]'=24x^3-9$.</li>\n<li>$\\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2}$: $\\left(\\frac{x+2}{3-2x}\\right)'=\\frac7{(3-2x)^2}$ (atenção ao sinal de menos e ao $-2$).</li>\n<li>⭐ VIP: $\\left(\\frac kx\\right)'=-\\frac k{x^2}$: $\\left(\\frac{-5}{x}\\right)'=\\frac5{x^2}$.</li>\n<li>$(f^n)'=nf'f^{n-1}$: $[(2x+\\pi)^3]'=6(2x+\\pi)^2$.</li>\n<li>$(\\sqrt f)'=\\frac{f'}{2\\sqrt f}$: $(\\sqrt x)'=\\frac1{2\\sqrt x}$ (ou pela potência $x^{1/2}$).</li></ol>\n<p><b>Lembretes:</b> $a^{-p}=\\frac1{a^p}$; $\\sqrt x=x^{1/2}$; $\\sqrt[n]{x^p}=x^{p/n}$ ($x^{3/2}=\\sqrt{x^3}$, $\\sqrt[5]{x^2}=x^{2/5}$); $\\sec x=\\frac1{\\cos x}$, $\\csc x=\\frac1{\\sin x}$, $\\cot x=\\frac1{\\tan x}$. No formulário, as derivadas de $\\cos$, $\\cot$, $\\csc$, $\\arccos$ e $\\text{arccot}$ têm um <b>menos</b> (a professora assinalou com setas).</p>",
+   "conceitos": [
+    [
+     "Regra da cadeia",
+     "(f∘g)'(x) = f'(g(x))·g'(x)."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "m3a",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Derive $f(x)=x^3\\ln x$.",
+     "criterios": [
+      "Regra do produto",
+      "$3x^2\\ln x$",
+      "$+x^3\\cdot\\frac1x=x^2$"
+     ],
+     "modelo": "<p>$f'(x)=3x^2\\ln x+x^3\\cdot\\frac1x=3x^2\\ln x+x^2$.</p>"
+    },
+    {
+     "id": "m3b",
+     "tipo": "mc",
+     "enunciado": "A derivada de $\\arcsin(x^2)$ é…",
+     "opcoes": [
+      "$\\dfrac{1}{\\sqrt{1-x^4}}$",
+      "$\\dfrac{2x}{\\sqrt{1-x^4}}$",
+      "$\\dfrac{2x}{\\sqrt{1-x^2}}$",
+      "$\\dfrac{2x}{1+x^4}$"
+     ],
+     "correta": 1,
+     "explicacao": "$u=x^2$, $u'=2x$: $\\frac{u'}{\\sqrt{1-u^2}}=\\frac{2x}{\\sqrt{1-x^4}}$."
+    },
+    {
+     "id": "m3c",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Derive $f(x)=\\sqrt{x^2+3}+\\arctan(2x)$.",
+     "criterios": [
+      "$\\frac{2x}{2\\sqrt{x^2+3}}=\\frac{x}{\\sqrt{x^2+3}}$",
+      "$\\frac{2}{1+4x^2}$"
+     ],
+     "modelo": "<p>$f'(x)=\\dfrac{x}{\\sqrt{x^2+3}}+\\dfrac{2}{1+4x^2}$.</p>"
+    },
+    {
+     "id": "m3d",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Sejam $f(x)=e^x$ e $g(x)=2x^2-7x+1$. Calcule $(f\\circ g)'(0)$ (valor aproximado com 2 casas decimais; $e\\approx2{,}718$).",
+     "resposta": -19.03,
+     "tol": 0.05,
+     "explicacao": "$(f\\circ g)'(0)=f'(g(0))\\,g'(0)=e^{1}\\cdot(-7)=-7e\\approx-19{,}03$."
+    },
+    {
+     "id": "m3e",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Derive $f(x)=e^{3x}\\cos(x^2)$.",
+     "criterios": [
+      "Regra do produto",
+      "$(e^{3x})'=3e^{3x}$",
+      "$(\\cos x^2)'=-2x\\sin(x^2)$"
+     ],
+     "modelo": "<p>$f'(x)=3e^{3x}\\cos(x^2)-2x\\,e^{3x}\\sin(x^2)$.</p>"
+    },
+    {
+     "id": "m3f",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Derive $f(x)=\\ln\\!\\left(\\dfrac{x^2+1}{x}\\right)$.",
+     "criterios": [
+      "Regra do ln: $u'/u$ ou propriedades: $\\ln(x^2+1)-\\ln x$",
+      "$\\frac{2x}{x^2+1}-\\frac1x$"
+     ],
+     "modelo": "<p>$f(x)=\\ln(x^2+1)-\\ln x$, logo $f'(x)=\\dfrac{2x}{x^2+1}-\\dfrac1x=\\dfrac{x^2-1}{x(x^2+1)}$.</p>"
+    },
+    {
+     "id": "f10",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "<b>Ficha da professora, ex. 10.</b> Seja $f(x)=x^2+3x-4$. (a) Calcule a taxa média de variação de $f$ em $[1,4]$. (b) Determine a taxa instantânea de variação de $f$ em $x=2$.",
+     "criterios": [
+      "$f(4)=24$, $f(1)=0$",
+      "TMV $=\\frac{24-0}{3}=8$",
+      "$f'(x)=2x+3$, $f'(2)=7$"
+     ],
+     "modelo": "<p>(a) $\\text{TMV}_{[1,4]}=\\frac{f(4)-f(1)}{4-1}=\\frac{24-0}{3}=8$. (b) $f'(x)=2x+3$, logo $f'(2)=7$.</p>"
+    },
+    {
+     "id": "f12",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "<b>Ficha da professora, ex. 12.</b> Seja $f(x)=\\sqrt{x^2-x}$. (a) Calcule $f'(2)$ (a ficha pede pela definição; na prova sai pelas regras). (b) Escreva a equação da reta tangente ao gráfico no ponto de abcissa 2.",
+     "criterios": [
+      "$f'(x)=\\frac{2x-1}{2\\sqrt{x^2-x}}$",
+      "$f'(2)=\\frac{3}{2\\sqrt2}=\\frac{3\\sqrt2}{4}$",
+      "$f(2)=\\sqrt2$",
+      "$y=\\frac{3\\sqrt2}{4}x-\\frac{\\sqrt2}{2}$"
+     ],
+     "modelo": "<p>(a) $f'(x)=\\dfrac{2x-1}{2\\sqrt{x^2-x}}$, logo $f'(2)=\\dfrac{3}{2\\sqrt2}=\\dfrac{3\\sqrt2}{4}$. (Pela definição: $\\lim_{h\\to0}\\frac{\\sqrt{(2+h)^2-(2+h)}-\\sqrt2}{h}$, multiplicando pelo conjugado, dá o mesmo.)</p><p>(b) $f(2)=\\sqrt2$. $y-\\sqrt2=\\frac{3\\sqrt2}{4}(x-2)\\Leftrightarrow y=\\frac{3\\sqrt2}{4}x-\\frac{\\sqrt2}{2}$.</p>"
+    },
+    {
+     "id": "f13",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "<b>Ficha da professora, ex. 13.</b> Calcule a derivada de: (a) $2x^2-3x$; (b) $(3x+5)^3$; (c) $(x^2-x)^3(-2x)$; (d) $\\frac{3-x}{4+x}$; (e) $\\sqrt{4-kx}$; (f) $\\sqrt x+\\frac1{x^2}$; (g) $\\frac{x}{\\sqrt{e^x+1}}$; (h) $2^{x+1}x$; (i) $|x+1|$; (j) $3^x\\log_4(x+1)$.",
+     "criterios": [
+      "(a) $4x-3$; (b) $9(3x+5)^2$",
+      "(c) produto + cadeia",
+      "(d) $-\\frac{7}{(4+x)^2}$; (e) $-\\frac{k}{2\\sqrt{4-kx}}$",
+      "(f) $\\frac1{2\\sqrt x}-\\frac2{x^3}$; (g) quociente",
+      "(h) $2^{x+1}(x\\ln2+1)$; (i) $\\pm1$, não diferenciável em $-1$",
+      "(j) $3^x\\ln3\\log_4(x+1)+\\frac{3^x}{(x+1)\\ln4}$"
+     ],
+     "modelo": "<p>(a) $4x-3$. (b) $3(3x+5)^2\\cdot3=9(3x+5)^2$.</p><p>(c) $3(x^2-x)^2(2x-1)(-2x)+(x^2-x)^3(-2)=x^3(x-1)^2(8-14x)$.</p><p>(d) $\\frac{-(4+x)-(3-x)}{(4+x)^2}=-\\frac{7}{(4+x)^2}$. (e) $\\frac{-k}{2\\sqrt{4-kx}}$. (f) $\\frac{1}{2\\sqrt x}-\\frac{2}{x^3}$.</p><p>(g) $\\dfrac{\\sqrt{e^x+1}-x\\frac{e^x}{2\\sqrt{e^x+1}}}{e^x+1}=\\dfrac{e^x+1-\\frac{x e^x}{2}}{(e^x+1)^{3/2}}$.</p><p>(h) $2^{x+1}\\ln2\\cdot x+2^{x+1}=2^{x+1}(x\\ln2+1)$. (i) $1$ se $x>-1$, $-1$ se $x<-1$; não existe em $x=-1$.</p><p>(j) $3^x\\ln3\\,\\log_4(x+1)+\\dfrac{3^x}{(x+1)\\ln4}$.</p>"
+    },
+    {
+     "id": "f18",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "<b>Ficha da professora, ex. 18 e 19.</b> $f(x)=e^{3x-7}+\\frac{\\sqrt[3]{\\pi}}{5}$ (ex. 18) e $f(x)=e^{3x-7}+\\ln(\\sqrt2)$ (ex. 19). Diga, justificando, se cada função é estritamente crescente ou decrescente no seu domínio.",
+     "criterios": [
+      "A parcela constante tem derivada 0",
+      "$f'(x)=3e^{3x-7}>0$ para todo o $x$",
+      "Estritamente crescente em $\\mathbb R$ (nas duas)"
+     ],
+     "modelo": "<p>Em ambas, a segunda parcela é uma constante, com derivada nula. $f'(x)=3e^{3x-7}>0$ para todo o $x\\in\\mathbb R$, logo as duas funções são <b>estritamente crescentes</b> em $\\mathbb R$.</p>"
+    },
+    {
+     "id": "f11",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "<b>Ficha de cálculo diferencial, ex. 11.</b> Seja $g(x)=\\sqrt{x+1}$. (a) Calcule a taxa média de variação de $g$ em $[3,8]$. (b) Encontre a taxa instantânea de variação de $g$ em $x=3$.",
+     "criterios": [
+      "TMV $=\\frac{g(8)-g(3)}{5}=\\frac{3-2}{5}=\\frac15$",
+      "$g'(x)=\\frac{1}{2\\sqrt{x+1}}$",
+      "$g'(3)=\\frac14$"
+     ],
+     "modelo": "<p>(a) $\\text{TMV}=\\frac{\\sqrt9-\\sqrt4}{8-3}=\\frac15$. (b) $g'(x)=\\frac1{2\\sqrt{x+1}}$, $g'(3)=\\frac14$.</p>"
+    },
+    {
+     "id": "f14",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "<b>Ficha de cálculo diferencial, ex. 14.</b> $f(x)=e^{3x^2-4x}$ e $g(x)=2x^3-7x+1$. Calcule $(f\\circ g)'(0)$ (decimal com 2 casas; $e\\approx2{,}718$).",
+     "resposta": -5.15,
+     "tol": 0.02,
+     "explicacao": "$g(0)=1$, $g'(x)=6x^2-7\\Rightarrow g'(0)=-7$. $f'(x)=(6x-4)e^{3x^2-4x}\\Rightarrow f'(1)=2e^{-1}$. $(f\\circ g)'(0)=f'(g(0))\\,g'(0)=2e^{-1}\\cdot(-7)=-\\frac{14}{e}\\approx-5{,}15$."
+    },
+    {
+     "id": "f15",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "<b>Ficha de cálculo diferencial, ex. 15.</b> $f(x)=\\arcsin(1-x^2)$, $x\\in[-1,1]$, e $g$ tal que $g(0)=\\frac12$ e $g'(0)=\\sqrt3$. Calcule $(f\\circ g)'(0)$.",
+     "criterios": [
+      "$f'(x)=\\frac{-2x}{\\sqrt{1-(1-x^2)^2}}$",
+      "$f'(\\frac12)=\\frac{-1}{\\sqrt{1-\\frac9{16}}}=-\\frac4{\\sqrt7}$",
+      "$(f\\circ g)'(0)=-\\frac{4}{\\sqrt7}\\cdot\\sqrt3=-\\frac{4\\sqrt{21}}{7}$"
+     ],
+     "modelo": "<p>$f'(x)=\\dfrac{-2x}{\\sqrt{1-(1-x^2)^2}}$. Em $x=\\frac12$: $1-x^2=\\frac34$, logo $f'(\\frac12)=\\dfrac{-1}{\\sqrt{1-\\frac9{16}}}=\\dfrac{-1}{\\sqrt7/4}=-\\dfrac4{\\sqrt7}$.</p><p>$(f\\circ g)'(0)=f'(g(0))\\,g'(0)=-\\dfrac{4}{\\sqrt7}\\sqrt3=-\\dfrac{4\\sqrt{21}}{7}\\approx-2{,}62$.</p>"
+    },
+    {
+     "id": "f17",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "<b>Ficha de cálculo diferencial, ex. 17.</b> $f(x)=3x^2+e^{1-x^3}$. Determine a equação reduzida da reta tangente ao gráfico no ponto de abcissa $-1$. (O ex. 16 é igual ao «Reta tangente» de $\\sqrt{4x+7}$ do tema 4.)",
+     "criterios": [
+      "$f(-1)=3+e^2$",
+      "$f'(x)=6x-3x^2e^{1-x^3}$",
+      "$f'(-1)=-6-3e^2$",
+      "$y=(-6-3e^2)x-3-2e^2$"
+     ],
+     "modelo": "<p>$f(-1)=3+e^{2}$. $f'(x)=6x-3x^2e^{1-x^3}$, logo $f'(-1)=-6-3e^2$.</p><p>$y-(3+e^2)=(-6-3e^2)(x+1)\\Leftrightarrow y=(-6-3e^2)x-3-2e^2$.</p>"
+    },
+    {
+     "id": "f21",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "<b>Ficha de cálculo diferencial, ex. 21 e 22.</b> (21) Para $x^2+y^2=25$: (a) calcule $\\frac{dy}{dx}$ por derivação implícita; (b) tangente no ponto $(3,4)$. (22) Para $x^3y+y^3=4x$, calcule $\\frac{dy}{dx}$.",
+     "criterios": [
+      "21a: $2x+2yy'=0\\Rightarrow y'=-\\frac xy$",
+      "21b: declive $-\\frac34$; $y=-\\frac34x+\\frac{25}4$",
+      "22: $3x^2y+x^3y'+3y^2y'=4$",
+      "22: $y'=\\frac{4-3x^2y}{x^3+3y^2}$"
+     ],
+     "modelo": "<p>(21a) Derivando em ordem a $x$: $2x+2y\\,y'=0\\Rightarrow y'=-\\dfrac xy$. (21b) Em $(3,4)$: $y'=-\\frac34$. $y-4=-\\frac34(x-3)\\Leftrightarrow y=-\\frac34x+\\frac{25}4$.</p><p>(22) $3x^2y+x^3y'+3y^2y'=4\\Rightarrow y'(x^3+3y^2)=4-3x^2y\\Rightarrow y'=\\dfrac{4-3x^2y}{x^3+3y^2}$.</p>"
+    },
+    {
+     "id": "ma8d",
+     "tipo": "mc",
+     "enunciado": "Encontre a reta tangente ao círculo $x^2+y^2=25$ no ponto $(3,4)$.",
+     "opcoes": [
+      "$3x+4y=25$",
+      "$4x+3y=25$",
+      "$y=\\tfrac34x+4$",
+      "$3x-4y=-7$"
+     ],
+     "correta": 0,
+     "explicacao": "$\\frac{dy}{dx}=-\\frac xy=-\\frac34$; $y-4=-\\frac34(x-3)\\Leftrightarrow3x+4y=25$."
+    },
+    {
+     "id": "ma8e",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\frac{dy}{dx}$ sabendo que $x^3y+y^3=4x$.",
+     "opcoes": [
+      "$\\dfrac{4-3x^2y}{x^3+3y^2}$",
+      "$\\dfrac{4}{3x^2+3y^2}$",
+      "$\\dfrac{4-3x^2}{3y^2}$",
+      "$\\dfrac{3x^2y-4}{x^3+3y^2}$"
+     ],
+     "correta": 0,
+     "explicacao": "$3x^2y+x^3y'+3y^2y'=4\\Rightarrow(x^3+3y^2)y'=4-3x^2y$."
+    },
+    {
+     "id": "ma4a",
+     "tipo": "mc",
+     "enunciado": "Calcule $[(x^2+4)(-7x+4x^2)]'$.",
+     "opcoes": [
+      "$16x^3-21x^2+32x-28$",
+      "$8x^3-21x^2+32x-28$",
+      "$2x(-7+8x)$",
+      "$16x^3-14x^2+32x-28$"
+     ],
+     "correta": 0,
+     "explicacao": "$2x(-7x+4x^2)+(x^2+4)(-7+8x)=-14x^2+8x^3-7x^2+8x^3-28+32x$."
+    },
+    {
+     "id": "ma4b",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\left(\\dfrac{x+2}{3-2x}\\right)'$.",
+     "opcoes": [
+      "$\\dfrac7{(3-2x)^2}$",
+      "$\\dfrac{-1}{(3-2x)^2}$",
+      "$\\dfrac{3-4x}{(3-2x)^2}$",
+      "$\\dfrac{-7}{(3-2x)^2}$"
+     ],
+     "correta": 0,
+     "explicacao": "$\\frac{1\\cdot(3-2x)-(x+2)(-2)}{(3-2x)^2}=\\frac{3-2x+2x+4}{(3-2x)^2}$."
+    },
+    {
+     "id": "ma4c",
+     "tipo": "mc",
+     "enunciado": "Calcule $[(2x+\\pi)^3]'$.",
+     "opcoes": [
+      "$6(2x+\\pi)^2$",
+      "$3(2x+\\pi)^2$",
+      "$6(2x+\\pi)^3$",
+      "$3\\cdot2x(2x+\\pi)^2$"
+     ],
+     "correta": 0,
+     "explicacao": "$3(2x+\\pi)'(2x+\\pi)^2=3\\cdot2(2x+\\pi)^2$."
+    },
+    {
+     "id": "ma4d",
+     "tipo": "mc",
+     "enunciado": "Calcule a derivada de $f(x)=\\sin(\\sqrt{2x+4})+\\arctan(e^x+\\pi)$.",
+     "opcoes": [
+      "$\\dfrac{\\cos\\sqrt{2x+4}}{\\sqrt{2x+4}}+\\dfrac{e^x}{1+(e^x+\\pi)^2}$",
+      "$\\cos\\sqrt{2x+4}+\\dfrac{1}{1+(e^x+\\pi)^2}$",
+      "$\\dfrac{\\cos\\sqrt{2x+4}}{2\\sqrt{2x+4}}+\\dfrac{e^x}{1+e^{2x}}$",
+      "$-\\dfrac{\\cos\\sqrt{2x+4}}{\\sqrt{2x+4}}+\\dfrac{e^x}{1+(e^x+\\pi)^2}$"
+     ],
+     "correta": 0,
+     "explicacao": "$(\\sqrt{2x+4})'=\\frac{2}{2\\sqrt{2x+4}}=\\frac1{\\sqrt{2x+4}}$, vezes $\\cos$; $(\\arctan f)'=\\frac{f'}{1+f^2}$ com $f'=e^x$."
+    },
+    {
+     "id": "ma4e",
+     "tipo": "mc",
+     "enunciado": "Calcule a derivada de $g(x)=\\tan(\\ln x)-\\arccos(3x^2+4)$.",
+     "opcoes": [
+      "$\\dfrac1x\\sec^2(\\ln x)+\\dfrac{6x}{\\sqrt{1-(3x^2+4)^2}}$",
+      "$\\dfrac1x\\sec^2(\\ln x)-\\dfrac{6x}{\\sqrt{1-(3x^2+4)^2}}$",
+      "$\\sec^2(\\ln x)+\\dfrac{6x}{\\sqrt{1-(3x^2+4)^2}}$",
+      "$\\dfrac1x\\sec(\\ln x)\\tan(\\ln x)+\\dfrac{6x}{1+(3x^2+4)^2}$"
+     ],
+     "correta": 0,
+     "explicacao": "$(\\tan f)'=f'\\sec^2f$; $(\\arccos f)'=\\frac{-f'}{\\sqrt{1-f^2}}$, e o menos da subtração com o menos da fórmula dá $+$."
+    },
+    {
+     "id": "ma4f",
+     "tipo": "num",
+     "pontos": 2,
+     "enunciado": "Sejam $f(x)=e^{3x^2-4x}$ e $g(x)=2x^3-7x+1$. Calcule $(f\\circ g)'(0)$ (4 casas decimais).",
+     "resposta": -5.1503,
+     "tol": 0.0005,
+     "explicacao": "$(f\\circ g)'(0)=f'(g(0))\\,g'(0)$. $g(0)=1$, $g'(x)=6x^2-7\\Rightarrow g'(0)=-7$; $f'(x)=(6x-4)e^{3x^2-4x}\\Rightarrow f'(1)=2e^{-1}$. Logo $2e^{-1}\\cdot(-7)=-\\frac{14}e\\approx-5{,}1503$."
+    },
+    {
+     "id": "ma18d",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "(Revisão, ex. 4) Seja $f(x)=xe^{1/x}$. (a) Domínio. (b) $f'(x)$. (c) Reta tangente em $x=1$. (d) $\\lim_{x\\to0^+}f(x)$.",
+     "criterios": [
+      "$D_f=\\mathbb R\\setminus\\{0\\}$",
+      "$f'(x)=e^{1/x}+x\\left(-\\frac1{x^2}\\right)e^{1/x}=e^{1/x}\\left(1-\\frac1x\\right)$",
+      "$f(1)=e$, $f'(1)=0$: $y=e$ (reta horizontal)",
+      "$0\\times\\infty$ → $\\frac{e^{1/x}}{1/x}$, RC → $\\lim e^{1/x}=+\\infty$"
+     ],
+     "modelo": "<p>(a) Só $\\frac1x$ impõe condição: $D_f=\\mathbb R\\setminus\\{0\\}$. (b) Regra do produto e $(e^f)'=f'e^f$: $f'(x)=e^{1/x}+x\\cdot\\left(-\\frac1{x^2}\\right)e^{1/x}=e^{1/x}-\\frac1xe^{1/x}=e^{1/x}\\left(1-\\frac1x\\right)$. (c) $f(1)=e$ e $f'(1)=e(1-1)=0$, logo $y=e+0(x-1)$, ou seja $y=e$. (d) $\\lim_{x\\to0^+}xe^{1/x}$ é $0\\times\\infty$; escreve-se $\\frac{e^{1/x}}{1/x}$ ($\\frac\\infty\\infty$) e pela regra de Cauchy $\\frac{-\\frac1{x^2}e^{1/x}}{-\\frac1{x^2}}=e^{1/x}\\to e^{+\\infty}=+\\infty$.</p>"
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "titulo": "Reta tangente, derivadas sucessivas e diferenciabilidade",
+   "aula": "Cálculo diferencial",
+   "min": 45,
+   "guia": "<h4>Reta tangente ao gráfico de $f$ no ponto de abcissa $a$</h4><p>$$y-f(a)=f'(a)(x-a)$$ Passos: (1) $f(a)$; (2) $f'(x)$ e $f'(a)$ (declive); (3) substitui e escreve a equação reduzida $y=mx+b$.</p>\n<p>Ex. (frequência 2026): $f(x)=e^{3x-2}$, $a=1$: $f(1)=e$, $f'(x)=3e^{3x-2}$, $f'(1)=3e$ → $y=3ex-2e$.</p>\n<h4>Derivadas sucessivas</h4><p>$f''$ é a derivada de $f'$, e assim por diante. Ex.: $f(x)=e^{x-1}+x^2$ → $f'(1)+f''(1)=3+3=6$.</p>\n<h4>⚠️ Continuidade e diferenciabilidade</h4><p>Se $f$ é diferenciável em $a$ então é contínua em $a$. O recíproco é <b>falso</b>: $f(x)=|x-1|$ é contínua em $1$ mas as derivadas laterais são $-1$ e $1$ (bico).</p><!--teoria--><h4>Do PDF de teoria 8 e da «Parte aula» de 13 nov</h4>\n<ul><li><b>Notação:</b> $f'(x)$, $y'$, $\\dfrac{dy}{dx}$, $\\dfrac{df}{dx}(x)$; $f''$, $f'''$, $f^{(4)}=f^{(iv)}$, …, $f^{(n)}$ (derivada de ordem $n$).</li><li><b>Definição:</b> $f'(x_0)=\\displaystyle\\lim_{x\\to x_0}\\frac{f(x)-f(x_0)}{x-x_0}$, se existir e for finito. Derivadas laterais $f'(x_0^-)$ e $f'(x_0^+)$; $f'(x_0)=b\\in\\mathbb R\\Leftrightarrow f'(x_0^-)=f'(x_0^+)=b$.</li><li><b>Taxa média de variação</b> em $[x_1,x_2]$: $\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$ (declive da secante). <b>Taxa instantânea</b> = derivada (declive da tangente). Exemplo: $g(x)=\\sqrt{x+1}$: TMV em $[3,8]=\\frac{3-2}{5}=0{,}2$; $g'(3)=\\frac1{2\\sqrt4}=0{,}25$.</li><li><b>Reta tangente</b> em $(x_0,f(x_0))$: $y-f(x_0)=f'(x_0)(x-x_0)$.</li><li>Diferenciável ⇒ contínua. Contínua não implica diferenciável. Não contínua ⇒ não diferenciável.</li><li><b>Onde não há derivada:</b> pontos de descontinuidade; <b>pontos angulosos</b> (contínua mas derivadas laterais diferentes, como $|x|$ em 0); pontos de <b>tangência vertical</b> (como $\\sqrt[3]{x}$ em 0).</li></ul><!--aula4--><p><b>Segunda derivada (revisão de 18 dez, VIP):</b> deriva-se a primeira derivada. Ex.: $f(x)=e^{3x^2-\\pi}$: $f'(x)=6xe^{3x^2-\\pi}$ ($(\\pi)'=0$) e, pela regra do produto, $f''(x)=6e^{3x^2-\\pi}+36x^2e^{3x^2-\\pi}=6e^{3x^2-\\pi}(1+6x^2)$ (podem deixar sem pôr em evidência).</p>",
+   "conceitos": [
+    [
+     "Reta tangente",
+     "y − f(a) = f'(a)(x − a)."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "m4a",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Determine a equação reduzida da reta tangente ao gráfico de $f(x)=\\sqrt{4x+7}$ no ponto de abcissa $\\tfrac12$.",
+     "criterios": [
+      "$f(\\frac12)=3$",
+      "$f'(x)=\\frac{2}{\\sqrt{4x+7}}$, $f'(\\frac12)=\\frac23$",
+      "$y=\\frac23x+\\frac83$"
+     ],
+     "modelo": "<p>$f(\\tfrac12)=\\sqrt9=3$. $f'(x)=\\dfrac{4}{2\\sqrt{4x+7}}=\\dfrac{2}{\\sqrt{4x+7}}$, logo $f'(\\tfrac12)=\\tfrac23$.</p><p>$y-3=\\tfrac23(x-\\tfrac12)\\Leftrightarrow y=\\tfrac23x+\\tfrac83$.</p>"
+    },
+    {
+     "id": "m4b",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Determine a equação reduzida da reta tangente ao gráfico de $f(x)=3x^2+e^{x+1}$ no ponto de abcissa $-1$.",
+     "criterios": [
+      "$f(-1)=4$",
+      "$f'(x)=6x+e^{x+1}$; $f'(-1)=-5$",
+      "$y=-5x-1$"
+     ],
+     "modelo": "<p>$f(-1)=3+e^0=4$; $f'(x)=6x+e^{x+1}$, $f'(-1)=-6+1=-5$.</p><p>$y-4=-5(x+1)\\Leftrightarrow y=-5x-1$.</p>"
+    },
+    {
+     "id": "m4c",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Seja $f(x)=x^4-2x^3$. Calcule $f''(2)$.",
+     "resposta": 24,
+     "tol": 0.001,
+     "explicacao": "$f'(x)=4x^3-6x^2$, $f''(x)=12x^2-12x$, $f''(2)=48-24=24$."
+    },
+    {
+     "id": "m4d",
+     "tipo": "mc",
+     "enunciado": "Seja $f(x)=e^{x-1}+x^2$. Qual o valor de $f'(1)+f''(1)$?",
+     "opcoes": [
+      "$-2$",
+      "$3$",
+      "$6$",
+      "$-7$"
+     ],
+     "correta": 2,
+     "explicacao": "$f'(x)=e^{x-1}+2x$ → $3$; $f''(x)=e^{x-1}+2$ → $3$. Soma: $6$."
+    },
+    {
+     "id": "m4e",
+     "tipo": "mc",
+     "enunciado": "Qual das afirmações é verdadeira?",
+     "opcoes": [
+      "Toda a função contínua em $a$ é diferenciável em $a$.",
+      "Toda a função diferenciável em $a$ é contínua em $a$.",
+      "$|x|$ é diferenciável em $0$.",
+      "Se $f$ não é contínua em $a$, pode ser diferenciável em $a$."
+     ],
+     "correta": 1,
+     "explicacao": "Diferenciável ⇒ contínua. O recíproco falha, por exemplo em $|x|$ no ponto $0$."
+    },
+    {
+     "id": "m4f",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Mostre que $f(x)=|x-1|$ é contínua mas não diferenciável em $x=1$.",
+     "criterios": [
+      "Limites laterais iguais a $f(1)=0$",
+      "Derivada lateral à esquerda $-1$",
+      "À direita $1$",
+      "Diferentes: não diferenciável"
+     ],
+     "modelo": "<p>$\\lim_{x\\to1^\\pm}|x-1|=0=f(1)$: contínua. Para $x<1$, $f(x)=1-x$ e a derivada lateral é $-1$; para $x>1$, $f(x)=x-1$ e é $1$. Como $f'(1^-)\\ne f'(1^+)$, $f$ não é diferenciável em $1$.</p>"
+    },
+    {
+     "id": "ma8a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Seja $g(x)=\\sqrt{x+1}$. Calcule a taxa média de variação de $g$ no intervalo $[3,8]$.",
+     "resposta": 0.2,
+     "tol": 0.001,
+     "explicacao": "$\\frac{g(8)-g(3)}{8-3}=\\frac{3-2}{5}=0{,}2$."
+    },
+    {
+     "id": "ma8b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Seja $g(x)=\\sqrt{x+1}$. Calcule a taxa instantânea de variação de $g$ em $x=3$.",
+     "resposta": 0.25,
+     "tol": 0.001,
+     "explicacao": "$g'(x)=\\frac1{2\\sqrt{x+1}}$, $g'(3)=\\frac1{2\\cdot2}=0{,}25$."
+    },
+    {
+     "id": "ma8c",
+     "tipo": "mc",
+     "enunciado": "Em que tipo de ponto $f(x)=|x|$ não é diferenciável em $x=0$?",
+     "opcoes": [
+      "Ponto de descontinuidade",
+      "Ponto anguloso",
+      "Ponto de tangência vertical",
+      "É diferenciável"
+     ],
+     "correta": 1,
+     "explicacao": "É contínua, mas $f'(0^-)=-1\\ne f'(0^+)=1$."
+    },
+    {
+     "id": "ma18f",
+     "tipo": "mc",
+     "enunciado": "Calcule a segunda derivada de $f(x)=e^{3x^2-\\pi}$.",
+     "opcoes": [
+      "$6e^{3x^2-\\pi}(1+6x^2)$",
+      "$6xe^{3x^2-\\pi}$",
+      "$36x^2e^{3x^2-\\pi}$",
+      "$6e^{3x^2-\\pi}$"
+     ],
+     "correta": 0,
+     "explicacao": "$f'=6xe^{3x^2-\\pi}$; $f''=6e^{3x^2-\\pi}+6x\\cdot6xe^{3x^2-\\pi}$."
+    },
+    {
+     "id": "ma18g",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Seja $f(x)=e^{2x+5}$. Calcule $f''(0)+f'(0)$ (escreva o valor numérico, 2 casas decimais).",
+     "resposta": 890.48,
+     "tol": 0.05,
+     "explicacao": "$f'(x)=2e^{2x+5}\\Rightarrow f'(0)=2e^5$; $f''(x)=4e^{2x+5}\\Rightarrow f''(0)=4e^5$. Soma: $6e^5\\approx890{,}48$."
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "titulo": "Regra de Cauchy",
+   "aula": "Cálculo diferencial",
+   "min": 35,
+   "guia": "<p>Se $\\lim\\frac{f(x)}{g(x)}$ dá $\\frac00$ ou $\\frac\\infty\\infty$, então $$\\lim\\frac{f(x)}{g(x)}=\\lim\\frac{f'(x)}{g'(x)}$$ (se este existir). Deriva <b>numerador e denominador separadamente</b>, não é a regra do quociente.</p>\n<p>Pode aplicar-se várias vezes. Verifica sempre que a indeterminação existe antes de aplicar.</p>\n<p>Ex. (frequência 2026): $\\displaystyle\\lim_{x\\to+\\infty}\\frac{e^x+3}{2x-1}=\\frac\\infty\\infty=\\lim\\frac{e^x}{2}=+\\infty$.</p>\n<p>Comparação de crescimentos no infinito: $\\ln x \\ll x^n \\ll e^x$.</p><!--teoria--><h4>Do PDF de teoria 8</h4><p>Regra de Cauchy: se $\\lim\\frac{f}{g}$ dá $\\frac00$ ou $\\frac\\infty\\infty$, então $\\lim\\frac fg=\\lim\\frac{f'}{g'}$, desde que o segundo exista (também para limites laterais e no infinito). Outras indeterminações ($\\infty-\\infty$, $0\\times\\infty$, $0^0$, $1^\\infty$, $\\infty^0$) transformam-se primeiro em $\\frac00$ ou $\\frac\\infty\\infty$; para $0\\times\\infty$: $f\\cdot g=\\dfrac{f}{1/g}$ ou $\\dfrac{g}{1/f}$.</p><!--aula2--><h4>Da «Parte aula» de 11 dez</h4><p>A regra de Cauchy também se chama <b>regra de L'Hôpital</b>: deriva-se o numerador e o denominador <b>em separado</b> (não é a regra do quociente!). Para $0\\times\\infty$: $f\\cdot g=\\dfrac{f}{1/g}$. Exemplo: $\\lim_{x\\to0^+}x\\ln x=\\lim\\frac{\\ln x}{1/x}\\left(\\frac{-\\infty}{+\\infty}\\right)\\overset{RC}=\\lim\\frac{1/x}{-1/x^2}=\\lim(-x)=0$. Por vezes aplica-se a regra duas vezes (ex. 20c).</p><!--aula4--><p><b>Revisão de 18 dez:</b> $\\lim_{x\\to+\\infty}\\frac{e^{1/x}-1}{1/x}$ é $\\frac00$ (porque $\\frac1{+\\infty}=0$ e $e^0=1$); pela regra de Cauchy os $-\\frac1{x^2}$ cortam e fica $\\lim e^{1/x}=e^0=1$.</p>",
+   "conceitos": [
+    [
+     "Regra de Cauchy",
+     "Em 0/0 ou ∞/∞, lim f/g = lim f'/g'."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "m5a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to0}\\frac{\\sin(3x)}{x}$.",
+     "resposta": 3,
+     "tol": 0.001,
+     "explicacao": "$\\frac00$; Cauchy: $\\lim\\frac{3\\cos 3x}{1}=3$."
+    },
+    {
+     "id": "m5b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to0}\\frac{e^x-1-x}{x^2}$ (em decimal).",
+     "resposta": 0.5,
+     "tol": 0.001,
+     "explicacao": "$\\frac00$; Cauchy: $\\frac{e^x-1}{2x}$, de novo $\\frac00$; Cauchy: $\\frac{e^x}{2}\\to\\frac12$."
+    },
+    {
+     "id": "m5c",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to1}\\frac{x^2+x-2}{x^2-1}$ (em decimal).",
+     "resposta": 1.5,
+     "tol": 0.001,
+     "explicacao": "$\\frac00$; Cauchy: $\\frac{2x+1}{2x}\\to\\frac32$."
+    },
+    {
+     "id": "m5d",
+     "tipo": "mc",
+     "enunciado": "$\\displaystyle\\lim_{x\\to+\\infty}\\frac{x^2}{e^x}=$",
+     "opcoes": [
+      "$+\\infty$",
+      "$1$",
+      "$0$",
+      "não existe"
+     ],
+     "correta": 2,
+     "explicacao": "Duas vezes Cauchy: $\\frac{2x}{e^x}\\to\\frac{2}{e^x}\\to0$."
+    },
+    {
+     "id": "m5e",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Usando a regra de Cauchy, calcule $\\displaystyle\\lim_{x\\to+\\infty}\\frac{\\ln x}{x}$.",
+     "criterios": [
+      "Identificar $\\frac\\infty\\infty$",
+      "$\\lim\\frac{1/x}{1}$",
+      "$=0$"
+     ],
+     "modelo": "<p>É uma indeterminação $\\frac{\\infty}{\\infty}$. Pela regra de Cauchy: $\\lim\\dfrac{1/x}{1}=\\lim\\dfrac1x=0$.</p>"
+    },
+    {
+     "id": "m5f",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to1}\\frac{\\ln x}{x-1}$.",
+     "resposta": 1,
+     "tol": 0.001,
+     "explicacao": "$\\frac00$; Cauchy: $\\frac{1/x}{1}\\to1$."
+    },
+    {
+     "id": "f20",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "<b>Ficha da professora, ex. 20.</b> Usando a regra de Cauchy, calcule: (a) $\\lim_{x\\to+\\infty}\\frac{\\ln(1+\\frac1x)}{2x^{-1}}$; (b) $\\lim_{x\\to0}\\frac{e^x-1}{x}$; (c) $\\lim_{x\\to0}\\frac{xe^{3x}-x}{x^2}$; (d) $\\lim_{x\\to1}\\frac{\\ln(2x-1)^3}{x^2+x-2}$.",
+     "criterios": [
+      "(a) $\\frac12$",
+      "(b) $1$",
+      "(c) $3$",
+      "(d) $2$"
+     ],
+     "modelo": "<p>(a) $\\frac00$: derivando, $\\dfrac{\\frac{-1/x^2}{1+1/x}}{-2/x^2}=\\dfrac{1}{2(1+1/x)}\\to\\frac12$.</p><p>(b) $\\frac00$: $\\frac{e^x}{1}\\to1$.</p><p>(c) Simplifica primeiro: $\\frac{e^{3x}-1}{x}$, $\\frac00$; Cauchy: $3e^{3x}\\to3$.</p><p>(d) $\\ln(2x-1)^3=3\\ln(2x-1)$; $\\frac00$; Cauchy: $\\dfrac{\\frac{6}{2x-1}}{2x+1}\\to\\frac63=2$.</p>"
+    },
+    {
+     "id": "ma11a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to0^+}x\\ln x$.",
+     "resposta": 0,
+     "tol": 0.001,
+     "explicacao": "$0\\times(-\\infty)$: escreve $\\frac{\\ln x}{1/x}$, aplica Cauchy: $\\frac{1/x}{-1/x^2}=-x\\to0$."
+    },
+    {
+     "id": "ma11b",
+     "tipo": "num",
+     "pontos": 2,
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to0}\\frac{xe^{3x}-x}{x^2}$.",
+     "resposta": 3,
+     "tol": 0.001,
+     "explicacao": "$\\frac00$ → RC: $\\frac{e^{3x}+3xe^{3x}-1}{2x}$, de novo $\\frac00$ → RC: $\\frac{6e^{3x}+9xe^{3x}}{2}\\to\\frac62=3$."
+    },
+    {
+     "id": "ma18e",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\lim_{x\\to+\\infty}\\frac{e^{1/x}-1}{1/x}$.",
+     "resposta": 1,
+     "tol": 0.001,
+     "explicacao": "$\\frac00$ → RC: $\\frac{-\\frac1{x^2}e^{1/x}}{-\\frac1{x^2}}=e^{1/x}\\to e^0=1$."
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "titulo": "Polinómios de Taylor e MacLaurin",
+   "aula": "Cálculo diferencial",
+   "min": 45,
+   "guia": "<p>A professora dá a fórmula no enunciado: $$P_n(x)=\\sum_{k=0}^{n}\\frac{f^{(k)}(a)}{k!}(x-a)^k=f(a)+f'(a)(x-a)+\\frac{f''(a)}{2!}(x-a)^2+\\dots$$ O polinómio de <b>MacLaurin</b> é o de Taylor com $a=0$.</p>\n<p><b>Passos:</b> (1) derivadas até à ordem $n$; (2) calcular em $a$; (3) dividir por $k!$; (4) para aproximar, substituir $x$.</p>\n<p>Ex. (frequência 2026): $f(x)=\\ln(x+1)$, grau 3 → $P_3(x)=x-\\frac{x^2}2+\\frac{x^3}3$; $\\ln(1{,}1)\\approx0{,}1-0{,}005+0{,}000333=0{,}09533$.</p>\n<p>Úteis: $e^x\\approx1+x+\\frac{x^2}2+\\frac{x^3}6$; $\\sin x\\approx x-\\frac{x^3}6$; $\\cos x\\approx1-\\frac{x^2}2$.</p>\n<p><b>Aproximação linear</b> = Taylor de grau 1: $f(x)\\approx f(a)+f'(a)(x-a)$.</p><!--teoria--><h4>Do PDF de teoria 8: aproximação linear e diferenciais</h4><ul><li><b>Aproximação linear</b> (pela reta tangente): $f(x)\\approx f(a)+f'(a)(x-a)$; $L(x)=f(a)+f'(a)(x-a)$ é a <b>linearização</b> de $f$ em $a$.</li><li><b>Diferencial:</b> $dy=f'(x)\\,dx$, com $dx=\\Delta x$; $\\Delta y=f(x+\\Delta x)-f(x)\\approx dy$, ou seja $f(x+dx)\\approx f(x)+dy$. É mais fácil calcular $dy$ do que $\\Delta y$.</li><li>Exemplos da professora: $\\sqrt{4{,}1}\\approx2+\\frac14(0{,}1)=2{,}025$ (real 2,0248); $\\sqrt[3]{8{,}2}\\approx2+\\frac1{12}(0{,}2)\\approx2{,}0167$, $dy\\approx0{,}0167$ (real 2,0164).</li><li><b>Taylor de grau $n$</b> em $a$: $T_n(x)=f(a)+f'(a)(x-a)+\\frac{f''(a)}{2!}(x-a)^2+\\dots+\\frac{f^{(n)}(a)}{n!}(x-a)^n$, com $T_n^{(k)}(a)=f^{(k)}(a)$.</li></ul><!--aula2--><h4>Da «Parte aula» de 11 dez (VIP)</h4><p>$0!=1$, $1!=1$, $n!=n(n-1)\\cdots2\\cdot1$ ($3!=6$, $4!=24$, $5!=120$). Quando $a=0$, o polinómio de Taylor chama-se <b>polinómio de MacLaurin</b>. ⚠ Para aproximar $e^{0,3}$ com $f(x)=e^{3x}$, usa-se $x=0{,}1$ (porque $3\\times0{,}1=0{,}3$), não $x=0{,}3$.</p>",
+   "conceitos": [
+    [
+     "MacLaurin",
+     "Polinómio de Taylor em torno de a = 0."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "m6a",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Determine o polinómio de MacLaurin de grau 3 de $f(x)=\\ln(x+1)$ e use-o para obter um valor aproximado de $\\ln(1{,}1)$.",
+     "criterios": [
+      "$f(0)=0$, $f'(0)=1$, $f''(0)=-1$, $f'''(0)=2$",
+      "$P_3=x-\\frac{x^2}{2}+\\frac{x^3}{3}$",
+      "$x=0{,}1$: $\\approx0{,}0953$"
+     ],
+     "modelo": "<p>$f'(x)=\\frac1{1+x}$, $f''(x)=-\\frac1{(1+x)^2}$, $f'''(x)=\\frac2{(1+x)^3}$. Em $0$: $0,1,-1,2$.</p><p>$P_3(x)=x-\\dfrac{x^2}{2}+\\dfrac{2x^3}{6}=x-\\dfrac{x^2}2+\\dfrac{x^3}3$.</p><p>$\\ln(1{,}1)=f(0{,}1)\\approx0{,}1-0{,}005+0{,}000\\overline3\\approx0{,}0953$.</p>"
+    },
+    {
+     "id": "m6b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Use o polinómio de MacLaurin de grau 3 de $e^x$ para aproximar $e^{0,1}$ (4 casas decimais).",
+     "resposta": 1.1052,
+     "tol": 0.0002,
+     "explicacao": "$1+0{,}1+\\frac{0{,}01}{2}+\\frac{0{,}001}{6}=1{,}10517$."
+    },
+    {
+     "id": "m6c",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Use o polinómio de MacLaurin de grau 2 de $\\sqrt{1+x}$ para aproximar $\\sqrt{1{,}2}$ (3 casas decimais).",
+     "resposta": 1.095,
+     "tol": 0.001,
+     "explicacao": "$P_2(x)=1+\\frac x2-\\frac{x^2}{8}$; $x=0{,}2$: $1+0{,}1-0{,}005=1{,}095$."
+    },
+    {
+     "id": "m6d",
+     "tipo": "mc",
+     "enunciado": "No polinómio de MacLaurin de $\\cos x$, o coeficiente de $x^2$ é…",
+     "opcoes": [
+      "$1$",
+      "$\\tfrac12$",
+      "$-\\tfrac12$",
+      "$0$"
+     ],
+     "correta": 2,
+     "explicacao": "$f''(x)=-\\cos x$, $f''(0)=-1$; dividido por $2!$: $-\\tfrac12$."
+    },
+    {
+     "id": "m6e",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Determine o polinómio de Taylor de grau 2 de $f(x)=\\sqrt x$ em torno de $a=4$ e use-o para aproximar $\\sqrt{4{,}1}$.",
+     "criterios": [
+      "$f(4)=2$, $f'(4)=\\frac14$, $f''(4)=-\\frac1{32}$",
+      "$P_2=2+\\frac{x-4}{4}-\\frac{(x-4)^2}{64}$",
+      "$\\approx2{,}0248$"
+     ],
+     "modelo": "<p>$f'(x)=\\frac1{2\\sqrt x}$, $f''(x)=-\\frac1{4x^{3/2}}$. Em $4$: $2$, $\\frac14$, $-\\frac1{32}$.</p><p>$P_2(x)=2+\\dfrac{x-4}{4}-\\dfrac{(x-4)^2}{64}$. Com $x=4{,}1$: $2+0{,}025-0{,}000156\\approx2{,}0248$.</p>"
+    },
+    {
+     "id": "f23",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "<b>Ficha de cálculo diferencial, ex. 23.</b> Use a aproximação linear de $f(x)=\\sqrt x$ em torno de $a=4$ para estimar $\\sqrt{4{,}1}$ (4 casas decimais).",
+     "resposta": 2.025,
+     "tol": 0.0005,
+     "explicacao": "$f(4)=2$, $f'(4)=\\frac14$. $\\sqrt{4{,}1}\\approx2+\\frac14(0{,}1)=2{,}025$."
+    },
+    {
+     "id": "f24",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "<b>Ficha de cálculo diferencial, ex. 24.</b> $f(x)=\\sqrt[3]{x}$. (a) Use a aproximação linear em $a=8$ para estimar $\\sqrt[3]{8{,}2}$. (b) Calcule o diferencial $dy$ para $dx=0{,}2$.",
+     "criterios": [
+      "$f(8)=2$",
+      "$f'(x)=\\frac{1}{3x^{2/3}}$, $f'(8)=\\frac1{12}$",
+      "$\\sqrt[3]{8,2}\\approx2+\\frac{0,2}{12}\\approx2{,}0167$",
+      "$dy=f'(8)dx=\\frac1{60}\\approx0{,}0167$"
+     ],
+     "modelo": "<p>(a) $f(8)=2$; $f'(x)=\\frac13x^{-2/3}$, $f'(8)=\\frac1{3\\cdot4}=\\frac1{12}$. $\\sqrt[3]{8{,}2}\\approx2+\\frac{1}{12}\\cdot0{,}2=2+\\frac1{60}\\approx2{,}0167$.</p><p>(b) $dy=f'(8)\\,dx=\\frac{0{,}2}{12}=\\frac1{60}\\approx0{,}0167$.</p>"
+    },
+    {
+     "id": "f25",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "<b>Ficha de cálculo diferencial, ex. 25.</b> Encontre o polinómio de Taylor de ordem 4 de $f(x)=\\ln(1+x)$ em torno de $a=0$.",
+     "criterios": [
+      "Derivadas em 0: $0,1,-1,2,-6$",
+      "Dividir por $k!$",
+      "$P_4=x-\\frac{x^2}2+\\frac{x^3}3-\\frac{x^4}4$"
+     ],
+     "modelo": "<p>$f(0)=0$, $f'(0)=1$, $f''(0)=-1$, $f'''(0)=2$, $f^{(4)}(0)=-6$. $P_4(x)=x-\\frac{x^2}{2}+\\frac{2x^3}{6}-\\frac{6x^4}{24}=x-\\frac{x^2}2+\\frac{x^3}3-\\frac{x^4}4$.</p>"
+    },
+    {
+     "id": "f26",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "<b>Ficha de cálculo diferencial, ex. 26.</b> $f(x)=e^{-x}$. (a) Polinómio de Taylor de ordem 4 em $x=0$. (b) Use-o para aproximar $e^{-0,2}$. (c) Compare com o valor real e calcule o erro absoluto.",
+     "criterios": [
+      "$P_4=1-x+\\frac{x^2}2-\\frac{x^3}6+\\frac{x^4}{24}$",
+      "$P_4(0,2)\\approx0{,}818733$",
+      "Valor real $\\approx0{,}818731$",
+      "Erro $\\approx2{,}6\\times10^{-6}$"
+     ],
+     "modelo": "<p>(a) As derivadas alternam: $f^{(k)}(0)=(-1)^k$. $P_4(x)=1-x+\\frac{x^2}{2}-\\frac{x^3}{6}+\\frac{x^4}{24}$.</p><p>(b) $P_4(0{,}2)=1-0{,}2+0{,}02-0{,}001333+0{,}0000667\\approx0{,}818733$.</p><p>(c) $e^{-0{,}2}\\approx0{,}818731$. Erro absoluto $\\approx2{,}6\\times10^{-6}$.</p>"
+    },
+    {
+     "id": "f27",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "<b>Ficha de cálculo diferencial, ex. 27.</b> $f(x)=\\sqrt x$. (a) Polinómio de Taylor de ordem 3 em torno de $x=1$. (b) Use-o para aproximar $\\sqrt{1{,}1}$. (c) Estime o erro máximo usando o termo seguinte da série.",
+     "criterios": [
+      "$f(1)=1$, $f'(1)=\\frac12$, $f''(1)=-\\frac14$, $f'''(1)=\\frac38$",
+      "$P_3=1+\\frac{x-1}2-\\frac{(x-1)^2}8+\\frac{(x-1)^3}{16}$",
+      "$\\sqrt{1,1}\\approx1{,}0488125$",
+      "Termo seguinte: $\\frac{f^{(4)}(1)}{4!}(0,1)^4=-\\frac{15/16}{24}\\cdot10^{-4}\\approx3{,}9\\times10^{-6}$ em valor absoluto"
+     ],
+     "modelo": "<p>(a) $f'=\\frac12x^{-1/2}$, $f''=-\\frac14x^{-3/2}$, $f'''=\\frac38x^{-5/2}$. Em 1: $1,\\frac12,-\\frac14,\\frac38$. $P_3(x)=1+\\frac{x-1}{2}-\\frac{(x-1)^2}{8}+\\frac{(x-1)^3}{16}$.</p><p>(b) $x-1=0{,}1$: $1+0{,}05-0{,}00125+0{,}0000625=1{,}0488125$.</p><p>(c) $f^{(4)}=-\\frac{15}{16}x^{-7/2}$; termo seguinte $\\frac{-15/16}{24}(0{,}1)^4\\approx-3{,}9\\times10^{-6}$. O erro é no máximo cerca de $4\\times10^{-6}$ (o valor real é $1{,}0488088$).</p>"
+    },
+    {
+     "id": "f28",
+     "tipo": "mc",
+     "enunciado": "<b>Ficha de cálculo diferencial, ex. 28.</b> Sabe-se que $f(1)=1$ e $f'(x)=\\sqrt{x^2+3}$. Por aproximação linear, $f(1{,}1)\\approx$",
+     "opcoes": [
+      "$1{,}1$",
+      "$0{,}8$",
+      "$2{,}6$",
+      "$1{,}2$"
+     ],
+     "correta": 3,
+     "explicacao": "$f'(1)=\\sqrt4=2$. $f(1{,}1)\\approx f(1)+f'(1)\\cdot0{,}1=1+0{,}2=1{,}2$."
+    },
+    {
+     "id": "ma8f",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Use a aproximação linear de $f(x)=\\sqrt{x}$ em $a=4$ para estimar $\\sqrt{4{,}1}$.",
+     "resposta": 2.025,
+     "tol": 0.0005,
+     "explicacao": "$f(4)=2$, $f'(4)=\\frac14$: $2+\\frac14(0{,}1)=2{,}025$."
+    },
+    {
+     "id": "ma11c",
+     "tipo": "mc",
+     "enunciado": "Determine o polinómio de MacLaurin de grau 3 de $f(x)=e^{3x}$.",
+     "opcoes": [
+      "$1+3x+\\frac92x^2+\\frac92x^3$",
+      "$1+3x+9x^2+27x^3$",
+      "$1+3x+\\frac92x^2+\\frac{27}2x^3$",
+      "$1+x+\\frac{x^2}2+\\frac{x^3}6$"
+     ],
+     "correta": 0,
+     "explicacao": "$f(0)=1$, $f'(0)=3$, $f''(0)=9$, $f'''(0)=27$: $1+3x+\\frac9{2!}x^2+\\frac{27}{3!}x^3$."
+    },
+    {
+     "id": "ma11d",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Use $T_3$ de $e^{3x}$ (MacLaurin) para aproximar $e^{0,3}$ (4 casas decimais).",
+     "resposta": 1.3495,
+     "tol": 0.0005,
+     "explicacao": "$T_3(0{,}1)=1+0{,}3+\\frac92(0{,}01)+\\frac92(0{,}001)=1{,}3495$."
+    },
+    {
+     "id": "ma11e",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Use a aproximação linear de $e^{3x}$ em torno de $x=0$ para estimar $e^{0,3}$.",
+     "resposta": 1.3,
+     "tol": 0.001,
+     "explicacao": "$L(x)=1+3x$; $L(0{,}1)=1{,}3$."
+    },
+    {
+     "id": "ma11f",
+     "tipo": "mc",
+     "enunciado": "Determine o polinómio de Taylor de grau 2 de $f(x)=\\sqrt x$ em torno de $a=1$.",
+     "opcoes": [
+      "$1+\\frac12(x-1)-\\frac18(x-1)^2$",
+      "$1+\\frac12(x-1)-\\frac14(x-1)^2$",
+      "$1+\\frac12(x-1)+\\frac18(x-1)^2$",
+      "$1+\\frac12x-\\frac18x^2$"
+     ],
+     "correta": 0,
+     "explicacao": "$f(1)=1$, $f'(1)=\\frac12$, $f''(x)=-\\frac1{4x\\sqrt x}\\Rightarrow f''(1)=-\\frac14$; $\\frac{-1/4}{2!}=-\\frac18$."
+    },
+    {
+     "id": "ma11g",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Use esse polinómio para aproximar $\\sqrt{1{,}1}$ (5 casas decimais).",
+     "resposta": 1.04875,
+     "tol": 5e-05,
+     "explicacao": "$1+\\frac12(0{,}1)-\\frac18(0{,}01)=1{,}04875$."
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "titulo": "Primitivas: imediatas e por partes",
+   "aula": "Cálculo integral",
+   "min": 60,
+   "guia": "<h4>Imediatas (formulário)</h4><p>Procura a forma $u'\\cdot f(u)$: $\\int u'u^n=\\frac{u^{n+1}}{n+1}$, $\\int\\frac{u'}{u}=\\ln|u|$, $\\int u'e^u=e^u$, $\\int u'\\cos u=\\sin u$… Se falta uma constante, multiplica e divide.</p>\n<p>Ex.: $\\int\\frac{2e^x}{e^x+2}dx=2\\ln(e^x+2)+C$; $\\int\\frac{2x^3}{\\sqrt[5]{x^4-2}}dx=\\frac12\\int4x^3(x^4-2)^{-1/5}dx=\\frac58(x^4-2)^{4/5}+C$.</p>\n<h4>Por partes</h4><p>$$\\int u\\,v'\\,dx=u\\,v-\\int u'\\,v\\,dx$$ Escolhe para $u$ o que simplifica ao derivar (regra LIATE: Log, Inversas trig., Algébricas, Trig., Exponenciais).</p>\n<p>Ex. (frequência 2026): $\\int xe^x dx$: $u=x$, $v'=e^x$ → $xe^x-\\int e^xdx=e^x(x-1)+C$.</p>\n<p>Não te esqueças do <b>+ C</b>.</p><!--formulario--><h4>O formulário de primitivas (permitido na prova)</h4><table><tr><th>Função</th><th>Primitiva</th><th>Função</th><th>Primitiva</th></tr><tr><td>$f^pf'$</td><td>$\\dfrac{f^{p+1}}{p+1}+C$, $p\\ne-1$</td><td>$a^ff'$</td><td>$\\dfrac{a^f}{\\ln a}+C$</td></tr><tr><td>$\\dfrac{f'}{f}$</td><td>$\\ln|f|+C$</td><td>$f'\\cos f$</td><td>$\\sin f+C$</td></tr><tr><td>$f'\\sin f$</td><td>$-\\cos f+C$</td><td>$f'\\sec^2f$</td><td>$\\tan f+C$</td></tr><tr><td>$f'\\csc^2 f$</td><td>$-\\cot f+C$</td><td>$f'\\sec f\\tan f$</td><td>$\\sec f+C$</td></tr><tr><td>$\\dfrac{f'}{\\sqrt{1-f^2}}$</td><td>$\\arcsin f+C$</td><td>$\\dfrac{f'}{1+f^2}$</td><td>$\\arctan f+C$</td></tr><tr><td>$f'\\tan f$</td><td>$-\\ln|\\cos f|+C$</td><td>$f'\\cot f$</td><td>$\\ln|\\sin f|+C$</td></tr></table><p><b>Por partes:</b> $\\int f(x)g(x)\\,dx=F(x)g(x)-\\int F(x)g'(x)\\,dx+C$, onde $F$ é uma primitiva de $f$.</p><!--aula2--><h4>Da «Parte aula» de 11 dez: primitivas</h4><p>$F$ é uma primitiva de $f$ se $F'=f$. Notação: $F(x)=\\int f(x)dx$ ou $Pf(x)$. Como $(x+c)'=1$, $\\int1\\,dx=x+C$: há uma família de primitivas (por isso o $+C$, $C\\in\\mathbb R$). Tipos: imediatas, potências de funções trigonométricas, por partes, racionais, por substituição.</p><ol><li>$\\int k\\,dx=kx+C$: $\\int\\frac{\\sqrt3}\\pi dx=\\frac{\\sqrt3}\\pi x+C$; $\\int\\ln(\\sqrt2)dx=\\ln(\\sqrt2)x+C$.</li><li>$\\int x^pdx=\\frac{x^{p+1}}{p+1}+C$ ($p\\ne-1$): $\\int x^7dx=\\frac{x^8}8+C$; $\\int\\sqrt x\\,dx=\\frac23\\sqrt{x^3}+C$. Confirma derivando!</li><li>$\\int kx^pdx=k\\frac{x^{p+1}}{p+1}+C$: $\\int\\frac{\\sqrt3}5x^4dx=\\frac{\\sqrt3}{25}x^5+C$.</li><li>$\\int kf(x)dx=k\\int f(x)dx$.</li><li>$\\int f'e^fdx=e^f+C$: ajusta a constante para aparecer $f'$: $\\int e^{3x}dx=\\frac13\\int3e^{3x}dx=\\frac13e^{3x}+C$.</li><li>$\\int f'f^pdx=\\frac{f^{p+1}}{p+1}+C$ ($p\\ne-1$).</li></ol><p><b>Por partes</b> (PPP): $f$ = a que se primitiva, $g$ = a que se deriva. Ex.: $\\int\\ln x\\,dx$ com $f=1$, $g=\\ln x$: $x\\ln x-\\int x\\cdot\\frac1x dx=x\\ln x-x+C$.</p><!--aula3--><h4>Continuação da aula de 11 dez</h4><ol start=\"7\"><li>$\\int x^{-1}dx=\\int\\frac1x dx=\\ln|x|+C$</li><li>$\\int\\frac{f'}{1+f^2}dx=\\arctan f+C$ (ou $-\\text{arccot} f+C$)</li><li>⭐ $\\int\\frac{f'}{f}dx=\\ln|f|+C$: se $f>0$ sempre (ex.: $1+e^{5x}$), podes tirar o módulo.</li><li>$\\int\\frac{f'}{\\sqrt{1-f^2}}dx=\\arcsin f+C$ (ou $-\\arccos f+C$)</li></ol><p><b>Método da professora em todas as potências:</b> (1) escreve raízes como potências ($\\sqrt[n]{x^p}=x^{p/n}$) e passa o denominador para cima ($a^{-p}=\\frac1{a^p}$); (2) identifica $f$ e calcula $f'$ à parte (C.A.); (3) multiplica e divide pela constante que falta para aparecer $f'$ exatamente; (4) aplica a regra; (5) simplifica a fração de frações (dividir por $\\frac52$ é multiplicar por $\\frac25$).</p><p><b>Por partes:</b> $f$ = a parte «para primitivar», $g$ = a parte «para derivar». Com $x^2e^x$ aplica-se duas vezes. Com $x\\sin x$, $f=\\sin x\\Rightarrow F=-\\cos x$ e $g=x$.</p>",
+   "conceitos": [
+    [
+     "Primitivação por partes",
+     "∫u v' = u v − ∫u' v."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "m7a",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\int\\left(3x^2+\\frac2x-e^x\\right)dx$.",
+     "criterios": [
+      "$x^3$",
+      "$2\\ln|x|$",
+      "$-e^x$",
+      "$+C$"
+     ],
+     "modelo": "<p>$x^3+2\\ln|x|-e^x+C$.</p>"
+    },
+    {
+     "id": "m7b",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\int\\frac{2x}{x^2+5}dx$.",
+     "criterios": [
+      "Forma $u'/u$",
+      "$\\ln(x^2+5)+C$"
+     ],
+     "modelo": "<p>É da forma $\\frac{u'}{u}$ com $u=x^2+5$: $\\ln(x^2+5)+C$.</p>"
+    },
+    {
+     "id": "m7c",
+     "tipo": "mc",
+     "enunciado": "$\\displaystyle\\int e^{3x}dx=$",
+     "opcoes": [
+      "$3e^{3x}+C$",
+      "$\\tfrac13e^{3x}+C$",
+      "$e^{3x}+C$",
+      "$\\tfrac{e^{3x+1}}{3x+1}+C$"
+     ],
+     "correta": 1,
+     "explicacao": "$\\frac13\\int3e^{3x}dx=\\frac13e^{3x}+C$."
+    },
+    {
+     "id": "m7d",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\int x\\cos x\\,dx$.",
+     "criterios": [
+      "Por partes: $u=x$, $v'=\\cos x$",
+      "$x\\sin x-\\int\\sin x\\,dx$",
+      "$x\\sin x+\\cos x+C$"
+     ],
+     "modelo": "<p>$u=x$, $u'=1$; $v'=\\cos x$, $v=\\sin x$. $\\int x\\cos x\\,dx=x\\sin x-\\int\\sin x\\,dx=x\\sin x+\\cos x+C$.</p>"
+    },
+    {
+     "id": "m7e",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\int\\ln x\\,dx$.",
+     "criterios": [
+      "Por partes: $u=\\ln x$, $v'=1$",
+      "$x\\ln x-\\int1\\,dx$",
+      "$x\\ln x-x+C$"
+     ],
+     "modelo": "<p>$u=\\ln x$, $u'=\\frac1x$; $v'=1$, $v=x$. $\\int\\ln x\\,dx=x\\ln x-\\int x\\cdot\\frac1x\\,dx=x\\ln x-x+C$.</p>"
+    },
+    {
+     "id": "m7f",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\int x^2e^x\\,dx$.",
+     "criterios": [
+      "Partes duas vezes",
+      "$x^2e^x-2\\int xe^x dx$",
+      "$e^x(x^2-2x+2)+C$"
+     ],
+     "modelo": "<p>$u=x^2$, $v'=e^x$: $x^2e^x-\\int2xe^xdx$. E $\\int xe^xdx=e^x(x-1)$. Logo $x^2e^x-2e^x(x-1)+C=e^x(x^2-2x+2)+C$.</p>"
+    },
+    {
+     "id": "m7g",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\int\\left(\\frac{2x}{3}+\\frac{2x^3}{\\sqrt[5]{x^4-2}}-\\frac{2e^x}{e^x+2}\\right)dx$.",
+     "criterios": [
+      "$\\frac{x^2}{3}$",
+      "$\\frac58(x^4-2)^{4/5}$",
+      "$-2\\ln(e^x+2)$",
+      "$+C$"
+     ],
+     "modelo": "<p>$\\int\\frac{2x}3dx=\\frac{x^2}3$. $\\int2x^3(x^4-2)^{-1/5}dx=\\frac12\\cdot\\frac{(x^4-2)^{4/5}}{4/5}=\\frac58(x^4-2)^{4/5}$. $\\int\\frac{2e^x}{e^x+2}dx=2\\ln(e^x+2)$.</p><p>Resultado: $\\frac{x^2}3+\\frac58(x^4-2)^{4/5}-2\\ln(e^x+2)+C$.</p>"
+    },
+    {
+     "id": "p1a",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "<b>Ficha de primitivação, ex. 1 (a-h).</b> Calcule as primitivas: (a) $x^5+5x^4-x^2+5$; (b) $x+\\sqrt x$; (c) $\\frac1{x^2}+\\frac4{x^{3/2}}+2$; (d) $2^x$; (e) $\\frac{e^{1/x}}{x^2}$; (f) $\\frac{x^3}{a+x^4}$, $a\\ne0$; (g) $\\frac{e^{x+2}}{1+e^x}$; (h) $\\frac2{3x-5}$.",
+     "criterios": [
+      "(a) $\\frac{x^6}6+x^5-\\frac{x^3}3+5x$",
+      "(b) $\\frac{x^2}2+\\frac23x^{3/2}$; (c) $-\\frac1x-\\frac8{\\sqrt x}+2x$",
+      "(d) $\\frac{2^x}{\\ln2}$; (e) $-e^{1/x}$",
+      "(f) $\\frac14\\ln|a+x^4|$; (g) $e^2\\ln(1+e^x)$; (h) $\\frac23\\ln|3x-5|$",
+      "$+C$ em todas"
+     ],
+     "modelo": "<p>(a) $\\frac{x^6}{6}+x^5-\\frac{x^3}{3}+5x+C$. (b) $\\frac{x^2}{2}+\\frac23x^{3/2}+C$. (c) $-\\frac1x-\\frac{8}{\\sqrt x}+2x+C$ (porque $\\int4x^{-3/2}dx=-8x^{-1/2}$).</p><p>(d) $\\frac{2^x}{\\ln 2}+C$. (e) Forma $-u'e^u$ com $u=\\frac1x$, $u'=-\\frac1{x^2}$: $-e^{1/x}+C$.</p><p>(f) $\\frac14\\int\\frac{4x^3}{a+x^4}dx=\\frac14\\ln|a+x^4|+C$. (g) $e^{x+2}=e^2e^x$: $e^2\\ln(1+e^x)+C$. (h) $\\frac23\\int\\frac{3}{3x-5}dx=\\frac23\\ln|3x-5|+C$.</p>"
+    },
+    {
+     "id": "p1i",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "<b>Ficha de primitivação, ex. 1 (i-p).</b> Calcule as primitivas: (i) $\\frac{3}{\\sqrt[3]{(1-x)^5}}$; (j) $\\frac5{\\sqrt{3x-3}}-3$; (k) $\\frac1{\\sqrt x}+\\frac{\\sqrt{x^3}}5$; (l) $\\frac{\\ln x}x$; (m) $\\frac{(3+\\ln x)^2}x$; (n) $\\frac{x^2+3x+2}x$; (o) $\\frac3{\\sqrt x}-\\frac{x\\sqrt x}4$; (p) $2^x(1+2^x)^2$.",
+     "criterios": [
+      "(i) $\\frac92(1-x)^{-2/3}$; (j) $\\frac{10}3\\sqrt{3x-3}-3x$",
+      "(k) $2\\sqrt x+\\frac2{25}x^{5/2}$; (l) $\\frac{\\ln^2x}2$",
+      "(m) $\\frac{(3+\\ln x)^3}3$; (n) $\\frac{x^2}2+3x+2\\ln|x|$",
+      "(o) $6\\sqrt x-\\frac{x^{5/2}}{10}$; (p) $\\frac{(1+2^x)^3}{3\\ln2}$",
+      "$+C$"
+     ],
+     "modelo": "<p>(i) $3\\int(1-x)^{-5/3}dx=-3\\cdot\\frac{(1-x)^{-2/3}}{-2/3}=\\frac92(1-x)^{-2/3}+C$. (j) $\\frac53\\int3(3x-3)^{-1/2}dx-3x=\\frac{10}{3}\\sqrt{3x-3}-3x+C$.</p><p>(k) $2\\sqrt x+\\frac15\\cdot\\frac{x^{5/2}}{5/2}=2\\sqrt x+\\frac{2}{25}x^{5/2}+C$. (l) Forma $u'u$: $\\frac{\\ln^2x}{2}+C$. (m) $\\frac{(3+\\ln x)^3}{3}+C$.</p><p>(n) $\\int(x+3+\\frac2x)dx=\\frac{x^2}2+3x+2\\ln|x|+C$. (o) $6\\sqrt x-\\frac14\\cdot\\frac{x^{5/2}}{5/2}=6\\sqrt x-\\frac{x^{5/2}}{10}+C$. (p) $u=1+2^x$, $u'=2^x\\ln2$: $\\frac{1}{\\ln2}\\int u'u^2=\\frac{(1+2^x)^3}{3\\ln2}+C$.</p>"
+    },
+    {
+     "id": "p1q",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "<b>Ficha de primitivação, ex. 1 (q-x).</b> Calcule as primitivas: (q) $\\frac{4^x+x^33^x}{3^x}+\\frac3{e^x}$; (r) $(2x+6)^3$; (s) $\\frac5x$; (t) $xe^{x^2}$; (u) $\\frac{x\\ln(1+x^2)}{1+x^2}$; (v) $e^{3x}+\\frac1{e^{3x}}$; (w) $\\frac{e^{5x}}{e^{5x}+1}$; (x) $\\frac{8x}{\\sqrt{x^2+3}}$.",
+     "criterios": [
+      "(q) $\\frac{(4/3)^x}{\\ln(4/3)}+\\frac{x^4}4-3e^{-x}$",
+      "(r) $\\frac{(2x+6)^4}8$; (s) $5\\ln|x|$; (t) $\\frac{e^{x^2}}2$",
+      "(u) $\\frac{\\ln^2(1+x^2)}4$; (v) $\\frac{e^{3x}}3-\\frac{e^{-3x}}3$",
+      "(w) $\\frac15\\ln(e^{5x}+1)$; (x) $8\\sqrt{x^2+3}$",
+      "$+C$"
+     ],
+     "modelo": "<p>(q) Simplifica: $(\\frac43)^x+x^3+3e^{-x}$, logo $\\frac{(4/3)^x}{\\ln(4/3)}+\\frac{x^4}4-3e^{-x}+C$.</p><p>(r) $\\frac12\\int2(2x+6)^3dx=\\frac{(2x+6)^4}{8}+C$. (s) $5\\ln|x|+C$. (t) $\\frac12\\int2xe^{x^2}dx=\\frac{e^{x^2}}2+C$.</p><p>(u) $u=\\ln(1+x^2)$, $u'=\\frac{2x}{1+x^2}$: $\\frac12\\int u'u=\\frac{\\ln^2(1+x^2)}4+C$. (v) $\\frac{e^{3x}}3-\\frac{e^{-3x}}3+C$. (w) $\\frac15\\ln(e^{5x}+1)+C$. (x) $4\\int2x(x^2+3)^{-1/2}dx=8\\sqrt{x^2+3}+C$.</p>"
+    },
+    {
+     "id": "p2a",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "<b>Ficha de primitivação, ex. 2 (a-d).</b> Por partes: (a) $xe^x$; (b) $x^2e^x$; (c) $e^{-x}(x^2+3)$; (d) $\\left(\\frac x{e^x}\\right)^2$.",
+     "criterios": [
+      "(a) $e^x(x-1)$",
+      "(b) $e^x(x^2-2x+2)$",
+      "(c) $-e^{-x}(x^2+2x+5)$",
+      "(d) $-\\frac{e^{-2x}}4(2x^2+2x+1)$",
+      "$+C$"
+     ],
+     "modelo": "<p>(a) $u=x$, $v'=e^x$: $xe^x-e^x+C$. (b) Duas vezes: $x^2e^x-2(x-1)e^x=e^x(x^2-2x+2)+C$.</p><p>(c) $u=x^2+3$, $v'=e^{-x}$: $-e^{-x}(x^2+3)+\\int2xe^{-x}dx=-e^{-x}(x^2+3)-2e^{-x}(x+1)=-e^{-x}(x^2+2x+5)+C$.</p><p>(d) $x^2e^{-2x}$: $u=x^2$, $v=-\\frac12e^{-2x}$, e de novo por partes: $-\\frac{e^{-2x}}{4}(2x^2+2x+1)+C$.</p>"
+    },
+    {
+     "id": "p2e",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "<b>Ficha de primitivação, ex. 2 (e-h).</b> Por partes: (e) $e^{3x}(2x+3)$; (f) $\\ln x$; (g) $(2x+3)\\ln x$; (h) $\\sqrt{x-2}\\,\\ln(x-2)$.",
+     "criterios": [
+      "(e) $\\frac{e^{3x}}9(6x+7)$",
+      "(f) $x\\ln x-x$",
+      "(g) $(x^2+3x)\\ln x-\\frac{x^2}2-3x$",
+      "(h) $\\frac23(x-2)^{3/2}\\ln(x-2)-\\frac49(x-2)^{3/2}$",
+      "$+C$"
+     ],
+     "modelo": "<p>(e) $u=2x+3$, $v=\\frac{e^{3x}}3$: $\\frac{(2x+3)e^{3x}}3-\\frac23\\cdot\\frac{e^{3x}}3=\\frac{e^{3x}}{9}(6x+7)+C$.</p><p>(f) $u=\\ln x$, $v'=1$: $x\\ln x-x+C$. (g) $u=\\ln x$, $v=x^2+3x$: $(x^2+3x)\\ln x-\\int(x+3)dx=(x^2+3x)\\ln x-\\frac{x^2}2-3x+C$.</p><p>(h) $u=\\ln(x-2)$, $v=\\frac23(x-2)^{3/2}$: $\\frac23(x-2)^{3/2}\\ln(x-2)-\\frac23\\int(x-2)^{1/2}dx=\\frac23(x-2)^{3/2}\\ln(x-2)-\\frac49(x-2)^{3/2}+C$.</p>"
+    },
+    {
+     "id": "p3",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "<b>Ficha de primitivação, ex. 3 e 4.</b> (3) Primitiva de $f(x)=x+3$ cujo gráfico passa por $(1,2)$. (4) Primitiva de $f(x)=x^3+2x^2$ cujo gráfico passa por $(0,8)$.",
+     "criterios": [
+      "$F(x)=\\frac{x^2}2+3x+C$; $F(1)=2\\Rightarrow C=-\\frac32$",
+      "$F(x)=\\frac{x^4}4+\\frac{2x^3}3+C$; $F(0)=8\\Rightarrow C=8$"
+     ],
+     "modelo": "<p>(3) $F(x)=\\frac{x^2}{2}+3x+C$; $F(1)=\\frac12+3+C=2\\Rightarrow C=-\\frac32$. $F(x)=\\frac{x^2}2+3x-\\frac32$.</p><p>(4) $F(x)=\\frac{x^4}{4}+\\frac{2x^3}{3}+C$; $F(0)=C=8$. $F(x)=\\frac{x^4}4+\\frac{2x^3}3+8$.</p>"
+    },
+    {
+     "id": "p5",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "<b>Ficha de primitivação, ex. 5.</b> $f(x)=\\frac{\\ln(x^2)}{3x+e^x}+1$ e $g(x)=\\frac{2}{3x^2+xe^x}-\\frac{(3+e^x)\\ln(x^2)}{(3x+e^x)^2}$. Verifique que $f$ é uma primitiva de $g$.",
+     "criterios": [
+      "Basta mostrar que $f'=g$",
+      "Regra do quociente",
+      "$(\\ln x^2)'=\\frac2x$",
+      "Simplificar $\\frac{2/x}{3x+e^x}=\\frac{2}{3x^2+xe^x}$"
+     ],
+     "modelo": "<p>Basta verificar que $f'(x)=g(x)$. Pela regra do quociente: $f'(x)=\\dfrac{\\frac2x(3x+e^x)-\\ln(x^2)(3+e^x)}{(3x+e^x)^2}=\\dfrac{2}{x(3x+e^x)}-\\dfrac{(3+e^x)\\ln(x^2)}{(3x+e^x)^2}$, e $x(3x+e^x)=3x^2+xe^x$. Logo $f'=g$ e $f$ é primitiva de $g$.</p>"
+    },
+    {
+     "id": "ma11h",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\displaystyle\\int\\left(xe^{2x^2+\\pi}-x^3e^{5-3x^4}\\right)dx$.",
+     "opcoes": [
+      "$\\frac14e^{2x^2+\\pi}+\\frac1{12}e^{5-3x^4}+C$",
+      "$\\frac14e^{2x^2+\\pi}-\\frac1{12}e^{5-3x^4}+C$",
+      "$4e^{2x^2+\\pi}+12e^{5-3x^4}+C$",
+      "$\\frac12e^{2x^2+\\pi}+\\frac14e^{5-3x^4}+C$"
+     ],
+     "correta": 0,
+     "explicacao": "$\\frac14\\int4xe^{2x^2+\\pi}dx-\\left(-\\frac1{12}\\right)\\int(-12x^3)e^{5-3x^4}dx$. ⚠ O sinal do segundo termo fica $+$."
+    },
+    {
+     "id": "ma11i",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\displaystyle\\int\\frac{8x^3}{\\sqrt[4]{(3x^4-7)^3}}dx$.",
+     "opcoes": [
+      "$\\frac83\\sqrt[4]{3x^4-7}+C$",
+      "$\\frac23\\sqrt[4]{3x^4-7}+C$",
+      "$\\frac{32}3\\sqrt[4]{3x^4-7}+C$",
+      "$\\frac83\\sqrt[4]{(3x^4-7)^3}+C$"
+     ],
+     "correta": 0,
+     "explicacao": "$=\\frac8{12}\\int12x^3(3x^4-7)^{-3/4}dx=\\frac23\\cdot\\frac{(3x^4-7)^{1/4}}{1/4}=\\frac83\\sqrt[4]{3x^4-7}+C$."
+    },
+    {
+     "id": "ma11j",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\int\\ln x\\,dx$.",
+     "opcoes": [
+      "$x\\ln x-x+C$",
+      "$\\frac1x+C$",
+      "$x\\ln x+x+C$",
+      "$\\frac{\\ln^2x}2+C$"
+     ],
+     "correta": 0,
+     "explicacao": "Por partes com $f=1\\Rightarrow F=x$ e $g=\\ln x\\Rightarrow g'=\\frac1x$."
+    },
+    {
+     "id": "ma11k",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\int5x(7-2x^2)^{3/2}dx$.",
+     "opcoes": [
+      "$-\\frac12\\sqrt{(7-2x^2)^5}+C$",
+      "$\\frac12\\sqrt{(7-2x^2)^5}+C$",
+      "$-\\frac54\\sqrt{(7-2x^2)^5}+C$",
+      "$-\\frac18(7-2x^2)^{5/2}+C$"
+     ],
+     "correta": 0,
+     "explicacao": "$5\\cdot\\left(-\\frac14\\right)\\int(-4x)(7-2x^2)^{3/2}dx=-\\frac54\\cdot\\frac{(7-2x^2)^{5/2}}{5/2}=-\\frac12\\sqrt{(7-2x^2)^5}+C$."
+    },
+    {
+     "id": "ma11l",
+     "tipo": "mc",
+     "enunciado": "(TPC da professora) Calcule $\\displaystyle\\int\\frac{2x}{\\sqrt[4]{3x^2+7}}dx$.",
+     "opcoes": [
+      "$\\frac49\\sqrt[4]{(3x^2+7)^3}+C$",
+      "$\\frac43\\sqrt[4]{(3x^2+7)^3}+C$",
+      "$\\frac13\\sqrt[4]{(3x^2+7)^3}+C$",
+      "$\\frac49\\sqrt[4]{3x^2+7}+C$"
+     ],
+     "correta": 0,
+     "explicacao": "$\\frac13\\int6x(3x^2+7)^{-1/4}dx=\\frac13\\cdot\\frac{(3x^2+7)^{3/4}}{3/4}=\\frac49(3x^2+7)^{3/4}+C$."
+    },
+    {
+     "id": "ma11m",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\displaystyle\\int\\frac{6x+4}{3x^2+4x}dx$.",
+     "opcoes": [
+      "$\\ln|3x^2+4x|+C$",
+      "$\\frac{1}{3x^2+4x}+C$",
+      "$6\\ln|3x^2+4x|+C$",
+      "$\\arctan(3x^2+4x)+C$"
+     ],
+     "correta": 0,
+     "explicacao": "O numerador é a derivada do denominador: $\\int\\frac{f'}f=\\ln|f|$."
+    },
+    {
+     "id": "ma11n",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\displaystyle\\int\\frac{5-\\sqrt{1-x^2}}{\\sqrt{1-x^2}}dx$.",
+     "opcoes": [
+      "$5\\arcsin x-x+C$",
+      "$5\\arcsin x+C$",
+      "$5\\arccos x-x+C$",
+      "$-5\\arcsin x-x+C$"
+     ],
+     "correta": 0,
+     "explicacao": "Separa: $5\\int\\frac1{\\sqrt{1-x^2}}dx-\\int1\\,dx=5\\arcsin x-x+C$."
+    },
+    {
+     "id": "ma11o",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\int x\\sin x\\,dx$.",
+     "opcoes": [
+      "$-x\\cos x+\\sin x+C$",
+      "$x\\cos x-\\sin x+C$",
+      "$-x\\cos x-\\sin x+C$",
+      "$\\frac{x^2}2\\sin x+C$"
+     ],
+     "correta": 0,
+     "explicacao": "Partes com $f=\\sin x$ ($F=-\\cos x$), $g=x$ ($g'=1$): $-x\\cos x+\\int\\cos x\\,dx$."
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "titulo": "Integrais definidos, Barrow e áreas",
+   "aula": "Cálculo integral",
+   "min": 55,
+   "guia": "<p><b>Regra de Barrow:</b> se $F$ é primitiva de $f$, $$\\int_a^b f(x)\\,dx=F(b)-F(a)$$</p>\n<h4>Áreas</h4><ol><li>Esboça as curvas e encontra os pontos de interseção (iguala as equações).</li><li>Em cada intervalo, identifica a curva de <b>cima</b>.</li><li>Área $=\\int_a^b(\\text{cima}-\\text{baixo})\\,dx$. Se a região muda de curva, divide o integral.</li></ol>\n<p>Ex. (frequência 2026): $y=\\sqrt x$, $y=6-x$, $x=1$. Interseção: $\\sqrt x=6-x\\Rightarrow x=4$. Área $=\\int_1^4(6-x-\\sqrt x)dx=\\left[6x-\\frac{x^2}2-\\frac23x^{3/2}\\right]_1^4=\\frac{35}{6}$.</p>\n<h4>Derivada de um integral (Teorema Fundamental)</h4><p>$$\\left(\\int_a^x f(t)\\,dt\\right)'=f(x)$$ Ex.: $\\left(\\int_0^x(\\arcsin(9t+t^3)-e^{t^2})dt\\right)'=\\arcsin(9x+x^3)-e^{x^2}$.</p>\n<p>Propriedades: $\\int_a^a=0$; $\\int_a^b=-\\int_b^a$; $\\int_a^b=\\int_a^c+\\int_c^b$ (tens a folha de propriedades).</p><!--teoria--><h4>Do PDF de teoria 9 e das «Propriedades do integral definido»</h4><ul><li>$\\int_a^b f(x)\\,dx$ é o integral de Riemann; $f$ é a função integranda e $[a,b]$ o intervalo de integração. Se $f$ é contínua em $[a,b]$, o integral existe e é único; se além disso $f\\ge0$, é a área entre o gráfico, $x=a$, $x=b$ e o eixo dos $xx$.</li><li><b>Propriedades:</b> (1) não depende da variável: $\\int_a^bf(x)dx=\\int_a^bf(t)dt$; (2) $\\int_a^b=\\int_a^c+\\int_c^b$; (3) aditividade $\\int(f+g)=\\int f+\\int g$; (4) homogeneidade $\\int kf=k\\int f$; (5) $f\\ge0\\Rightarrow\\int_a^bf\\ge0$; (6) $f\\le g\\Rightarrow\\int f\\le\\int g$; (7) $\\int_b^af=-\\int_a^bf$.</li><li><b>Indefinido vs definido:</b> $g(x)=\\int_a^xf(t)dt$ é uma <b>função</b>; $\\int_a^bf(x)dx$ é um <b>número</b>.</li><li><b>TFC, parte 1:</b> se $f$ é contínua em $[a,b]$, $g(x)=\\int_a^xf(t)dt$ é contínua em $[a,b]$, derivável em $]a,b[$ e $g'(x)=f(x)$. <b>Parte 2 (Regra de Barrow):</b> $\\int_a^bf(x)dx=F(b)-F(a)$, com $F'=f$.</li><li><b>Áreas:</b> entre $f$ (em cima) e $g$ (em baixo): $A=\\int_a^b(f(x)-g(x))dx$. Se as curvas trocam de posição em $c$, parte-se o integral: $A=\\int_a^c(h-g)\\,dx+\\int_c^b(f-g)\\,dx$.</li></ul><!--aula3--><h4>Da «Parte aula» de 18 dez</h4><ul><li>Integral indefinido $F(x)=\\int_a^xf(t)dt$ é uma <b>função</b>; integral definido $\\int_a^bf(x)dx$ é um <b>valor numérico</b>; $a$ e $b$ são os extremos do integral.</li><li><b>TFC, parte a):</b> $\\left(\\int_a^xf(t)dt\\right)'=f(x)$: basta trocar $t$ por $x$. Ex.: $\\left(\\int_0^x e^{t^3-4}+\\arcsin(2e^t+\\pi)\\,dt\\right)'=e^{x^3-4}+\\arcsin(2e^x+\\pi)$; com o limite superior $s$, a resposta fica em $s$.</li><li><b>Regra de Barrow</b> serve para calcular áreas de forma exata: $\\left[F(x)\\right]_a^b=F(b)-F(a)$. Cuidado com os parênteses ao substituir o limite inferior (o sinal de menos aplica-se a tudo).</li><li><b>Áreas:</b> «curva que está por cima» menos «curva que está por baixo». Para os limites de integração resolve as interseções (ex. 5: $x^2=2\\Rightarrow x=-\\sqrt2$; $x^2=-x+2\\Rightarrow x=1$). Quando a curva passa abaixo do eixo, parte o integral nos zeros (ex. 3c: zeros em $-1$ e $3$; na parte de baixo integra-se $0-(x^2-2x-3)$). $(-\\sqrt2)^3=-2\\sqrt2$. Resultado em u.a. (unidades de área).</li></ul>",
+   "conceitos": [
+    [
+     "Regra de Barrow",
+     "∫ de a a b de f = F(b) − F(a)."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "m8a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\int_0^1(2x+1)\\,dx$.",
+     "resposta": 2,
+     "tol": 0.001,
+     "explicacao": "$[x^2+x]_0^1=2$."
+    },
+    {
+     "id": "m8b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\int_1^e\\frac1x\\,dx$.",
+     "resposta": 1,
+     "tol": 0.001,
+     "explicacao": "$[\\ln x]_1^e=1-0=1$."
+    },
+    {
+     "id": "m8c",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule a área da região delimitada por $y=x^2$ e $y=2x$ (em decimal, 3 casas).",
+     "resposta": 1.333,
+     "tol": 0.002,
+     "explicacao": "Interseções: $x^2=2x\\Rightarrow x=0,2$. Em $[0,2]$, $2x\\ge x^2$. Área $=\\int_0^2(2x-x^2)dx=4-\\frac83=\\frac43$."
+    },
+    {
+     "id": "m8d",
+     "tipo": "mc",
+     "enunciado": "Se $F(x)=\\displaystyle\\int_0^x e^{t^2}dt$, então $F'(x)=$",
+     "opcoes": [
+      "$2xe^{x^2}$",
+      "$e^{x^2}$",
+      "$e^{x^2}-1$",
+      "$\\frac{e^{x^2}}{2x}$"
+     ],
+     "correta": 1,
+     "explicacao": "Teorema Fundamental do Cálculo: $F'(x)=e^{x^2}$."
+    },
+    {
+     "id": "m8e",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Calcule a área da região do plano delimitada por $y=\\sqrt x$, $y=6-x$ e $x=1$.",
+     "criterios": [
+      "Interseção $\\sqrt x=6-x\\Rightarrow x=4$",
+      "Curva de cima: $6-x$",
+      "$\\int_1^4(6-x-\\sqrt x)dx$",
+      "Primitiva e Barrow",
+      "$=\\frac{35}6$"
+     ],
+     "modelo": "<p>Interseção: $\\sqrt x=6-x\\Rightarrow x=4$ (a solução $x=9$ não serve, porque $6-9<0$). Em $[1,4]$, $6-x\\ge\\sqrt x$.</p><p>$A=\\int_1^4(6-x-\\sqrt x)\\,dx=\\left[6x-\\tfrac{x^2}{2}-\\tfrac23x^{3/2}\\right]_1^4=\\left(24-8-\\tfrac{16}3\\right)-\\left(6-\\tfrac12-\\tfrac23\\right)=\\tfrac{35}{6}$.</p>"
+    },
+    {
+     "id": "m8f",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule a área da região delimitada por $y=4-x^2$ e o eixo dos $xx$ (em decimal, 3 casas).",
+     "resposta": 10.667,
+     "tol": 0.002,
+     "explicacao": "Zeros: $x=\\pm2$. $\\int_{-2}^2(4-x^2)dx=\\left[4x-\\frac{x^3}3\\right]_{-2}^2=\\frac{32}{3}$."
+    },
+    {
+     "id": "m8g",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\int_0^1xe^x\\,dx$.",
+     "resposta": 1,
+     "tol": 0.001,
+     "explicacao": "$[e^x(x-1)]_0^1=0-(-1)=1$."
+    },
+    {
+     "id": "i1a",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "<b>Ficha de cálculo integral, ex. 1 (a-f).</b> Calcule: (a) $\\int_a^bdx$; (b) $\\int_0^1\\frac1{1+x}dx$; (c) $\\int_{-2}^{-1}\\frac1{x^3}dx$; (d) $\\int_{-1/2}^0e^{-2x}dx$; (e) $\\int_0^1x\\cos(x^2)dx$; (f) $\\int_0^{1/2}\\frac1{4x^2+1}dx$.",
+     "criterios": [
+      "(a) $b-a$; (b) $\\ln2$",
+      "(c) $-\\frac38$",
+      "(d) $\\frac{e-1}2$",
+      "(e) $\\frac{\\sin1}2$; (f) $\\frac\\pi8$"
+     ],
+     "modelo": "<p>(a) $[x]_a^b=b-a$. (b) $[\\ln(1+x)]_0^1=\\ln2$. (c) $\\left[-\\frac1{2x^2}\\right]_{-2}^{-1}=-\\frac12+\\frac18=-\\frac38$.</p><p>(d) $\\left[-\\frac{e^{-2x}}2\\right]_{-1/2}^0=-\\frac12+\\frac e2=\\frac{e-1}{2}$. (e) $\\left[\\frac{\\sin(x^2)}2\\right]_0^1=\\frac{\\sin1}{2}$. (f) $\\left[\\frac12\\arctan(2x)\\right]_0^{1/2}=\\frac12\\cdot\\frac\\pi4=\\frac\\pi8$.</p>"
+    },
+    {
+     "id": "i1g",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "<b>Ficha de cálculo integral, ex. 1 (g-l).</b> Calcule: (g) $\\int_{\\pi/6}^{\\pi/4}\\sec^2y\\,dy$; (h) $\\int_1^e\\frac{\\sin(\\ln x)}xdx$; (i) $\\int_1^e\\frac{\\ln^2x}xdx$; (j) $\\int_0^1\\frac{\\arctan z}{1+z^2}dz$; (k) $\\int_0^{\\pi/3}\\sin^4x\\cos x\\,dx$; (l) $\\int_0^1\\frac x{\\sqrt{1+x^2}}dx$.",
+     "criterios": [
+      "(g) $1-\\frac{\\sqrt3}3$; (h) $1-\\cos1$",
+      "(i) $\\frac13$; (j) $\\frac{\\pi^2}{32}$",
+      "(k) $\\frac{9\\sqrt3}{160}$",
+      "(l) $\\sqrt2-1$"
+     ],
+     "modelo": "<p>(g) $[\\tan y]_{\\pi/6}^{\\pi/4}=1-\\frac{\\sqrt3}3$. (h) $[-\\cos(\\ln x)]_1^e=1-\\cos1$. (i) $\\left[\\frac{\\ln^3x}3\\right]_1^e=\\frac13$.</p><p>(j) $\\left[\\frac{\\arctan^2z}{2}\\right]_0^1=\\frac{(\\pi/4)^2}{2}=\\frac{\\pi^2}{32}$. (k) $\\left[\\frac{\\sin^5x}5\\right]_0^{\\pi/3}=\\frac{(\\sqrt3/2)^5}{5}=\\frac{9\\sqrt3}{160}$. (l) $[\\sqrt{1+x^2}]_0^1=\\sqrt2-1$.</p>"
+    },
+    {
+     "id": "i2a",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "<b>Ficha de cálculo integral, ex. 2 (a-f).</b> Calcule: (a) $\\int_1^3(x^2-3x)dx$; (b) $\\int_0^1(x^3+2x+1)dx$; (c) $\\int_1^9\\frac1{\\sqrt x}dx$; (d) $\\int_0^1\\sqrt{2x+1}dx$; (e) $\\int_0^1(e^{2x}-e^{-2x})dx$; (f) $\\int_0^1xe^{-x^2}dx$.",
+     "criterios": [
+      "(a) $-\\frac{10}3$; (b) $\\frac94$",
+      "(c) $4$; (d) $\\sqrt3-\\frac13$",
+      "(e) $\\frac{e^2+e^{-2}}2-1$",
+      "(f) $\\frac{1-e^{-1}}2$"
+     ],
+     "modelo": "<p>(a) $\\left[\\frac{x^3}3-\\frac{3x^2}2\\right]_1^3=\\left(9-\\frac{27}2\\right)-\\left(\\frac13-\\frac32\\right)=-\\frac{10}{3}$. (b) $\\frac14+1+1=\\frac94$. (c) $[2\\sqrt x]_1^9=6-2=4$.</p><p>(d) $\\left[\\frac{(2x+1)^{3/2}}3\\right]_0^1=\\frac{3\\sqrt3-1}{3}=\\sqrt3-\\frac13$. (e) $\\left[\\frac{e^{2x}+e^{-2x}}2\\right]_0^1=\\frac{e^2+e^{-2}}{2}-1\\approx2{,}76$. (f) $\\left[-\\frac{e^{-x^2}}2\\right]_0^1=\\frac{1-e^{-1}}2$.</p>"
+    },
+    {
+     "id": "i2g",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "<b>Ficha de cálculo integral, ex. 2 (g-l).</b> Calcule: (g) $\\int_0^1\\frac{e^{2x}}{e^{2x}+1}dx$; (h) $\\int_0^12^{2x}dx$; (i) $\\int_1^e\\frac{\\ln^2x}xdx$; (j) $\\int_0^1\\frac{4x}{\\sqrt{x^2+1}}dx$; (k) $\\int_{-1}^1\\frac1{2x+3}dx$; (l) $\\int_0^4|x-2|dx$.",
+     "criterios": [
+      "(g) $\\frac12\\ln\\frac{e^2+1}2$; (h) $\\frac3{2\\ln2}$",
+      "(i) $\\frac13$; (j) $4\\sqrt2-4$",
+      "(k) $\\frac{\\ln5}2$",
+      "(l) dividir em $x=2$: $4$"
+     ],
+     "modelo": "<p>(g) $\\left[\\frac12\\ln(e^{2x}+1)\\right]_0^1=\\frac12\\ln\\frac{e^2+1}{2}$. (h) $\\left[\\frac{4^x}{\\ln4}\\right]_0^1=\\frac{3}{\\ln4}=\\frac3{2\\ln2}$. (i) $\\frac13$ (igual ao 1(i)).</p><p>(j) $[4\\sqrt{x^2+1}]_0^1=4\\sqrt2-4$. (k) $\\left[\\frac12\\ln|2x+3|\\right]_{-1}^1=\\frac12\\ln5$. (l) $\\int_0^2(2-x)dx+\\int_2^4(x-2)dx=2+2=4$.</p>"
+    },
+    {
+     "id": "i3a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "<b>Ficha de cálculo integral, ex. 3(a).</b> Área delimitada por $y=(x-3)^2+3$ e $y=0$, entre $x=0$ e $x=6$ (como na figura).",
+     "resposta": 36,
+     "tol": 0.01,
+     "explicacao": "A curva está sempre acima do eixo: $\\int_0^6((x-3)^2+3)dx=\\left[\\frac{(x-3)^3}3+3x\\right]_0^6=(9+18)-(-9)=36$."
+    },
+    {
+     "id": "i3b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "<b>Ficha de cálculo integral, ex. 3(b).</b> Área delimitada por $y=-x^2+6x-11$ e $y=0$, entre $x=1$ e $x=4$ (a curva está abaixo do eixo).",
+     "resposta": 9,
+     "tol": 0.01,
+     "explicacao": "Como a curva está abaixo do eixo, $A=\\int_1^4(x^2-6x+11)dx=\\left[\\frac{x^3}3-3x^2+11x\\right]_1^4=\\frac{76}{3}-\\frac{49}{3}=9$."
+    },
+    {
+     "id": "i3c",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "<b>Ficha de cálculo integral, ex. 3(c).</b> Área delimitada por $y=(x+1)(x-3)$ e $y=0$, entre $x=-2$ e $x=6$ (há uma parte abaixo do eixo).",
+     "resposta": 40,
+     "tol": 0.01,
+     "explicacao": "Zeros em $-1$ e $3$. $A=\\int_{-2}^{-1}f-\\int_{-1}^{3}f+\\int_3^6f=\\frac73+\\frac{32}3+\\frac{81}{3}=40$."
+    },
+    {
+     "id": "i3d",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "<b>Ficha de cálculo integral, ex. 3(d), (e) e (f).</b> Áreas: (d) entre $y=\\cos x$ e $y=\\sin x$, de $x=0$ a $x=\\pi$; (e) entre $y=x\\cos x$ e $y=0$, de $x=0$ a $x=\\frac{3\\pi}2$; (f) delimitada por $y=\\sqrt x$, $y=0$ e $y=6-x$.",
+     "criterios": [
+      "(d) dividir em $\\frac\\pi4$: $2\\sqrt2$",
+      "(e) dividir em $\\frac\\pi2$; primitiva $x\\sin x+\\cos x$: $\\frac{5\\pi}2-1$",
+      "(f) $\\int_0^4\\sqrt x\\,dx+\\int_4^6(6-x)dx=\\frac{16}3+2=\\frac{22}3$"
+     ],
+     "modelo": "<p>(d) As curvas cruzam-se em $\\frac\\pi4$. $A=\\int_0^{\\pi/4}(\\cos x-\\sin x)dx+\\int_{\\pi/4}^{\\pi}(\\sin x-\\cos x)dx=(\\sqrt2-1)+(1+\\sqrt2)=2\\sqrt2$.</p><p>(e) Primitiva de $x\\cos x$: $x\\sin x+\\cos x$. $\\int_0^{\\pi/2}=\\frac\\pi2-1$ e $\\int_{\\pi/2}^{3\\pi/2}=-2\\pi$, logo $A=\\frac\\pi2-1+2\\pi=\\frac{5\\pi}2-1\\approx6{,}85$.</p><p>(f) Interseção em $x=4$. $A=\\int_0^4\\sqrt x\\,dx+\\int_4^6(6-x)dx=\\frac{16}{3}+2=\\frac{22}{3}$.</p>"
+    },
+    {
+     "id": "i4",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "<b>Ficha de cálculo integral, ex. 4.</b> Área a sombreado delimitada por $y=\\arctan x$, $y=-x$, $x=-1$ e $x=\\sqrt3$.",
+     "criterios": [
+      "Dividir em $x=0$",
+      "Em $[-1,0]$: $-x$ por cima",
+      "Em $[0,\\sqrt3]$: $\\arctan x$ por cima",
+      "Primitiva de $\\arctan x$: $x\\arctan x-\\frac12\\ln(1+x^2)$ (por partes)",
+      "$A=2+\\frac\\pi4+\\frac{\\sqrt3\\pi}3-\\frac32\\ln2\\approx3{,}56$"
+     ],
+     "modelo": "<p>As curvas cruzam-se em $x=0$. Por partes, $\\int\\arctan x\\,dx=x\\arctan x-\\frac12\\ln(1+x^2)$.</p><p>$[-1,0]$ ($-x$ por cima): $\\int_{-1}^0(-x-\\arctan x)dx=\\left[-\\frac{x^2}2-x\\arctan x+\\frac12\\ln(1+x^2)\\right]_{-1}^0=\\frac12+\\frac\\pi4-\\frac12\\ln2$.</p><p>$[0,\\sqrt3]$ ($\\arctan x$ por cima): $\\int_0^{\\sqrt3}(\\arctan x+x)dx=\\frac{\\sqrt3\\pi}{3}-\\ln2+\\frac32$.</p><p>$A=2+\\frac\\pi4+\\frac{\\sqrt3\\pi}3-\\frac32\\ln2\\approx3{,}56$.</p>"
+    },
+    {
+     "id": "i5",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "<b>Ficha de cálculo integral, ex. 5.</b> Área da região D delimitada por $y=-x+2$, $y=2$ e $y=x^2$ (à esquerda a parábola até $y=2$, à direita a reta até à parábola). Decimal com 2 casas.",
+     "resposta": 3.05,
+     "tol": 0.02,
+     "explicacao": "Parábola e $y=2$ cruzam-se em $x=-\\sqrt2$; reta e parábola em $x=1$. $A=\\int_{-\\sqrt2}^0(2-x^2)dx+\\int_0^1(-x+2-x^2)dx=\\frac{4\\sqrt2}{3}+\\frac76\\approx3{,}05$."
+    },
+    {
+     "id": "ma9a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Sabendo que $\\int_4^9\\frac1{\\sqrt x}dx=2$, calcule $\\int_4^9\\frac1{\\sqrt t}dt$.",
+     "resposta": 2,
+     "tol": 0.001,
+     "explicacao": "Propriedade 1: não depende da variável."
+    },
+    {
+     "id": "ma9b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Sabendo que $\\int_4^9\\frac1{\\sqrt x}dx=2$, calcule $\\int_4^9\\frac1{2\\sqrt x}dx$.",
+     "resposta": 1,
+     "tol": 0.001,
+     "explicacao": "Homogeneidade: $\\frac12\\cdot2=1$."
+    },
+    {
+     "id": "ma9c",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Sabendo que $\\int_4^9\\frac1{\\sqrt x}dx=2$, calcule $\\int_9^4\\frac1{\\sqrt x}dx$.",
+     "resposta": -2,
+     "tol": 0.001,
+     "explicacao": "Propriedade 7: trocar os limites muda o sinal."
+    },
+    {
+     "id": "ma9d",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Sabendo que $\\int_4^9\\frac1{\\sqrt x}dx=2$, calcule $\\int_4^6\\frac1{\\sqrt x}dx+\\int_6^9\\frac1{\\sqrt x}dx$.",
+     "resposta": 2,
+     "tol": 0.001,
+     "explicacao": "Propriedade 2: é $\\int_4^9=2$."
+    },
+    {
+     "id": "ma18a",
+     "tipo": "mc",
+     "enunciado": "Calcule $\\left(\\displaystyle\\int_3^s\\ln(e^{3t^2+7}-7)+\\sin(2t)\\,dt\\right)'$ (em ordem a $s$).",
+     "opcoes": [
+      "$\\ln(e^{3s^2+7}-7)+\\sin(2s)$",
+      "$\\ln(e^{3s^2+7}-7)+\\sin(2s)-\\ln(e^{34}-7)-\\sin6$",
+      "$\\frac{6se^{3s^2+7}}{e^{3s^2+7}-7}+2\\cos2s$",
+      "$0$"
+     ],
+     "correta": 0,
+     "explicacao": "TFC: a derivada do integral com limite superior variável é a integranda nesse limite."
+    },
+    {
+     "id": "ma18b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\int_{-1}^1(2x+3e^{2x})dx$ (2 casas decimais).",
+     "resposta": 10.88,
+     "tol": 0.01,
+     "explicacao": "$\\left[x^2+\\frac32e^{2x}\\right]_{-1}^1=\\left(1+\\frac32e^2\\right)-\\left(1+\\frac32e^{-2}\\right)=\\frac32(e^2-e^{-2})\\approx10{,}88$."
+    },
+    {
+     "id": "ma18c",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Calcule $\\int_0^1(x^2+1)dx$ (3 casas decimais).",
+     "resposta": 1.333,
+     "tol": 0.001,
+     "explicacao": "$\\left[\\frac{x^3}3+x\\right]_0^1=\\frac43$."
+    }
+   ]
+  }
+ ],
+ "antigos": [
+  {
+   "id": "matF26",
+   "titulo": "Frequência/Exame 5 jan 2026 (parte do cálculo)",
+   "url": "https://drive.google.com/file/d/1kFLq0w5zhRX1XSVXd_SLiDTlDHy12z_2/view",
+   "nota": "Sem calculadora. Deixei de fora as perguntas de matrizes, que este ano não entram na frequência. Enunciados confirmados pela tua fotografia; resoluções minhas.",
+   "ex": [
+    {
+     "id": "xm1",
+     "tipo": "mc",
+     "enunciado": "Considere: J2. Se uma função f, real de variável real, é diferenciável em x = e, então f é contínua em x = e. (Na prova: J1 sobre valores próprios, falsa.) Qual a opção correta?",
+     "opcoes": [
+      "J1 é falsa (e J2 verdadeira)",
+      "J1 e J2 são verdadeiras",
+      "J1 e J2 são falsas",
+      "J2 é falsa"
+     ],
+     "correta": 0,
+     "explicacao": "J2 é verdadeira (diferenciável ⇒ contínua). J1 é falsa: se $0$ é valor próprio, $\\det A=0$ e $A$ não é invertível.",
+     "tema": "m4"
+    },
+    "m2e",
+    "m4d",
+    {
+     "id": "xm4",
+     "tipo": "mc",
+     "enunciado": "Considere $F=\\dfrac{1}{\\pi}\\left(\\displaystyle\\int_0^x\\left(\\arcsin(9t+t^3)-e^{t^2}\\right)dt\\right)'$. Qual a opção correta?",
+     "opcoes": [
+      "$F=\\frac3\\pi$",
+      "$F=\\frac1\\pi\\left(\\arcsin(9x+x^3)-e^{x^2}\\right)$",
+      "$F=1$",
+      "$F=\\frac9\\pi$"
+     ],
+     "correta": 1,
+     "explicacao": "Pelo Teorema Fundamental do Cálculo, a derivada do integral é a função integranda calculada em $x$.",
+     "tema": "m8"
+    },
+    {
+     "id": "xm6",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Usando a regra de Cauchy, calcule $\\displaystyle\\lim_{x\\to+\\infty}\\frac{e^x+3}{2x-1}$.",
+     "criterios": [
+      "Indeterminação $\\frac\\infty\\infty$",
+      "Cauchy: $\\lim\\frac{e^x}{2}$",
+      "$=+\\infty$"
+     ],
+     "modelo": "<p>$\\frac{\\infty}{\\infty}$. Pela regra de Cauchy: $\\lim\\dfrac{e^x}{2}=+\\infty$.</p>",
+     "tema": "m5"
+    },
+    {
+     "id": "xm7",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Seja $f(x)=e^{3x-2}$. Determine a equação reduzida da reta tangente ao gráfico de $f$ no ponto de abcissa $1$.",
+     "criterios": [
+      "$f(1)=e$",
+      "$f'(x)=3e^{3x-2}$, $f'(1)=3e$",
+      "$y=3ex-2e$"
+     ],
+     "modelo": "<p>$f(1)=e$; $f'(1)=3e$. $y-e=3e(x-1)\\Leftrightarrow y=3ex-2e$.</p>",
+     "tema": "m4"
+    },
+    {
+     "id": "xm8",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Determine a derivada de $f(x)=\\sin(\\ln x)+\\cos(\\sqrt{x-2})$.",
+     "criterios": [
+      "$\\frac{\\cos(\\ln x)}{x}$",
+      "$-\\frac{\\sin\\sqrt{x-2}}{2\\sqrt{x-2}}$"
+     ],
+     "modelo": "<p>$f'(x)=\\dfrac{\\cos(\\ln x)}{x}-\\dfrac{\\sin(\\sqrt{x-2})}{2\\sqrt{x-2}}$.</p>",
+     "tema": "m3"
+    },
+    "m8e",
+    {
+     "id": "xm12",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Determine o domínio de $h(x)=\\dfrac{\\arccos(3x-2)}{e^{x-1}}+\\dfrac{e^{\\sin(3x^3+5)}}{\\pi}-\\sqrt[5]{2x-e^x}$.",
+     "criterios": [
+      "$e^{x-1}\\ne0$ sempre",
+      "Raiz de índice 5 sem condição",
+      "$-1\\le3x-2\\le1$",
+      "$D=[\\frac13,1]$"
+     ],
+     "modelo": "<p>O denominador $e^{x-1}$ nunca se anula, a exponencial e o seno estão sempre definidos e a raiz de índice ímpar não impõe condição. Fica $-1\\le3x-2\\le1\\Leftrightarrow\\frac13\\le x\\le1$.</p><p>$D_h=\\left[\\frac13,1\\right]$.</p>",
+     "tema": "m1"
+    },
+    "m7g",
+    {
+     "id": "xm13b",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Calcule $\\displaystyle\\int xe^x\\,dx$.",
+     "criterios": [
+      "Partes: $u=x$, $v'=e^x$",
+      "$xe^x-\\int e^x dx$",
+      "$e^x(x-1)+C$"
+     ],
+     "modelo": "<p>$xe^x-\\int e^xdx=xe^x-e^x+C=e^x(x-1)+C$.</p>",
+     "tema": "m7"
+    },
+    "m6a"
+   ],
+   "min": 90,
+   "plano": true
+  },
+  {
+   "id": "matSim",
+   "titulo": "Simulação de frequência 2027",
+   "url": "",
+   "nota": "Montada por mim com a matriz deste ano: 8 valores de escolha múltipla + 12 de resposta aberta, 1h30, com formulário.",
+   "ex": [
+    "m1c",
+    "m2d",
+    "m5d",
+    "m8d",
+    "m1d",
+    "m2f",
+    "m3e",
+    "m4b",
+    "m5b",
+    "m6e",
+    "m7d",
+    "m8c"
+   ],
+   "min": 90,
+   "plano": true
+  },
+  {
+   "id": "matFicha8",
+   "titulo": "Ficha da professora: Cálculo diferencial (completa)",
+   "url": "https://drive.google.com/file/d/1d4FZVFMdEiOXDXl0Ii9eBJ0pCqLu6Xqk/view",
+   "nota": "Transcrita das tuas fotografias, com resoluções minhas verificadas no computador. O ex. 16 é o mesmo da reta tangente de √(4x+7); o 19 está junto com o 18.",
+   "ex": [
+    "f1",
+    "f2a",
+    "f2b",
+    "f3",
+    "f4",
+    "f5",
+    "f6",
+    "f7",
+    "f8",
+    "f9",
+    "f10",
+    "f11",
+    "f12",
+    "f13",
+    "f14",
+    "f15",
+    "m4a",
+    "f17",
+    "f18",
+    "f20",
+    "f21",
+    "f23",
+    "f24",
+    "f25",
+    "f26",
+    "f27",
+    "f28"
+   ],
+   "min": 150,
+   "plano": true
+  },
+  {
+   "id": "matFichaP",
+   "titulo": "Ficha da professora: Técnicas de primitivação",
+   "url": "https://drive.google.com/file/d/1NfAeLholU9fV7wZ4lBvjMsb4d6CZquCR/view",
+   "nota": "Transcrita das tuas fotografias. Resoluções minhas verificadas no computador.",
+   "ex": [
+    "p1a",
+    "p1i",
+    "p1q",
+    "p2a",
+    "p2e",
+    "p3",
+    "p5"
+   ],
+   "min": 120,
+   "plano": true
+  },
+  {
+   "id": "matFichaI",
+   "titulo": "Ficha da professora: Cálculo integral e aplicações",
+   "url": "https://drive.google.com/file/d/1s3LwA3miOfO_yyJIWAV7R1RI0VH_CmUJ/view",
+   "nota": "Transcrita das tuas fotografias. As áreas descrevem a região da figura por palavras.",
+   "ex": [
+    "i1a",
+    "i1g",
+    "i2a",
+    "i2g",
+    "i3a",
+    "i3b",
+    "i3c",
+    "i3d",
+    "i4",
+    "i5"
+   ],
+   "min": 120,
+   "plano": true
+  },
+  {
+   "id": "matAula",
+   "titulo": "Partes aula de 6 nov a 18 dez (resolvidos em aula)",
+   "url": "https://drive.google.com/file/d/1nzSZdUxb-Q-FJSrPF5rcTeCXh5eJ2h0z/view",
+   "nota": "Transcritos das tuas fotografias. Os exercícios da aula repetem-se em teste.",
+   "ex": [
+    "ma6a",
+    "ma6b",
+    "ma6c",
+    "ma6d",
+    "ma6e",
+    "ma6f",
+    "ma6g",
+    "ma13d",
+    "ma13e",
+    "ma13f",
+    "ma13g",
+    "ma13h",
+    "ma13i",
+    "ma13j",
+    "ma13k",
+    "ma13a",
+    "ma13b",
+    "ma13c",
+    "ma8a",
+    "ma8b",
+    "ma4a",
+    "ma4b",
+    "ma4c",
+    "ma4d",
+    "ma4e",
+    "ma4f",
+    "ma11a",
+    "ma11b",
+    "ma11c",
+    "ma11d",
+    "ma11e",
+    "ma11f",
+    "ma11g",
+    "ma11h",
+    "ma11i",
+    "ma11j",
+    "m4a",
+    "f20",
+    "ma11k",
+    "ma11l",
+    "ma11m",
+    "ma11n",
+    "ma11o",
+    "ma18a",
+    "ma18b",
+    "ma18c",
+    "ma18d",
+    "p1i",
+    "p1q",
+    "p2a",
+    "i1g",
+    "i3a",
+    "i3c",
+    "i5",
+    "ma18e",
+    "ma18f",
+    "ma18g",
+    "ma18h"
+   ],
+   "min": 150,
+   "plano": true
+  }
+ ]
+}

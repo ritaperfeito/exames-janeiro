@@ -1,0 +1,1422 @@
+{
+ "id": "soc",
+ "nome": "Introdução à Sociologia",
+ "curto": "Sociologia",
+ "docente": "Iscte-Sintra",
+ "cor": "#9a5a5f",
+ "exames": [
+  {
+   "fase": "Teste final (1.ª época)",
+   "data": "2027-01-14",
+   "peso": "40% da nota",
+   "principal": true
+  },
+  {
+   "fase": "2.ª época / melhoria",
+   "data": "2027-01-25",
+   "peso": "100% da nota"
+  }
+ ],
+ "formato": "Teste com 3 perguntas. As duas primeiras pedem definição e explicação de conceitos ou autores. A terceira dá um artigo de imprensa e pede que expliques como os trabalhos dos fundadores da sociologia (mais do que um) ajudam a compreender os acontecimentos, cumprindo as bases epistemológicas e integrando ideias de C. Wright Mills. Estuda pela bibliografia (Giddens, Mills, Wieviorka), não pelos slides.",
+ "dicas": [
+  "Nas perguntas sobre autores («Qual a relevância de X…»), a fórmula é: contexto + ideia central + <b>um conceito definido</b> (o enunciado pede-o) + porque ainda importa.",
+  "Nas perguntas de teoria contemporânea, nomeia o autor <i>e</i> explica uma ideia (ex.: Beck → sociedade do risco; Castells → economia em rede; Butler → género como performance).",
+  "Na pergunta 3, usa <b>pelo menos dois fundadores</b> (Marx, Durkheim, Weber; Comte se fizer sentido) e liga cada um a uma <b>evidência concreta do artigo</b>, citada em poucas palavras. Fecha com Mills: o problema pessoal que é, afinal, uma questão pública.",
+  "As bases epistemológicas são critério de correção: rompe com o senso comum (questiona os números e as leituras do artigo), deixa a teoria comandar, usa as evidências e termina com os limites dos dados."
+ ],
+ "leiturasTodas": [
+  {
+   "t": "Giddens (2013), Sociologia – Capítulo 1: O que é a sociologia?",
+   "u": "https://drive.google.com/file/d/1UXxdiZsTKbrlHYxGCL0GTXygPf165NhU/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Giddens (2013), Sociologia – Capítulo 3: Teorias e perspetivas em sociologia",
+   "u": "https://drive.google.com/file/d/14v8dHhWz2ryLSxZ9GX8BpF3rGuB5sv9n/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Giddens (2013) – Glossário (conceitos selecionados)",
+   "u": "https://drive.google.com/file/d/1Ba6U2Q3gXTdjacpPx70F-YDn_J_cVI-M/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Mills (1959) – A imaginação sociológica",
+   "u": "https://drive.google.com/file/d/1iDyUnHQWuu4urjbikvfKGsU_-Y5rjOdc/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Wieviorka (2010) – Nove lições de sociologia (cap. 3: O envolvimento sociológico)",
+   "u": "https://drive.google.com/file/d/183W9nHneTyXaslAbInYKJQgzid13_GQF/view",
+   "tipo": "obrigatório"
+  }
+ ],
+ "slidesTodos": [
+  {
+   "t": "Aula 1",
+   "u": "https://drive.google.com/file/d/17eH_he9FlENYaJOE5fi9calWI-Hhj4Ui/view"
+  },
+  {
+   "t": "Aula 2 – Bases epistemológicas",
+   "u": "https://drive.google.com/file/d/1hV1egG2WbGNKZFlLSv5TicmQKfCkRVRT/view"
+  },
+  {
+   "t": "Aula 3 – Classe social; dados qualitativos",
+   "u": "https://drive.google.com/file/d/1pn6KKABbGaRxrG9fhi4vsv0-xnVz3Nq0/view"
+  },
+  {
+   "t": "Aula 5 – Mills; revisão de literatura",
+   "u": "https://drive.google.com/file/d/1SC_YFMRF0OdGBoUD4nMUj3sIt0OgY5VM/view"
+  },
+  {
+   "t": "Aula 6 – Balanço do exercício escrito; Wieviorka",
+   "u": "https://drive.google.com/file/d/1J5ZCQPxPEdAb6k0ciM_AVcmroPuX0PGC/view"
+  },
+  {
+   "t": "Aula 7 – Giddens cap. 3; fontes de dados",
+   "u": "https://drive.google.com/file/d/1GD1j2q4yfdsvNzhTE-Q6Cep-wz0UT6ED/view"
+  },
+  {
+   "t": "Aula 9 – Bases epistemológicas aplicadas; grupos de discussão",
+   "u": "https://drive.google.com/file/d/1T1OCh8y9s_GtiES1jYiT415VG4KjTbAk/view"
+  },
+  {
+   "t": "Aula 10",
+   "u": "https://drive.google.com/file/d/19mCHZ3v2ut22MxEFwcRW8__UCSaIs0cn/view"
+  },
+  {
+   "t": "Aula 11",
+   "u": "https://drive.google.com/file/d/1KN503XackBrHeu_MXU3mep0buCk3vxaj/view"
+  }
+ ],
+ "temas": [
+  {
+   "id": "s1",
+   "titulo": "O que é a sociologia e a imaginação sociológica",
+   "aula": "Giddens cap. 1; Mills",
+   "min": 45,
+   "guia": "<p>A <b>sociologia</b> é o estudo da vida social humana, dos grupos e das sociedades (Giddens). Ensina que o que tomamos por natural, inevitável ou verdadeiro é influenciado por processos históricos e sociais.</p><h4>A imaginação sociológica (C. Wright Mills, 1959)</h4><p>Capacidade de nos <b>«abstrairmos» das rotinas familiares</b> para as vermos de forma diferente, ligando a experiência individual às estruturas sociais e à história. O exemplo de Giddens é a <b>chávena de café</b>:</p><ol><li>Valor <b>simbólico</b>: ritual social (o café com amigos importa mais do que a bebida).</li><li>É uma <b>droga</b> socialmente aceite (como o álcool, ao contrário da marijuana).</li><li>Insere-nos numa rede de <b>relações sociais e económicas globais</b> (produtores em países pobres, consumidores em países ricos).</li><li>Resulta de um <b>desenvolvimento histórico</b> (colonialismo).</li><li>É objeto de debates sobre <b>globalização, comércio justo e consumo</b>.</li></ol><p><b>Problemas pessoais vs questões públicas</b> (Mills): o desemprego de uma pessoa é um problema pessoal; quando milhões estão desempregados, «a estrutura de oportunidades desmoronou-se» e é uma questão pública ligada às instituições económicas e políticas. O mesmo com o divórcio: uma taxa de 250 em 1000 indica uma questão estrutural da instituição do casamento e da família.</p><h4>Para que serve a imaginação sociológica?</h4><p>Para compreender as nossas vidas no seu contexto social e histórico, perceber que problemas que parecem individuais têm causas estruturais, e encontrar soluções coletivas e institucionais.</p><h4>Porquê estudar sociologia? (Giddens, a partir de Mills)</h4><ol><li><b>Consciência das diferenças culturais</b>: ver o mundo de vários pontos de vista (ex.: o assistente social em Londres que tem de compreender a comunidade latino-americana).</li><li><b>Avaliação dos efeitos de iniciativas políticas</b>, incluindo consequências não intencionais (ex.: blocos de habitação social do pós-guerra que geraram isolamento e criminalidade).</li><li><b>Autoconhecimento</b>: quanto mais sabemos porque agimos como agimos, mais podemos influenciar o futuro; serve também aos grupos menos poderosos, não só aos decisores.</li></ol><p><b>Estrutura social</b>: os contextos da nossa vida não são aglomerados aleatórios de acontecimentos; são estruturados, com padrões regulares. Mas não é uma estrutura física: é reconstruída a cada momento pelas nossas ações (<b>estruturação</b>).</p><!--mills--><h4>Mills, «A Promessa» (1959), lido na íntegra</h4>\n<p><b>Ponto de partida:</b> as pessoas sentem a vida como uma sucessão de constrangimentos («armadilhas») e quase sempre têm razão: veem só as órbitas privadas do emprego, da família e do bairro. Por trás estão mudanças impessoais na estrutura da sociedade. Exemplos de Mills: quando uma sociedade se industrializa, o camponês torna-se operário; quando a taxa de juro sobe, um homem vai à falência; numa guerra, um agente de seguros vira lançador de mísseis, uma mulher vive sozinha, uma criança cresce sem pai.</p>\n<p>As pessoas não precisam só de <b>informação</b> (há demasiada, é a «Era dos Factos») nem só de capacidade de raciocínio: precisam de uma <b>faculdade intelectual</b> que lhes permita fazer sínteses lúcidas do que se passa no mundo e dentro delas: a <b>imaginação sociológica</b>. Permite compreender a história e a biografia e as relações entre ambas. É a marca dos analistas clássicos (Spencer, Comte, Durkheim, Marx, Weber, Veblen, Schumpeter, Mannheim).</p>\n<p><b>Três tipos de perguntas</b> de quem tem imaginação sociológica: (1) Qual é a <b>estrutura</b> desta sociedade e como se relacionam as suas partes? (2) Onde se situa na <b>história</b> e como está a mudar? (3) Que <b>tipos de homens e mulheres</b> prevalecem e como são formados? É a capacidade de passar de uma perspetiva para outra (da política à psicológica, de uma família ao orçamento de um país) e das transformações mais impessoais às características mais íntimas.</p>\n<p><b>Problemas pessoais vs questões públicas:</b> o problema pessoal ocorre no carácter do indivíduo e nas suas relações imediatas (está ameaçado um valor que ele preza); a questão pública ultrapassa o ambiente local e diz respeito às instituições da sociedade (está ameaçado um valor da comunidade, muitas vezes por uma crise institucional ou «contradição»). Os quatro exemplos de Mills:</p>\n<ul><li><b>Desemprego:</b> 1 desempregado numa cidade de 100 mil é problema pessoal; 15 milhões em 50 milhões de trabalhadores é questão pública (a estrutura de oportunidades desmoronou-se).</li><li><b>Guerra:</b> o problema pessoal é sobreviver, ganhar dinheiro, subir na hierarquia; a questão é as suas causas e o sistema de Estados-nação.</li><li><b>Casamento:</b> 250 divórcios em cada 1000 casamentos nos primeiros quatro anos indicam uma questão estrutural das instituições do casamento e da família.</li><li><b>A metrópole:</b> o rico resolve o seu problema com um apartamento no centro, uma casa no campo e um helicóptero; mas isso não resolve a questão pública da cidade.</li></ul>\n<p><b>Valores e ameaças:</b> valores prezados e sem ameaça = bem-estar; valores ameaçados = crise (problema ou questão); todos ameaçados = pânico; sem valores nem ameaça = indiferença (no limite, apatia); sem valores conscientes mas com ameaça = desconforto, ansiedade. A época de Mills é marcada pelo <b>desconforto e pela indiferença</b>: ao contrário dos anos 30 (a crise do capitalismo era uma questão pública clara), muitos problemas ficam por enunciar. O maior perigo não está na «natureza humana» (contra Ernest Jones), mas nas forças desregradas da sociedade contemporânea.</p>\n<p><b>Novo denominador comum:</b> a ciência física (Newton, Darwin) foi o denominador comum da cultura, mas com a bomba H tornou-se ambígua e assustadora; a literatura também já não chega para compreender a realidade (C. P. Snow: «duas culturas»). A imaginação sociológica está a tornar-se o denominador comum da vida cultural. Se Tocqueville ou Taine fossem vivos, seriam sociólogos.</p><!--giddens1--><h4>Giddens, cap. 1 (lido na íntegra): o que acrescenta</h4>\n<ul><li><b>Sociologia</b> = estudo da vida social humana, dos grupos e das sociedades.</li><li><b>O café</b> mostra as várias dimensões sociológicas de um gesto banal: valor simbólico e ritual (encontrar alguém «para um café»); droga socialmente aceite (cafeína, ao contrário de outras); relações económicas globais (cultivado nos países pobres, consumido nos ricos); herança colonial (vem de áreas colonizadas); e escolhas de estilo de vida (biológico, descafeinado, comércio justo). Nos cafés do século XVIII as elites britânicas faziam intriga política.</li><li><b>Estruturação:</b> as nossas atividades moldam o mundo social e são moldadas por ele; a sociedade nunca deixa de estar em processo de estruturação.</li><li><b>Porque estudar sociologia?</b> Ajuda a perceber as diferenças culturais (um assistente social num bairro latino-americano de Londres), a avaliar políticas (os blocos de habitação social que deviam melhorar a vida dos moradores e os deixaram isolados e infelizes), a autoconhecimento e a ação de grupos (movimentos ecologistas); muitos sociólogos trabalham em questões práticas. Debate: deve o sociólogo ser neutro ou envolver-se na reforma social?</li><li><b>Micro e macro:</b> a microssociologia estuda a interação face a face; a macro, os sistemas em grande escala. Estão ligadas, e o nível <b>meso</b> (comunidades, bairros, organizações) junta-as. Exemplo: as comunidades mineiras britânicas perante o fecho das minas (decisão macro, efeitos na vida quotidiana).</li></ul>",
+   "conceitos": [
+    [
+     "Imaginação sociológica",
+     "Capacidade de ligar a biografia individual às estruturas sociais e à história (Mills)."
+    ],
+    [
+     "Questão pública",
+     "Problema que transcende o indivíduo e tem raiz nas instituições (Mills)."
+    ],
+    [
+     "Estrutura social",
+     "Padrões regulares de relações sociais, reproduzidos pela ação."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "s1a",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Para que serve a imaginação sociológica?",
+     "criterios": [
+      "Autor: C. Wright Mills (1959)",
+      "Abstrair-nos das rotinas para as ver de outra forma",
+      "Ligar biografia individual, estrutura social e história",
+      "Problemas pessoais vs questões públicas (com exemplo)",
+      "Exemplo do café (Giddens) ou outro bem desenvolvido"
+     ],
+     "modelo": "<p>A imaginação sociológica, conceito de C. Wright Mills (1959), é a capacidade de nos «abstrairmos» das rotinas familiares para as olharmos de forma diferente, relacionando a nossa vida com as estruturas sociais e com a história. Serve, antes de mais, para distinguir <b>problemas pessoais</b> de <b>questões públicas</b>: uma pessoa desempregada vive um problema pessoal, mas quando milhões estão desempregados, como diz Mills, «a estrutura de oportunidades desmoronou-se», e a solução exige pensar nas instituições económicas e políticas, não no carácter de indivíduos dispersos.</p><p>Giddens ilustra-o com uma chávena de café: um gesto banal que é um ritual social com valor simbólico, o consumo de uma droga socialmente aceite, uma ligação a redes económicas globais entre países produtores e consumidores, o resultado de uma história colonial e um objeto de debates sobre comércio justo. A imaginação sociológica serve, por isso, para compreender que o que parece natural ou individual é social, para rompermos com o senso comum e para encontrarmos respostas coletivas para problemas que pareciam privados.</p>"
+    },
+    {
+     "id": "s1b",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Que motivos existem para estudar sociologia?",
+     "criterios": [
+      "Consciência das diferenças culturais (com exemplo)",
+      "Avaliação dos efeitos de iniciativas políticas / consequências não intencionais (com exemplo)",
+      "Autoconhecimento / autocompreensão",
+      "Utilidade também para grupos menos poderosos",
+      "Referência a Giddens/Mills"
+     ],
+     "modelo": "<p>Giddens, retomando Mills, aponta três motivos com implicações práticas. Primeiro, a sociologia dá-nos <b>consciência das diferenças culturais</b>, permitindo ver o mundo de vários pontos de vista; uma política que ignora os modos de vida das pessoas tem poucas hipóteses de sucesso, como mostra o exemplo do assistente social numa comunidade latino-americana de Londres. Segundo, ajuda a <b>avaliar os resultados das iniciativas políticas</b>, incluindo consequências não intencionais: os grandes blocos de habitação social do pós-guerra, pensados para melhorar a vida dos mais pobres, geraram isolamento e criminalidade. Terceiro, e talvez o mais importante, promove o <b>autoconhecimento</b>: quanto mais sabemos sobre as razões do nosso comportamento e sobre o funcionamento da sociedade, mais capazes somos de influenciar o futuro. E não serve apenas os decisores: grupos desfavorecidos podem usar a investigação sociológica para responder às políticas que os afetam.</p>"
+    },
+    {
+     "id": "s1c",
+     "tipo": "mc",
+     "enunciado": "Segundo Mills, quando a taxa de divórcio é de 250 em cada 1000 casamentos…",
+     "opcoes": [
+      "é um conjunto de problemas pessoais sem relação entre si",
+      "indica uma questão estrutural ligada às instituições do casamento e da família",
+      "prova que as pessoas são mais egoístas",
+      "é um facto biológico"
+     ],
+     "correta": 1,
+     "explicacao": "É a passagem de problema pessoal para questão pública."
+    },
+    {
+     "id": "s1d",
+     "tipo": "mc",
+     "enunciado": "No exemplo da chávena de café, dizer que o café é uma droga socialmente aceite (ao contrário da marijuana) ilustra que…",
+     "opcoes": [
+      "o consumo é puramente individual",
+      "a aceitação de comportamentos é social e varia entre sociedades",
+      "o café não tem efeitos",
+      "a sociologia estuda só a economia"
+     ],
+     "correta": 1,
+     "explicacao": "Há sociedades que permitem marijuana e proíbem café e álcool."
+    },
+    {
+     "id": "s1m1",
+     "tipo": "mc",
+     "enunciado": "Segundo Mills, qual destas é uma das três perguntas de quem tem imaginação sociológica?",
+     "opcoes": [
+      "Quanto custa a vida nesta sociedade?",
+      "Que variedades de homens e mulheres prevalecem nesta sociedade e neste período?",
+      "Quem ganhou as últimas eleições?",
+      "Qual é a religião oficial?"
+     ],
+     "correta": 1,
+     "explicacao": "As outras duas: a estrutura da sociedade e o seu lugar na história."
+    },
+    {
+     "id": "s1m2",
+     "tipo": "mc",
+     "enunciado": "Para Mills, quando as pessoas não têm consciência de valores prezados mas sentem uma ameaça, experienciam…",
+     "opcoes": [
+      "bem-estar",
+      "pânico",
+      "desconforto, ansiedade",
+      "indiferença"
+     ],
+     "correta": 2,
+     "explicacao": "Sem valores e sem ameaça: indiferença. A sua época é de desconforto e indiferença."
+    },
+    {
+     "id": "s1m3",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "Explique a distinção de Mills entre problemas pessoais e questões públicas com dois dos exemplos que ele usa.",
+     "criterios": [
+      "Problema pessoal: carácter do indivíduo, relações imediatas, valor do próprio ameaçado",
+      "Questão pública: instituições, estrutura, valor da comunidade ameaçado",
+      "Dois exemplos de Mills (desemprego, guerra, casamento, metrópole) com números ou detalhes",
+      "Ligação à imaginação sociológica"
+     ],
+     "modelo": "<p>Para Mills, um problema pessoal ocorre no âmbito do carácter de cada um e das suas relações imediatas: é um assunto privado em que a pessoa sente ameaçado um valor que preza. Uma questão pública ultrapassa esse meio próximo e diz respeito à organização das instituições da sociedade: é um assunto coletivo, muitas vezes ligado a uma crise institucional. No desemprego, se numa cidade de 100 mil habitantes só um homem está desempregado, procura-se a explicação no seu carácter e nas suas competências; mas se 15 milhões em 50 milhões de trabalhadores estão desempregados, a estrutura de oportunidades desmoronou-se e a solução está nas instituições económicas e políticas. No casamento, uma crise num casal é pessoal, mas 250 divórcios em cada 1000 casamentos nos primeiros quatro anos revelam um problema da instituição familiar. Ligar as duas dimensões é exatamente o que a imaginação sociológica permite.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "titulo": "Bases epistemológicas e como se investiga em sociologia",
+   "aula": "Aulas 2, 5, 7, 9",
+   "min": 45,
+   "guia": "<h4>As bases epistemológicas da sociologia (aulas 2 e 9)</h4><ol><li><b>Rutura com o senso comum</b>: desconfiar das explicações espontâneas e das impressões. Começar pelo que já sabemos (pesquisa do conhecimento existente). Ex.: a delinquência juvenil não é patologia individual, é um fenómeno ligado a estruturas sociais e dinâmicas institucionais.</li><li><b>Função de comando da teoria</b>: a teoria orienta a pesquisa: adotar explicitamente uma abordagem, usar conceitos científicos (ex.: anomia), enquadrar em debates teóricos. Durkheim: tratar os factos sociais como coisas, observados por indicadores e não por impressões.</li><li><b>Análise de evidências empíricas</b>, com métodos precisos e replicáveis: conhecer potencialidades e limitações dos dados (o número de condenados não é o número de crimes), interpretar com rigor, identificar sempre as fontes.</li><li><b>Formulação e demonstração de argumentos</b>: afirmações sustentadas por evidências e por fontes.</li></ol><h4>Requisitos da revisão de literatura (aula 5)</h4><p><b>Científica</b> (fontes científicas: revistas, portais como b-on e RCAAP, bibliotecas), <b>abrangente</b>, <b>crítica</b>, <b>estruturada</b> e <b>documentada</b> (referências segundo uma norma, ex.: APA).</p><h4>Tipos e fontes de dados</h4><ul><li><b>Quantitativos</b> (indicadores estatísticos, inquéritos): INE, Pordata, European Social Survey, Eurobarómetro, DGEEC, Estatísticas da Justiça, World Inequality Database. Servem para medir e comparar (ex.: atividade «Portugal e a Europa»).</li><li><b>Qualitativos</b>: entrevistas e testemunhos (ex.: Aurora Rodrigues e Edmundo Pedro, Museu do Aljube), <b>grupos de discussão</b> (conversa com vários participantes para conhecer perspetivas, pontos de concordância e discordância, e como o assunto é discutido; não é uma entrevista de grupo), observação, documentos.</li><li>Dados <b>primários</b> (recolhidos pelo investigador) vs <b>secundários</b> (estatísticas oficiais, estudos anteriores). Durkheim usou estatísticas oficiais do suicídio.</li></ul><!--wieviorka--><h4>Wieviorka (2010), «O envolvimento sociológico» (cap. 3 de <i>Nove Lições de Sociologia</i>), lido na íntegra</h4>\n<p><b>A pergunta:</b> para que servem as ciências sociais e deve o investigador envolver-se na vida da <i>civitas</i>? Muitos clássicos juntaram análise e ação política: <b>Tocqueville</b> foi deputado e ministro dos Negócios Estrangeiros (1849); <b>Marx</b> foi dirigente revolucionário; <b>Weber</b> esteve na delegação de Versalhes e na comissão da Constituição de Weimar; <b>Durkheim</b> só se envolveu no Caso Dreyfus (fundou a Liga dos Direitos do Homem) e separou bem a militância da universidade.</p>\n<p><b>Duas tensões</b> organizaram o debate: (1) recusar o envolvimento (só há ciência sem militância) vs não separar análise e ação; (2) a orientação teórica: o ponto de vista da sociedade/sistema vs o do indivíduo/ator/Sujeito. A globalização afasta o ponto de vista centrado no Estado-nação e dá mais peso ao indivíduo.</p>\n<p><b>Teoria e método andam juntos:</b> quem acha que os condicionamentos sociais moldam os comportamentos mede-os e relaciona-os (Durkheim e o suicídio, que varia na razão inversa da integração no grupo); quem parte do indivíduo (o <b>individualismo metodológico</b> de Boudon) estuda necessidades, cálculos, valores (Weber e a ética protestante). O método também depende do objeto (prisão ou linha de montagem vs escolhas de consumo). Isolar a metodologia como disciplina à parte é um erro. Nas ciências sociais, ao contrário das naturais, o «objeto» pode dar a sua opinião sobre o que se diz dele (Wallerstein).</p>\n<table><tr><th>Figura</th><th>O que é</th><th>Crítica</th></tr>\n<tr><td><b>Intelectual</b> clássico (Sartre: alguém que mete o nariz onde não é chamado)</td><td>Pensador militante que intervém no espaço público</td><td>Confundia elitismo, vanguardismo e filosofia da história com saber científico; a sua legitimidade vinha do partido ou da opinião, não da prova; muitos desacreditaram-se a justificar regimes</td></tr>\n<tr><td><b>«Profissional»</b> (sobretudo anglo-saxónico)</td><td>Fala para os pares (revistas, congressos), desconfia da ideologia, neutralidade</td><td>Gramsci: a neutralidade esconde o serviço «orgânico» ao poder dominante. Wieviorka recusa chamar-lhes «cães de guarda» sem ver o conteúdo; Burawoy (<i>public sociology</i>) até lhes presta homenagem</td></tr>\n<tr><td><b>Pensamento crítico / estruturalismo</b> (anos 60-70)</td><td>Althusser e Poulantzas (aparelhos ideológicos do Estado; Castells sobre a cidade; Baudelot e Establet sobre a escola), Bourdieu (reprodução cultural da dominação), Foucault (microfísica do poder), Escola de Frankfurt (Marcuse). Primeira «idade do ouro» das ciências sociais</td><td>Paradoxo: negava a ação e o Sujeito quando havia enorme mobilização (Vietname, Maio de 68). Decompôs-se com o declínio do marxismo</td></tr>\n<tr><td><b>Hipercrítico</b></td><td>Suspeita e denúncia levadas ao extremo (Latour: vê nas reações indignadas dos atores a prova da sua tese)</td><td>Mais justiceiro do que produtor de saber (ex.: o ataque de Wacquant a Anderson, Duneier e Newman); alimenta um novo esquerdismo do «tudo ou nada»</td></tr>\n<tr><td><b>Perito</b></td><td>Põe o seu saber à disposição de governos, empresas, ONG, media (consultor, think tank, sondagens)</td><td>Não produz saber, só o disponibiliza</td></tr></table>\n<p><b>Pôr fim à conceção política do envolvimento:</b> é ingénuo pensar que a sociologia pesa de forma duradoura na decisão política. Há exceções: Giddens e a «terceira via» de Blair; Fernando Henrique Cardoso (Brasil) e Ricardo Lagos (Chile) chegaram a chefes de Estado; Geremek no Solidarność. Mas política e ciência são registos diferentes (Weber: ética da responsabilidade vs da convicção). Quem tenta influenciar o poder arrisca tornar-se ideólogo; quem recusa todo o debate isola-se, apesar de ser pago com dinheiros públicos.</p>\n<p><b>Elevar o nível de conhecimento do público</b>, com a produção separada da difusão: <b>elitismo</b> (propor análises em nome da razão), <b>restituição</b> (devolver os resultados a quem foi estudado: sindicalistas, ONG; Latour sugere um «diário de bordo» dos efeitos) e <b>democracia deliberativa</b> (debater com o público o estado do conhecimento, as certezas e as dúvidas).</p>\n<p><b>A coprodução do saber</b> (a resposta de Wieviorka): articular produção científica e envolvimento sem os confundir nem separar. A análise nunca coincide com a consciência dos atores (os seus pontos de vista diferem entre si), mas os atores também não são inconscientes (isso fez o jogo do leninismo e do vanguardismo). A sociologia explica no espaço entre o que os atores pensam da sua ação e o seu sentido. Na <b>intervenção sociológica</b> (método de Touraine), o investigador apresenta hipóteses aos atores e testa a sua pertinência pelo que eles fazem com elas, sem se tornar militante. Funciona bem em sociologia, etnologia e psicologia social; menos em história ou demografia. Proposta: uma <b>segunda idade do ouro</b> das ciências sociais, baseada no envolvimento sociológico e não político.</p>",
+   "conceitos": [
+    [
+     "Rutura com o senso comum",
+     "Pôr em causa as explicações espontâneas e as impressões."
+    ],
+    [
+     "Função de comando da teoria",
+     "A teoria orienta o que se observa e como se interpreta."
+    ],
+    [
+     "Grupo de discussão",
+     "Método qualitativo: conversa entre vários participantes para recolher perspetivas."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "s2a",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Quais são as bases epistemológicas da sociologia?",
+     "criterios": [
+      "Rutura com o senso comum (explicar + exemplo)",
+      "Função de comando da teoria (explicar + exemplo/autor)",
+      "Análise de evidências empíricas com métodos precisos e replicáveis",
+      "Formulação e demonstração de argumentos"
+     ],
+     "modelo": "<p>A sociologia assenta em quatro bases epistemológicas. A primeira é a <b>rutura com o senso comum</b>: o conhecimento sociológico desconfia das explicações espontâneas; a delinquência juvenil, por exemplo, deixa de ser vista como patologia individual e passa a ser analisada como fenómeno ligado às estruturas sociais e às instituições. A segunda é a <b>função de comando da teoria</b>: a teoria orienta o que se observa e como se interpreta, fornecendo conceitos como a anomia de Durkheim; sem ela, os dados não falam. A terceira é a <b>análise de evidências empíricas com métodos precisos e replicáveis</b>, conhecendo as limitações dos dados (o número de condenações não corresponde ao número real de crimes) e identificando sempre as fontes. A quarta é a <b>formulação e demonstração de argumentos</b>: as conclusões têm de ser sustentadas por essas evidências, de forma clara e verificável.</p>"
+    },
+    {
+     "id": "s2b",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Quais são os requisitos que uma revisão de literatura deve cumprir?",
+     "criterios": [
+      "Científica (fontes científicas; ex.: b-on, RCAAP, revistas)",
+      "Abrangente",
+      "Crítica",
+      "Estruturada",
+      "Documentada (referências, norma APA)",
+      "Ligação à rutura com o senso comum / conhecimento existente"
+     ],
+     "modelo": "<p>A revisão de literatura é a pesquisa do conhecimento existente sobre um tema, primeiro passo de qualquer investigação e condição para romper com o senso comum. Deve ser <b>científica</b>, recorrendo a fontes académicas (revistas científicas, portais como a b-on e o RCAAP, bibliotecas) e não a opiniões; <b>abrangente</b>, cobrindo os principais estudos e perspetivas; <b>crítica</b>, avaliando os contributos e limites de cada estudo em vez de os resumir; <b>estruturada</b>, organizada por temas ou argumentos; e <b>documentada</b>, com todas as fontes referenciadas segundo uma norma, como a APA.</p>"
+    },
+    {
+     "id": "s2c",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Que tipos e fontes de dados podem ser usados numa investigação sociológica?",
+     "criterios": [
+      "Dados quantitativos (exemplos de fontes: INE, Pordata, ESS, Eurobarómetro)",
+      "Dados qualitativos (entrevistas, testemunhos, grupos de discussão, observação)",
+      "Primários vs secundários",
+      "Potencialidades e limitações (ex.: estatísticas oficiais; Durkheim)",
+      "Complementaridade"
+     ],
+     "modelo": "<p>Distinguem-se dados <b>quantitativos</b> e <b>qualitativos</b>. Os quantitativos medem e comparam fenómenos através de indicadores estatísticos e inquéritos; as fontes incluem o INE, a Pordata, o European Social Survey, o Eurobarómetro ou as estatísticas da Justiça. Durkheim estudou o suicídio a partir de estatísticas oficiais. Os qualitativos permitem compreender significados e experiências: entrevistas e testemunhos (como os de presos políticos no Museu do Aljube), grupos de discussão, observação e análise de documentos. Os dados podem ainda ser <b>primários</b>, recolhidos pelo investigador, ou <b>secundários</b>, já produzidos por outros. Cada tipo tem limitações (as estatísticas da criminalidade não mostram os crimes não denunciados), por isso a investigação ganha em combiná-los.</p>"
+    },
+    {
+     "id": "s2w1",
+     "tipo": "mc",
+     "enunciado": "Para Wieviorka, a figura do «profissional» nas ciências sociais é a do investigador que…",
+     "opcoes": [
+      "intervém como militante num partido",
+      "fala sobretudo para os pares e se mantém afastado do espaço público e da ideologia",
+      "vende o seu saber a empresas",
+      "faz intervenção sociológica"
+     ],
+     "correta": 1,
+     "explicacao": "Gramsci criticou esta neutralidade; Wieviorka recusa desqualificá-la sem ver o conteúdo."
+    },
+    {
+     "id": "s2w2",
+     "tipo": "mc",
+     "enunciado": "O individualismo metodológico (Boudon) consiste em…",
+     "opcoes": [
+      "explicar o indivíduo pelos factos sociais",
+      "partir das necessidades, cálculos e valores dos indivíduos para explicar a totalidade",
+      "estudar só indivíduos famosos",
+      "recusar qualquer método"
+     ],
+     "correta": 1,
+     "explicacao": "Weber e a ética protestante é o exemplo; Durkheim e o suicídio vão no sentido contrário."
+    },
+    {
+     "id": "s2w3",
+     "tipo": "mc",
+     "enunciado": "Na «restituição», o investigador…",
+     "opcoes": [
+      "publica só em revistas científicas",
+      "devolve os resultados às pessoas e grupos que estudou",
+      "trabalha para um partido",
+      "vende os resultados"
+     ],
+     "correta": 1,
+     "explicacao": "É uma das três formas de elevar o conhecimento do público, ao lado do elitismo e da democracia deliberativa."
+    },
+    {
+     "id": "s2w4",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "Que formas de envolvimento do investigador distingue Wieviorka e qual a que ele defende?",
+     "criterios": [
+      "Intelectual clássico, profissional, pensamento crítico/hipercrítico, perito",
+      "Formas de difusão: elitismo, restituição, democracia deliberativa",
+      "Defende a coprodução do saber / intervenção sociológica",
+      "Distinção entre envolvimento político e sociológico"
+     ],
+     "modelo": "<p>Wieviorka distingue o intelectual clássico, que intervém politicamente mas muitas vezes sem base científica; o «profissional», que fala só para os pares e se diz neutro (Gramsci via nisso um serviço ao poder); o pensamento crítico dos anos 60 e 70 (Althusser, Bourdieu, Foucault), que degenerou num pensamento hipercrítico de suspeita e denúncia; e o perito, que põe o seu saber à disposição de governos, empresas ou media. Para chegar ao público, o investigador pode usar o elitismo, a restituição dos resultados a quem estudou ou a democracia deliberativa. Mas Wieviorka defende a coprodução do saber: na intervenção sociológica, o investigador apresenta as suas hipóteses aos atores e testa-as pelo uso que eles lhes dão, articulando ciência e envolvimento sem se tornar militante. É um envolvimento sociológico, não político.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "titulo": "Os fundadores: Comte, Durkheim, Marx e Weber",
+   "aula": "Giddens caps. 1 e 3",
+   "min": 70,
+   "guia": "<h4>Ficha rápida da aula 1</h4><table><tr><th>Autor</th><th>Conceito-chave</th><th>Tema que estudou</th><th>Destaque</th></tr><tr><td>Comte (França, 1798-1857)</td><td>Positivismo</td><td>Revolução Francesa</td><td>Criou o termo «sociologia» (publicação de 1838)</td></tr><tr><td>Martineau (Inglaterra, 1802-1876)</td><td>Observação</td><td>O casamento</td><td>Investigou a sociedade norte-americana</td></tr><tr><td>Marx (Alemanha, 1818-1883)</td><td>Proletariado</td><td>Revolução industrial</td><td>Imaginou uma sociedade sem pobreza</td></tr><tr><td>Durkheim (França, 1857-1917)</td><td>Facto social</td><td>Solidariedade, casamento</td><td>Identificou as causas sociais do suicídio</td></tr><tr><td>Weber (Alemanha, 1864-1920)</td><td>Racionalização</td><td>Religião</td><td>Sociologia centrada na ação social</td></tr></table><p><b>O que tinham em comum:</b> estudo sistemático das sociedades; desconfiança das ideias preconcebidas; nenhum era sociólogo de formação (fundaram a ciência); preocupação com as aplicações práticas; abriram caminho às correntes contemporâneas.</p><h4>Auguste Comte (1798-1857)</h4><p>Inventou o termo <b>sociologia</b> (antes «física social»), no contexto da Revolução Francesa e da industrialização. Queria uma ciência da sociedade que revelasse <b>leis universais</b>, como as ciências naturais, para prever e melhorar o bem-estar: <b>positivismo</b> (conhecimento baseado em dados empíricos obtidos por observação, comparação e experimentação). <b>Lei dos três estádios</b>: teológico (a sociedade como vontade de Deus), metafísico (Renascimento; sociedade vista em termos naturais) e positivo (ciência).</p><h4>Émile Durkheim (1858-1917)</h4><p>Princípio básico: <b>«estudar os factos sociais como coisas»</b>. <b>Factos sociais</b>: aspetos da vida social que moldam a nossa ação enquanto indivíduos (o estado da economia, a religião), com realidade própria, exteriores e coercivos. <b>Solidariedade</b> (<i>A Divisão Social do Trabalho</i>, 1893): <b>mecânica</b> nas sociedades tradicionais (semelhança, consenso) e <b>orgânica</b> nas modernas (divisão do trabalho, interdependência). <b>Anomia</b>: sentimento de ausência de objetivos ou de desespero na vida moderna, quando as normas tradicionais se dissolvem. Estudo do <b>suicídio</b>: um ato que parece individual é um facto social com taxas regulares, explicado por outros factos sociais (integração e regulação).</p><h4>Karl Marx (1818-1883)</h4><p>Análise do <b>capitalismo</b>, com dois elementos: o <b>capital</b> (meios de produção) e o <b>trabalho assalariado</b>. Duas classes: burguesia e proletariado, com <b>conflito de classes</b>. <b>Conceção materialista da história</b>: a mudança social é promovida sobretudo por fatores económicos; o conflito de classes é o «motor da história». Previa a revolução e uma sociedade sem classes.</p><h4>Max Weber (1864-1920)</h4><p>Divergia de Marx: as <b>ideias e valores</b> também mudam a sociedade. <b>Ação social</b> e compreensão dos significados. <i>A Ética Protestante e o Espírito do Capitalismo</i>: valores religiosos (calvinismo) favoreceram o capitalismo. <b>Tipo ideal</b>: modelo «puro» de um fenómeno (não perfeito nem desejável), usado como ponto de referência (ex.: burocracia). <b>Racionalização</b>: a vida económica e social organiza-se segundo princípios de eficiência e conhecimento técnico (ciência, tecnologia, burocracia); risco da «jaula de ferro».</p><p>Também: <b>Harriet Martineau</b> (os sociólogos devem também agir para melhorar a sociedade) e <b>Ibn Khaldun</b> (séc. XIV, precursor).</p>",
+   "conceitos": [
+    [
+     "Positivismo",
+     "Conhecimento baseado em observação, comparação e experimentação (Comte)."
+    ],
+    [
+     "Facto social",
+     "Aspeto da vida social exterior ao indivíduo que molda a sua ação (Durkheim)."
+    ],
+    [
+     "Anomia",
+     "Ausência de objetivos ou desespero quando as normas se dissolvem (Durkheim)."
+    ],
+    [
+     "Materialismo histórico",
+     "A mudança social é impulsionada por fatores económicos e pelo conflito de classes (Marx)."
+    ],
+    [
+     "Tipo ideal",
+     "Modelo puro de um fenómeno, usado para comparar com a realidade (Weber)."
+    ],
+    [
+     "Racionalização",
+     "Organização da vida segundo a eficiência e o conhecimento técnico (Weber)."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "s3a",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Qual a relevância do trabalho de Auguste Comte para o estudo das sociedades? Inclua na resposta a definição de um conceito associado ao autor.",
+     "criterios": [
+      "Criou o termo sociologia (antes física social)",
+      "Contexto: Revolução Francesa e industrialização",
+      "Ciência da sociedade com leis universais, como as naturais",
+      "Conceito definido: positivismo OU lei dos três estádios",
+      "Relevância hoje / crítica"
+     ],
+     "modelo": "<p>Auguste Comte criou o termo <b>sociologia</b>, em vez de «física social», para designar uma ciência da sociedade. Num contexto marcado pela Revolução Francesa e pela industrialização, quis explicar as leis do mundo social como as ciências naturais explicavam o mundo físico, para prever acontecimentos e melhorar o bem-estar humano. O conceito central é o <b>positivismo</b>: o conhecimento sobre a sociedade deve basear-se em dados empíricos obtidos por observação, comparação e experimentação. Comte formulou também a <b>lei dos três estádios</b>: o pensamento humano passou do estádio teológico (a sociedade como vontade de Deus) ao metafísico (explicações naturais, desde o Renascimento) e ao positivo (científico). A sua relevância está em ter fundado a disciplina e defendido o seu carácter científico, mesmo que a ideia de leis universais seja hoje muito criticada.</p>"
+    },
+    {
+     "id": "s3b",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Qual a relevância do trabalho de Karl Marx para o estudo das sociedades? Inclua na resposta a definição de um conceito associado ao autor.",
+     "criterios": [
+      "Análise do capitalismo: capital e trabalho assalariado",
+      "Classes: burguesia e proletariado; conflito de classes",
+      "Conceito definido: conceção materialista da história (ou conflito de classes)",
+      "Influência nas perspetivas do conflito / neomarxismo",
+      "Relevância atual (desigualdades)"
+     ],
+     "modelo": "<p>Karl Marx analisou o <b>capitalismo</b>, que assenta em dois elementos: o <b>capital</b>, isto é, os meios de produção detidos pela burguesia, e o <b>trabalho assalariado</b> do proletariado, que só possui a sua força de trabalho. Entre as duas classes há um conflito estrutural. O conceito central é a <b>conceção materialista da história</b>: as principais fontes de mudança social não estão nas ideias, mas nos fatores económicos, e o conflito de classes é o «motor da história». A sua relevância está em ter colocado a desigualdade, o poder económico e o conflito no centro da análise sociológica, inspirando as perspetivas do conflito e o neomarxismo. Mesmo que a revolução prevista não tenha acontecido como esperava, a sua análise continua útil para estudar a concentração da riqueza.</p>"
+    },
+    {
+     "id": "s3c",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Qual a relevância do trabalho de Émile Durkheim para o estudo das sociedades? Inclua na resposta a definição de um conceito associado ao autor.",
+     "criterios": [
+      "Sociologia como ciência empírica: «factos sociais como coisas»",
+      "Conceito definido: facto social, anomia ou solidariedade mecânica/orgânica",
+      "Estudo do suicídio (ato individual explicado socialmente)",
+      "Influência no funcionalismo (Parsons, Merton)"
+     ],
+     "modelo": "<p>Durkheim defendeu a sociologia como ciência empírica e formulou o princípio de <b>«estudar os factos sociais como coisas»</b>, com o mesmo rigor com que se estudam fenómenos naturais. Os <b>factos sociais</b> são aspetos da vida social que moldam a ação dos indivíduos, como o estado da economia ou a influência da religião: a sociedade tem uma realidade própria, que não se reduz às ações individuais. Mostrou-o no estudo do <b>suicídio</b>: um ato aparentemente pessoal apresenta taxas regulares que variam com a integração e a regulação sociais. Analisou também a passagem da <b>solidariedade mecânica</b> à <b>orgânica</b> e o conceito de <b>anomia</b>, a sensação de falta de objetivos quando as normas tradicionais se dissolvem. A sua obra inspirou o funcionalismo de Parsons e Merton.</p>"
+    },
+    {
+     "id": "s3d",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Qual a relevância do trabalho de Max Weber para o estudo das sociedades? Inclua na resposta a definição de um conceito associado ao autor.",
+     "criterios": [
+      "Diverge de Marx: as ideias e valores também mudam a sociedade",
+      "A Ética Protestante e o Espírito do Capitalismo",
+      "Conceito definido: tipo ideal ou racionalização (ou ação social)",
+      "Burocracia",
+      "Influência no interacionismo / compreensão dos significados"
+     ],
+     "modelo": "<p>Weber diverge de Marx ao defender que as ideias e os valores também são forças de mudança social, não só a economia. Em <i>A Ética Protestante e o Espírito do Capitalismo</i>, mostrou como os valores do protestantismo favoreceram a acumulação capitalista. Introduziu o <b>tipo ideal</b>, um modelo «puro» de um fenómeno (não perfeito nem desejável) usado como referência para compreender casos reais, como a burocracia. Descreveu ainda a <b>racionalização</b>: a organização da vida económica e social segundo princípios de eficiência e conhecimento técnico, visível na ciência, na tecnologia e na burocracia. A sua atenção ao significado da ação social influenciou as abordagens interpretativas.</p>"
+    },
+    {
+     "id": "s3e",
+     "tipo": "mc",
+     "enunciado": "Na lei dos três estádios de Comte, a sequência correta é…",
+     "opcoes": [
+      "metafísico, teológico, positivo",
+      "teológico, metafísico, positivo",
+      "positivo, metafísico, teológico",
+      "teológico, positivo, metafísico"
+     ],
+     "correta": 1,
+     "explicacao": "Do religioso, ao natural (Renascimento), ao científico."
+    },
+    {
+     "id": "s3f",
+     "tipo": "mc",
+     "enunciado": "Para Weber, «ideal» em «tipo ideal» significa…",
+     "opcoes": [
+      "perfeito",
+      "desejável",
+      "uma forma pura de um fenómeno, usada como referência",
+      "um objetivo político"
+     ],
+     "correta": 2,
+     "explicacao": "Weber sublinha que não é algo perfeito ou desejável."
+    },
+    {
+     "id": "s3g",
+     "tipo": "mc",
+     "enunciado": "As sociedades modernas, com divisão do trabalho e interdependência, assentam, segundo Durkheim, na solidariedade…",
+     "opcoes": [
+      "mecânica",
+      "orgânica",
+      "anómica",
+      "racional-legal"
+     ],
+     "correta": 1,
+     "explicacao": "A solidariedade mecânica é a das sociedades tradicionais, baseada na semelhança."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "titulo": "Abordagens modernas: funcionalismo, conflito, interacionismo; micro e macro",
+   "aula": "Giddens cap. 1 (abordagens teóricas modernas)",
+   "min": 55,
+   "guia": "<h4>Funcionalismo</h4><p>A sociedade é um sistema complexo cujas partes funcionam em conjunto para produzir estabilidade e solidariedade (analogia orgânica). Dominou até aos anos 60, sobretudo nos EUA, com <b>Talcott Parsons</b> e <b>Robert K. Merton</b>, ambos influenciados por Durkheim.</p><ul><li><b>Parsons</b>: a sua questão de partida é <b>o problema da ordem</b>: como se mantém a ordem social? Resposta: pelo <b>consenso moral</b>, valores partilhados interiorizados na socialização. Crítica: dá ênfase excessiva à coesão e esquece o conflito, as desigualdades de classe, «raça» e género e a ação criativa.</li><li><b>Merton</b>: distinguiu <b>funções manifestas</b> (conhecidas e intencionais) e <b>funções latentes</b> (consequências desconhecidas dos participantes). Exemplo: a dança da chuva dos Hopi tem a função manifesta de trazer chuva e a latente de reforçar a coesão do grupo. Introduziu as <b>disfunções</b> e defendeu as <b>teorias de médio alcance</b>.</li></ul><h4>Perspetivas do conflito</h4><p>Ênfase nas estruturas sociais, mas também na <b>divisão, tensão e luta</b> entre grupos com interesses opostos (influência de Marx). Ex.: Dahrendorf; neomarxismo.</p><h4>Interacionismo simbólico (G. H. Mead)</h4><p>Linguagem e significado: o <b>símbolo</b> representa algo diferente; a linguagem torna-nos autoconscientes e capazes de nos vermos como os outros nos veem. Foco nos <b>detalhes da interação interpessoal</b> (ex.: Goffman).</p><h4>Para que servem as teorias?</h4><p>Os factos não falam por si: as teorias dão sentido aos dados, permitem <b>explicar</b> e não só descrever, orientam a pesquisa (função de comando), geram hipóteses. <b>Grandes teorias</b> (Marx, Parsons) dão quadros gerais mas são difíceis de testar; <b>teorias de médio alcance</b> (Merton) são suficientemente específicas para serem testadas empiricamente e gerais para abranger vários fenómenos. Ex.: <b>teoria da privação relativa</b>: o sentimento de privação depende de com quem nos comparamos. As teorias questionam-se e complementam-se.</p><h4>Microssociologia vs macrossociologia</h4><table><tr><th>Micro</th><th>Macro</th></tr><tr><td>Comportamento quotidiano em interação direta, face a face (interacionismo)</td><td>Sistemas sociais em grande escala (político, económico) e mudança de longo prazo (industrialização)</td></tr></table><p>Estão <b>imbricadas</b>: a macro dá a base institucional da vida quotidiana, e a micro mostra como as interações reproduzem as instituições (ex.: uma rede de contactos pessoais pode influenciar decisões de uma grande organização).</p><!--giddens3--><h4>Giddens, cap. 3 (lido na íntegra): o que acrescenta</h4>\n<ul><li><b>Spencer:</b> evolução social por diferenciação, aplicando a «sobrevivência dos mais aptos» à sociedade; por isso era contra o Estado apoiar os mais vulneráveis.</li><li><b>Escola de Frankfurt</b> (exilada nos EUA com o nazismo): crítica da indústria cultural e da publicidade, que produz um pensamento «unidimensional» e acrítico (Marcuse). <b>Habermas</b>: as relações de poder assimétricas distorcem a comunicação e impedem um debate genuíno.</li><li><b>Parsons</b> e o «problema da ordem»: paradigma <b>AGIL</b>, quatro funções que um sistema social tem de cumprir: <b>A</b>daptação (economia), <b>G</b>oal attainment, consecução de objetivos (política), <b>I</b>ntegração (comunidade societal), <b>L</b>atência, manutenção de padrões (educação, família). Críticas: não explica como as normas são produzidas e contestadas.</li><li><b>Merton</b>, mais crítico: explicou a maior criminalidade nas classes trabalhadoras (tensão entre objetivos culturais de sucesso e meios legítimos); funções manifestas e latentes; disfunções, que abrem espaço ao conflito. O funcionalismo perdeu força nos anos 60-70 com os movimentos pela paz, contra o Vietname e estudantis.</li><li><b>Interacionismo, fenomenologia e etnometodologia:</b> Mead (e Weber) fundam o interacionismo; Escola de Chicago (Park, Burgess, Wirth, sobre a cidade); <b>Goffman</b> e a análise dramatúrgica (a vida como teatro); <b>Schutz</b> e a «atitude natural» (damos por adquiridos os nossos pressupostos); <b>Garfinkel</b> e a etnometodologia, que criticava Parsons por tratar as pessoas como «drogados culturais», recetores passivos da socialização.</li><li><b>Os quatro dilemas teóricos:</b> (1) ação vs estrutura (Durkheim: cumpro deveres de irmão, marido ou cidadão definidos fora de mim; críticos: a sociedade é só a soma de ações; o sistema monetário existe independentemente de mim mas eu escolho como o uso); (2) consenso vs conflito (analogia orgânica vs divisões de interesses embebidas no sistema; não são totalmente incompatíveis); (3) a <b>questão negligenciada do género</b> (Durkheim achava os gostos da mulher mais determinados pelo organismo; Marx/Engels ligavam a dominação masculina às classes, com a mulher como propriedade privada do homem no casamento); (4) a <b>direção da mudança social</b>: Marx (o capitalismo, dinâmico e expansivo, é o motor da modernidade) vs Weber (fatores não económicos, como a religião e a ciência, contam tanto; a burocracia expande-se inevitavelmente, também no socialismo). As duas visões ligam-se a posições políticas diferentes.</li></ul>",
+   "conceitos": [
+    [
+     "Funções manifestas/latentes",
+     "Consequências intencionais e conhecidas / não intencionais e desconhecidas (Merton)."
+    ],
+    [
+     "Teorias de médio alcance",
+     "Teorias testáveis empiricamente e gerais o suficiente para vários fenómenos (Merton)."
+    ],
+    [
+     "Interacionismo simbólico",
+     "Análise da interação através de símbolos e significados partilhados (Mead)."
+    ],
+    [
+     "Microssociologia",
+     "Estudo da interação face a face no quotidiano."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "s4a",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Qual a relevância do trabalho de Talcott Parsons para o estudo das sociedades? Inclua na resposta a definição de um conceito associado ao autor.",
+     "criterios": [
+      "Funcionalismo (influência de Durkheim); dominante até aos anos 60 nos EUA",
+      "Questão de partida: o problema da ordem social",
+      "Conceito definido: consenso moral / funcionalismo / socialização de valores",
+      "Grande teoria",
+      "Críticas: ênfase na coesão, ignora conflito e desigualdades"
+     ],
+     "modelo": "<p>Talcott Parsons foi uma das figuras principais do <b>funcionalismo</b>, a corrente dominante na sociologia americana até aos anos 60, inspirada em Durkheim. A sua questão de partida foi o <b>problema da ordem</b>: como se mantém a ordem social? A resposta está no <b>consenso moral</b>, isto é, num conjunto de valores partilhados que os indivíduos interiorizam pela socialização e que mantém a coesão. Parsons construiu uma grande teoria da sociedade como sistema em que cada parte cumpre uma função. A sua relevância está em ter dado à sociologia um quadro teórico geral e influente; os críticos apontam que exagera a coesão e minimiza o conflito, as desigualdades de classe, «raça» e género e a ação criativa.</p>"
+    },
+    {
+     "id": "s4b",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Qual a relevância do trabalho de Robert Merton para o estudo das sociedades? Inclua na resposta a definição de um conceito associado ao autor.",
+     "criterios": [
+      "Funcionalista influenciado por Durkheim",
+      "Conceito: funções manifestas vs latentes (com exemplo dos Hopi)",
+      "Disfunções",
+      "Teorias de médio alcance (com exemplo da privação relativa)"
+     ],
+     "modelo": "<p>Robert K. Merton desenvolveu uma versão influente do funcionalismo, inspirada em Durkheim. Distinguiu <b>funções manifestas</b>, conhecidas e intencionais, de <b>funções latentes</b>, consequências desconhecidas dos participantes. A dança da chuva dos Hopi tem a função manifesta de trazer chuva, mas a função latente de reforçar a coesão do grupo. Introduziu também a ideia de disfunções. Defendeu ainda as <b>teorias de médio alcance</b>: em vez de grandes esquemas, teorias suficientemente específicas para serem testadas empiricamente e gerais o bastante para vários fenómenos, como a teoria da privação relativa. Assim tornou o funcionalismo mais atento a tensões e mais ligado à investigação empírica.</p>"
+    },
+    {
+     "id": "s4c",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Qual a relevância do trabalho de C. Wright Mills para o estudo das sociedades? Inclua na resposta a definição de um conceito associado ao autor.",
+     "criterios": [
+      "Conceito: imaginação sociológica",
+      "Problemas pessoais vs questões públicas (exemplo do desemprego/divórcio)",
+      "Ligação biografia-história-estrutura",
+      "Crítico: The Power Elite (elite militar, política e económica)"
+     ],
+     "modelo": "<p>C. Wright Mills é o autor da <b>imaginação sociológica</b> (1959): a capacidade de nos abstrairmos das rotinas e de ligar a biografia individual à estrutura social e à história. Com ela distinguiu <b>problemas pessoais</b>, vividos no meio imediato do indivíduo, de <b>questões públicas</b>, que dizem respeito às instituições da sociedade: quando milhões estão desempregados, a solução exige pensar nas instituições económicas e políticas, não no carácter de cada um. Foi também um sociólogo crítico: em <i>The Power Elite</i> (1956) mostrou como uma elite militar, política e económica concentrava o poder nos EUA. A sua relevância está em ter dado à sociologia uma missão pública: transformar inquietações privadas em questões coletivas.</p>"
+    },
+    {
+     "id": "s4d",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Para que servem as teorias?",
+     "criterios": [
+      "Os factos não falam por si: dar sentido e explicar",
+      "Orientam a pesquisa (função de comando) e geram hipóteses",
+      "Grandes teorias vs teorias de médio alcance (Merton)",
+      "Exemplo (privação relativa / suicídio de Durkheim)",
+      "Diferentes teorias explicam aspetos diferentes e complementam-se"
+     ],
+     "modelo": "<p>As teorias servem para dar sentido aos factos e para <b>explicar</b>, não apenas descrever: a pesquisa factual mostra como as coisas ocorrem, mas só a teoria explica porquê. Orientam a investigação (é a função de comando da teoria), fornecem conceitos e permitem formular hipóteses testáveis, como na teoria do suicídio de Durkheim. Há <b>grandes teorias</b>, como as de Marx ou Parsons, que dão quadros gerais mas são difíceis de testar, e <b>teorias de médio alcance</b>, defendidas por Merton, específicas o bastante para serem testadas e gerais para abranger vários fenómenos, como a teoria da privação relativa. Cada abordagem ilumina certos aspetos da realidade e deixa outros na sombra, pelo que as teorias se questionam e complementam.</p>"
+    },
+    {
+     "id": "s4e",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Em que se distinguem a microssociologia e a macrossociologia?",
+     "criterios": [
+      "Micro: comportamento quotidiano em interação direta",
+      "Macro: sistemas sociais em grande escala e mudança de longo prazo",
+      "Exemplos de cada",
+      "Estão estreitamente imbricadas (exemplo)"
+     ],
+     "modelo": "<p>A <b>microssociologia</b> estuda o comportamento quotidiano em situações de interação direta, face a face, como uma conversa ou um encontro na rua; é o terreno do interacionismo simbólico. A <b>macrossociologia</b> analisa sistemas sociais em grande escala, como o sistema político ou a ordem económica, e processos de mudança de longo prazo, como a industrialização. Embora pareçam muito diferentes, estão <b>imbricadas</b>: a análise macro é essencial para compreender a base institucional da vida quotidiana (o dia de um camponês medieval e o de um habitante de uma cidade industrial são diferentes por razões estruturais), e a análise micro mostra como as interações reproduzem ou alteram as instituições.</p>"
+    },
+    {
+     "id": "s4f",
+     "tipo": "mc",
+     "enunciado": "A dança da chuva dos Hopi reforça a coesão do grupo, embora os participantes não o saibam. Isto é uma função…",
+     "opcoes": [
+      "manifesta",
+      "latente",
+      "disfuncional",
+      "simbólica"
+     ],
+     "correta": 1,
+     "explicacao": "Consequência desconhecida dos participantes (Merton)."
+    },
+    {
+     "id": "s4g1",
+     "tipo": "mc",
+     "enunciado": "No paradigma AGIL de Parsons, a função de adaptação cabe sobretudo ao subsistema…",
+     "opcoes": [
+      "político",
+      "económico",
+      "educativo",
+      "comunitário"
+     ],
+     "correta": 1,
+     "explicacao": "Política = consecução de objetivos; comunidade societal = integração; educação/família = manutenção de padrões (latência)."
+    },
+    {
+     "id": "s4g2",
+     "tipo": "mc",
+     "enunciado": "Garfinkel criticou Parsons por tratar as pessoas como…",
+     "opcoes": [
+      "atores racionais",
+      "«drogados culturais», recetores passivos da socialização",
+      "proletários",
+      "consumidores"
+     ],
+     "correta": 1,
+     "explicacao": "A etnometodologia estuda os métodos com que as pessoas dão sentido à vida quotidiana."
+    },
+    {
+     "id": "s4g3",
+     "tipo": "mc",
+     "enunciado": "No dilema sobre a direção da mudança social, Weber opõe-se a Marx porque…",
+     "opcoes": [
+      "acha que a economia não conta",
+      "dá peso a fatores não económicos (religião, ciência, burocracia)",
+      "defende a revolução",
+      "nega que o capitalismo exista"
+     ],
+     "correta": 1,
+     "explicacao": "Para Weber, a burocracia expandir-se-ia mesmo numa sociedade socialista."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "titulo": "Teorias contemporâneas",
+   "aula": "Giddens cap. 3",
+   "min": 70,
+   "guia": "<p>Perguntas-tipo: «Identifique um/a autor/a que tenha contribuído para… e explique uma ideia importante desta teoria para a sociologia contemporânea.» Para cada teoria: <b>autor + ideia + exemplo</b>.</p><table><tr><th>Teoria</th><th>Autor(es)</th><th>Ideia importante</th></tr><tr><td><b>Teoria feminista</b></td><td>Judith Butler; Donna Haraway; Hélène Cixous; Susan Faludi</td><td>O conhecimento está ligado ao sexo e ao género; a sociologia tradicional teve um enviesamento masculino. <b>Butler</b>: o género não é uma essência fixa mas algo fluido, que se <i>faz</i> (performance); se é feito, pode ser desfeito quando serve para dominar.</td></tr><tr><td><b>Pós-estruturalismo</b></td><td>Michel Foucault (também Derrida, Kristeva)</td><td>Ligação entre <b>poder, conhecimento e discurso</b>. O discurso (modos de falar sobre um tema com pressupostos comuns) molda atitudes: a loucura passou de «dom» na Idade Média a doença num discurso médico. Instituições modernas (prisões, hospitais, escolas) controlam pela <b>disciplina e vigilância</b>.</td></tr><tr><td><b>Pós-modernidade</b></td><td>Jean-François Lyotard; Jean Baudrillard</td><td><b>Lyotard</b>: fim das «grandes narrativas» ou metanarrativas: a história já não tem um sentido de progresso. <b>Baudrillard</b>: os media eletrónicos destruíram a nossa relação com o passado; vivemos num mundo de imagens e simulações (hiper-realidade).</td></tr><tr><td><b>Economia em rede</b></td><td>Manuel Castells</td><td>A sociedade da informação assenta em <b>redes</b> e numa economia em rede; o capitalismo já não se baseia na classe operária e no fabrico de bens, mas nas telecomunicações e nos computadores. A identidade torna-se aberta e construída ativamente (fim dos papéis tradicionais de género). A economia global é um «autómato».</td></tr><tr><td><b>Reflexividade social</b></td><td>Anthony Giddens</td><td>Vivemos num «mundo em fuga», com novos riscos; a confiança passa a assentar em <b>sistemas abstratos</b>. Temos de pensar e refletir constantemente sobre as circunstâncias da nossa vida: o que era tradição torna-se decisão (ex.: contraceção e tamanho da família). Democratização da vida pessoal.</td></tr><tr><td><b>Políticas ecológicas na era do risco</b></td><td>Ulrich Beck</td><td>Passámos à «segunda modernidade» e à <b>sociedade do risco</b>: os riscos vêm menos da natureza e mais do nosso próprio desenvolvimento científico e tecnológico (alterações climáticas, OGM, nanotecnologia). Os riscos não respeitam fronteiras espaciais, temporais ou sociais.</td></tr></table><!--giddens3--><h4>Giddens, cap. 3: o que acrescenta às teorias contemporâneas</h4>\n<ul><li><b>Feminismo:</b> o conhecimento está ligado ao sexo e ao género, porque homens e mulheres têm experiências diferentes; a sociologia clássica legitimou a dominação masculina. Faludi (<i>Stiffed</i>, 2000): a ideia de que os homens dominam em todas as esferas é um mito; muitos homens perderam o papel de provedor.</li><li><b>Foucault:</b> estudou a emergência das prisões, hospitais e escolas como instituições de controlo e vigilância da população; o poder opera através do <b>discurso</b>, moldando atitudes face ao crime, à loucura e à sexualidade; «arqueologia» do saber; não há teorias gerais, só fragmentos.</li><li><b>Pós-modernismo</b> (desde os anos 80): a sociedade é pluralista, fragmentada, dominada pelos media. <b>Baudrillard:</b> reagimos às imagens dos media mais do que a pessoas reais (a dor mundial pela morte da princesa Diana em 1997). <b>Bauman</b> abandonou o termo «pós-moderno» e fala de modernidade líquida. Crítica: os pós-modernos seriam pessimistas e derrotistas; a teoria da globalização está a substituí-los.</li><li><b>Castells:</b> a nova economia em rede continua capitalista, mas assente em comunicações globais e num sistema eletrónico de transações financeiras; exemplo da <b>Finlândia</b>, economia de informação com um Estado-Providência estável adaptado.</li><li><b>Giddens:</b> num «mundo em fuga» dependemos de <b>confiança em sistemas abstratos</b> e em pessoas que nunca vimos; <b>reflexividade social</b>: muitos aspetos da vida que antes eram dados por adquiridos tornam-se decisões; a família e as identidades de género transformam-se (a família tradicional assentava no domínio masculino, legitimado pela lei).</li><li><b>Beck:</b> a sociedade industrial dá lugar à <b>sociedade do risco</b>; os riscos são fabricados pelo próprio desenvolvimento (alterações climáticas, «as vinganças da natureza»; Chernobyl espalhou radiação por toda a Europa; Bhopal, Índia, 1984). O indivíduo tem de calcular riscos para garantir felicidade e segurança. <b>Subpolítica:</b> grupos e movimentos fora da política formal ganham influência, sem substituir a democracia. <b>Cosmopolitismo:</b> Estados cosmopolitas, cooperando, são a forma mais positiva de lidar com problemas globais (incluindo as causas do terrorismo).</li></ul>",
+   "conceitos": [
+    [
+     "Discurso (Foucault)",
+     "Modo de falar sobre um tema, com pressupostos comuns, que exerce poder."
+    ],
+    [
+     "Metanarrativas",
+     "Grandes conceções globais da história e do progresso (Lyotard)."
+    ],
+    [
+     "Sociedade do risco",
+     "Sociedade em que os riscos resultam do próprio desenvolvimento (Beck)."
+    ],
+    [
+     "Reflexividade social",
+     "Necessidade de refletir constantemente sobre as condições da própria vida (Giddens)."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "s5a",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Identifique um/a autor/a que tenha contribuído para o desenvolvimento da teoria feminista e explique uma ideia importante desta teoria para a sociologia contemporânea.",
+     "criterios": [
+      "Autor/a identificado/a (Butler, Haraway, Cixous, Faludi…)",
+      "Enviesamento masculino da sociologia; conhecimento ligado ao género",
+      "Ideia explicada: género como performance (Butler) ou outra",
+      "Importância para a sociologia contemporânea / exemplo"
+     ],
+     "modelo": "<p>Judith Butler contribuiu decisivamente para a teoria feminista. A teoria feminista criticou o enviesamento masculino da sociologia e mostrou que o conhecimento está ligado ao sexo e ao género, porque homens e mulheres têm experiências diferentes. Butler, influenciada pelo pensamento pós-moderno, defende que o <b>género não é uma categoria fixa nem uma essência</b>, mas algo fluido, que se exibe no que as pessoas fazem e não no que são: é uma <b>performance</b> repetida. Se o género é «feito», também pode ser «desfeito» quando é usado por um grupo para exercer poder sobre outro. A ideia é importante porque leva a sociologia a estudar como as normas de género se reproduzem no quotidiano e como podem mudar.</p>"
+    },
+    {
+     "id": "s5b",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Identifique um/a autor/a que tenha contribuído para o desenvolvimento da teoria do pós-estruturalismo e explique uma ideia importante desta teoria para a sociologia contemporânea.",
+     "criterios": [
+      "Michel Foucault (ou Derrida/Kristeva)",
+      "Poder, conhecimento e discurso",
+      "Exemplo: discurso sobre a loucura (Idade Média vs medicalização)",
+      "Disciplina e vigilância nas instituições modernas (prisões, hospitais, escolas)"
+     ],
+     "modelo": "<p>Michel Foucault foi o pós-estruturalista mais influente na sociologia. A sua ideia central é a ligação entre <b>poder, conhecimento e discurso</b>. O discurso é um modo de falar ou pensar sobre um tema unido por pressupostos comuns, e é através dele que o poder molda as atitudes. A loucura, vista na Idade Média como inofensiva e até como um «dom», passou a ser definida por um discurso médico como doença a tratar, apoiado por médicos, hospitais e revistas. Foucault estudou ainda como as instituições modernas (prisões, hospitais, escolas) controlam a população pela disciplina e pela vigilância. A ideia é importante porque mostra que o conhecimento não é neutro: também é uma forma de controlo.</p>"
+    },
+    {
+     "id": "s5c",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Identifique um/a autor/a que tenha contribuído para o desenvolvimento da teoria da pós-modernidade e explique uma ideia importante desta teoria para a sociologia contemporânea.",
+     "criterios": [
+      "Lyotard ou Baudrillard",
+      "Lyotard: fim das grandes narrativas/metanarrativas",
+      "Baudrillard: media eletrónicos, rutura com o passado, mundo de imagens",
+      "Sociedade pluralista, fragmentada; crítica à ideia de progresso"
+     ],
+     "modelo": "<p>Jean-François Lyotard é um dos autores da pós-modernidade. Segundo ele, os pensadores clássicos partiam da ideia de que a história tem um sentido e conduz ao progresso; essa ideia desmoronou-se. Deixaram de existir <b>«grandes narrativas» ou metanarrativas</b>, conceções globais da história ou da sociedade que façam sentido: o mundo não caminha necessariamente para o socialismo, como Marx esperava. A sociedade pós-moderna é pluralista e fragmentada, dominada pelos novos meios de comunicação e por imagens que circulam pelo mundo; Baudrillard acrescenta que os media eletrónicos destruíram a nossa relação com o passado. Para a sociologia, isto obriga a desconfiar de teorias gerais e a estudar fragmentos e identidades em fluxo.</p>"
+    },
+    {
+     "id": "s5d",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Identifique um/a autor/a que tenha contribuído para o desenvolvimento da teoria da economia em rede e explique uma ideia importante desta teoria para a sociologia contemporânea.",
+     "criterios": [
+      "Manuel Castells",
+      "Sociedade da informação marcada por redes e economia em rede",
+      "O capitalismo assenta nas telecomunicações e computadores, não no operariado e bens materiais",
+      "Identidade aberta, construída na interação; mudança dos papéis de género"
+     ],
+     "modelo": "<p>Manuel Castells desenvolveu a teoria da economia em rede. Começou como marxista, mas passou a estudar o impacto das tecnologias da comunicação. Para ele, a sociedade da informação é marcada pelo surgimento de <b>redes</b> e de uma <b>economia em rede</b>: continua capitalista, mas a sua expansão já não se baseia na classe operária e no fabrico de bens materiais, como Marx pensava, e sim nas telecomunicações e nos computadores. Na sociedade em rede, a identidade pessoal torna-se mais aberta: já não a herdamos do passado, temos de a construir ativamente na interação com os outros, e os papéis tradicionais (a mulher em casa, o homem a trabalhar) desfazem-se. Castells chama à economia global um «autómato», difícil de controlar.</p>"
+    },
+    {
+     "id": "s5e",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Identifique um/a autor/a que tenha contribuído para o desenvolvimento da teoria da reflexividade social e explique uma ideia importante desta teoria para a sociologia contemporânea.",
+     "criterios": [
+      "Anthony Giddens",
+      "Mundo em fuga: novos riscos e incertezas",
+      "Confiança em sistemas abstratos",
+      "Reflexividade: pensar constantemente sobre as circunstâncias da vida; o que era tradição torna-se decisão (exemplo)"
+     ],
+     "modelo": "<p>Anthony Giddens é o autor da teoria da reflexividade social. Vivemos num «mundo em fuga», marcado por novos riscos e incertezas, em que a confiança deixa de assentar na comunidade local e passa a depender de <b>sistemas abstratos</b> (as instituições que garantem a segurança alimentar, a água ou os bancos). Viver na era da informação significa um aumento da <b>reflexividade social</b>: temos de pensar e refletir constantemente sobre as circunstâncias em que vivemos. O que as gerações anteriores seguiam pela tradição torna-se decisão em aberto; com a contraceção moderna, por exemplo, os pais escolhem quantos filhos ter. Isto traz novos dilemas éticos, mas também uma democratização da vida pessoal.</p>"
+    },
+    {
+     "id": "s5f",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Identifique um/a autor/a que tenha contribuído para o desenvolvimento da teoria das políticas ecológicas na era do risco e explique uma ideia importante desta teoria para a sociologia contemporânea.",
+     "criterios": [
+      "Ulrich Beck",
+      "Segunda modernidade; sociedade do risco",
+      "Os riscos vêm do desenvolvimento científico e tecnológico, não da natureza",
+      "Exemplo: alterações climáticas, OGM, nanotecnologia",
+      "Riscos sem fronteiras espaciais, temporais ou sociais"
+     ],
+     "modelo": "<p>Ulrich Beck desenvolveu a teoria das políticas ecológicas na era do risco. Rejeita o pós-modernismo: não estamos «para além» da modernidade, mas numa <b>segunda modernidade</b>, em que as instituições se globalizam e a vida quotidiana se liberta da tradição. A velha sociedade industrial é substituída pela <b>sociedade do risco</b>. Beck não diz que o mundo é mais arriscado, mas que a natureza dos riscos mudou: derivam menos de perigos naturais e mais das incertezas criadas pelo nosso desenvolvimento científico e tecnológico. As alterações climáticas são o exemplo central, tal como os riscos dos alimentos geneticamente modificados. Estes riscos não respeitam fronteiras espaciais, temporais ou sociais, o que exige uma política ecológica à escala global.</p>"
+    },
+    {
+     "id": "s5h",
+     "tipo": "mc",
+     "enunciado": "Para Beck, o que mudou na sociedade do risco foi…",
+     "opcoes": [
+      "o mundo tornou-se mais perigoso do que nunca",
+      "a natureza dos riscos, que passam a vir do próprio desenvolvimento",
+      "o fim de todos os riscos naturais",
+      "o regresso à tradição"
+     ],
+     "correta": 1,
+     "explicacao": "Beck não afirma que o mundo é mais arriscado, mas que os riscos são «fabricados»."
+    },
+    {
+     "id": "s5g1",
+     "tipo": "mc",
+     "enunciado": "Para Beck, os riscos da sociedade do risco são sobretudo…",
+     "opcoes": [
+      "naturais, como sempre foram",
+      "fabricados pelo próprio desenvolvimento científico e tecnológico",
+      "inexistentes",
+      "locais"
+     ],
+     "correta": 1,
+     "explicacao": "Ex.: alterações climáticas, Chernobyl, Bhopal."
+    },
+    {
+     "id": "s5g2",
+     "tipo": "mc",
+     "enunciado": "O exemplo da morte da princesa Diana é usado para ilustrar a ideia de…",
+     "opcoes": [
+      "Castells sobre a economia em rede",
+      "Baudrillard: reagimos às imagens dos media mais do que a pessoas reais",
+      "Foucault sobre as prisões",
+      "Beck sobre o risco"
+     ],
+     "correta": 1,
+     "explicacao": "Pós-modernismo: as imagens mediáticas tornam-se a realidade."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "titulo": "Glossário do Giddens (conceitos selecionados)",
+   "aula": "Giddens 2013, pp. 1219-1262",
+   "min": 40,
+   "guia": "<p>Os conceitos que o professor selecionou do glossário, em resumo. Usa estas definições curtas sempre que uma pergunta pede «inclua a definição de um conceito». Os de Bourdieu (capital cultural, económico e simbólico) não aparecem nos capítulos 1 e 3, mas estão no glossário: vale a pena sabê-los.</p>",
+   "conceitos": [
+    [
+     "Alienação",
+     "Sensação de que as nossas capacidades humanas são tomadas por outras entidades. Feuerbach usou-o para a projeção dos poderes humanos nos deuses; Marx, para a perda de controlo dos trabalhadores sobre o trabalho, os seus produtos e os outros trabalhadores. Em sociologia, inclui sentimentos de impotência."
+    ],
+    [
+     "Anomia",
+     "Ausência de normas sociais. Durkheim usou o conceito para os sentimentos de falta de objetivos e de desespero quando, com a mudança moderna, as normas perdem poder sobre o comportamento."
+    ],
+    [
+     "Burocracia",
+     "Organização hierárquica em forma de pirâmide de autoridade. Popularizado por Weber, para quem é a forma mais eficiente de organização e aquela para onde tendem as organizações maiores."
+    ],
+    [
+     "Capital cultural",
+     "Conhecimentos, competências e educação que dão vantagem a quem os tem (Bourdieu). Pode ser corporizado (fala, postura), objetivado (obras de arte) ou institucionalizado (diplomas)."
+    ],
+    [
+     "Capital económico",
+     "Recursos como dinheiro e propriedade (Bourdieu); dá vantagens e pode ser convertido noutras formas de capital."
+    ],
+    [
+     "Capital simbólico",
+     "Recursos que dão estatuto, distinção, honra e prestígio (Bourdieu). Ex.: o voluntariado pode dar reconhecimento que não vem do emprego."
+    ],
+    [
+     "Capitalismo",
+     "Sistema económico baseado nas trocas de mercado; capital é qualquer bem usado para produzir mercadorias para venda ou investido no mercado para obter lucro. Assenta em empresas privadas e concorrência."
+    ],
+    [
+     "Classe",
+     "Conceito sem consenso. Para Marx, grupo com a mesma relação com os meios de produção; Weber acrescenta o status e o «partido». Hoje mede-se pela ocupação, pela propriedade ou pelos estilos de vida."
+    ],
+    [
+     "Consenso moral",
+     "Valores partilhados que, para os funcionalistas, são necessários a uma sociedade estruturada e harmoniosa."
+    ],
+    [
+     "Desigualdade de género",
+     "Diferenças de status, poder e prestígio entre homens e mulheres em grupos e sociedades."
+    ],
+    [
+     "Disfunção",
+     "Aspetos da vida social que põem em causa um sistema social ou lhe criam tensões."
+    ],
+    [
+     "Divisão do trabalho",
+     "Divisão da produção em tarefas e ocupações especializadas, que cria interdependência económica; muito mais complexa com a indústria."
+    ],
+    [
+     "Estrutura social",
+     "Padrões de interação entre indivíduos ou grupos: a vida social é organizada de forma regular e repetitiva, como os alicerces de um edifício."
+    ],
+    [
+     "Factos sociais",
+     "Para Durkheim, aspetos da vida social que moldam as nossas ações enquanto indivíduos e que podem ser estudados cientificamente."
+    ],
+    [
+     "Funções latentes",
+     "Consequências funcionais não intencionais ou não reconhecidas pelos membros do sistema."
+    ],
+    [
+     "Funções manifestas",
+     "Funções de uma atividade conhecidas pelos participantes e que constituem o seu objetivo."
+    ],
+    [
+     "Funcionalismo",
+     "Perspetiva que explica os factos sociais pelas funções que cumprem para a continuidade da sociedade, vista como um sistema de partes interligadas."
+    ],
+    [
+     "Funcionalismo estrutural",
+     "Perspetiva de Talcott Parsons: a sociedade como sistema de instituições com funções específicas que garantem o funcionamento do todo."
+    ],
+    [
+     "Imaginação sociológica",
+     "Aplicação do pensamento imaginativo às questões sociológicas; implica pensar de forma distanciada das rotinas do dia a dia."
+    ],
+    [
+     "Género",
+     "Expectativas sociais sobre o comportamento apropriado a cada sexo: traços socialmente formados de masculinidade e feminilidade, não atributos físicos."
+    ],
+    [
+     "Grupo social",
+     "Indivíduos que interagem de forma sistemática e têm consciência de uma identidade comum."
+    ],
+    [
+     "Mobilidade social",
+     "Movimento entre posições sociais. Vertical (subir ou descer na hierarquia; na carreira ou face aos pais) e lateral (entre regiões)."
+    ],
+    [
+     "Modernidade",
+     "Período depois do Iluminismo (meados do séc. XVIII): secularização, racionalismo, democratização, individualismo e pensamento científico."
+    ],
+    [
+     "Mudança social",
+     "Alteração das estruturas básicas de um grupo ou sociedade; constante, mas mais intensa na era moderna, e origem da própria sociologia."
+    ],
+    [
+     "Poder",
+     "Capacidade de indivíduos ou grupos alcançarem objetivos ou interesses, mesmo à custa dos outros; presente em todas as relações."
+    ],
+    [
+     "Positivismo",
+     "Perspetiva que estuda o mundo social segundo os princípios das ciências naturais: conhecimento objetivo por observação, comparação e experimentação."
+    ],
+    [
+     "Reflexividade",
+     "Ligação entre conhecimento e vida social: o que sabemos sobre a sociedade muda a forma como agimos nela (ex.: uma sondagem leva alguém a apoiar o partido que lidera)."
+    ],
+    [
+     "Socialização",
+     "Processos pelos quais as crianças tomam consciência das normas e valores e ganham sentido de si; continua ao longo da vida."
+    ],
+    [
+     "Teoria",
+     "Tentativa de identificar propriedades gerais que explicam acontecimentos observados regularmente; influenciada pelos resultados da pesquisa."
+    ],
+    [
+     "Trabalho",
+     "Atividade pela qual se produz a partir do mundo natural para assegurar a subsistência; não é só emprego pago (ex.: trabalho doméstico)."
+    ],
+    [
+     "Valores",
+     "Ideias sobre o que é desejável, apropriado, bom ou mau; variam muito entre culturas."
+    ]
+   ],
+   "leituras": [
+    {
+     "t": "Giddens (2013) – Glossário",
+     "u": "https://drive.google.com/file/d/1Ba6U2Q3gXTdjacpPx70F-YDn_J_cVI-M/view",
+     "tipo": "obrigatório"
+    }
+   ],
+   "ex": [
+    {
+     "id": "s7a",
+     "tipo": "mc",
+     "enunciado": "Segundo Bourdieu, um diploma universitário é capital cultural…",
+     "opcoes": [
+      "corporizado",
+      "objetivado",
+      "institucionalizado",
+      "simbólico"
+     ],
+     "correta": 2,
+     "explicacao": "Diplomas e títulos escolares são a forma institucionalizada; a fala e a postura são corporizadas; obras de arte são objetivadas."
+    },
+    {
+     "id": "s7b",
+     "tipo": "mc",
+     "enunciado": "Para Marx, a alienação refere-se sobretudo…",
+     "opcoes": [
+      "à ausência de normas sociais",
+      "à perda de controlo dos trabalhadores sobre o trabalho e os seus produtos",
+      "à projeção dos poderes humanos nos deuses",
+      "à falta de capital cultural"
+     ],
+     "correta": 1,
+     "explicacao": "A projeção nos deuses é o sentido de Feuerbach; a ausência de normas é a anomia de Durkheim."
+    },
+    {
+     "id": "s7c",
+     "tipo": "mc",
+     "enunciado": "Alguém ganha prestígio na comunidade pelo trabalho voluntário, não pelo emprego. Segundo Bourdieu, ganhou capital…",
+     "opcoes": [
+      "económico",
+      "cultural",
+      "simbólico",
+      "social"
+     ],
+     "correta": 2,
+     "explicacao": "Estatuto, honra e prestígio são capital simbólico."
+    },
+    {
+     "id": "s7d",
+     "tipo": "mc",
+     "enunciado": "O funcionalismo estrutural está associado a…",
+     "opcoes": [
+      "Talcott Parsons",
+      "Karl Marx",
+      "Michel Foucault",
+      "Pierre Bourdieu"
+     ],
+     "correta": 0,
+     "explicacao": "Parsons analisou a sociedade como sistema de instituições com funções que garantem o funcionamento do todo."
+    },
+    {
+     "id": "s7e",
+     "tipo": "mc",
+     "enunciado": "«Ler uma sondagem leva uma pessoa a apoiar o partido que está à frente.» Este exemplo ilustra…",
+     "opcoes": [
+      "anomia",
+      "reflexividade",
+      "socialização",
+      "disfunção"
+     ],
+     "correta": 1,
+     "explicacao": "O conhecimento sobre a vida social muda a forma como agimos nela."
+    },
+    {
+     "id": "s7f",
+     "tipo": "mc",
+     "enunciado": "Qual destes é um exemplo de mobilidade social vertical?",
+     "opcoes": [
+      "Mudar de Lisboa para o Porto",
+      "Uma filha de operários tornar-se médica",
+      "Mudar de clube de futebol",
+      "Mudar de casa no mesmo bairro"
+     ],
+     "correta": 1,
+     "explicacao": "Vertical é subir ou descer na hierarquia social; mudar de região é mobilidade lateral."
+    },
+    {
+     "id": "s7g",
+     "tipo": "mc",
+     "enunciado": "Para Weber, a burocracia é…",
+     "opcoes": [
+      "a forma mais eficiente de organização humana",
+      "uma forma de organização em declínio",
+      "típica das sociedades tradicionais",
+      "o oposto da racionalização"
+     ],
+     "correta": 0,
+     "explicacao": "E, à medida que crescem, as organizações tendem a burocratizar-se."
+    },
+    {
+     "id": "s7h",
+     "tipo": "mc",
+     "enunciado": "Segundo o glossário, o trabalho…",
+     "opcoes": [
+      "é apenas o emprego remunerado",
+      "inclui atividades não pagas, como o trabalho doméstico",
+      "só existe nas sociedades modernas",
+      "é sinónimo de capital"
+     ],
+     "correta": 1,
+     "explicacao": "Nas sociedades modernas persistem formas de trabalho sem salário direto."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "titulo": "Perguntas orientadoras das aulas (sobre a bibliografia)",
+   "aula": "Slides das aulas 2, 3 e 7",
+   "min": 45,
+   "guia": "<p>Nos slides, o professor deixou perguntas para guiar a leitura do Giddens. São um bom retrato do que ele espera que saibas. As que coincidem com outros temas estão respondidas lá (imaginação sociológica, micro/macro, porquê estudar sociologia, teorias); aqui ficam as restantes, em resposta curta.</p><ul><li><b>Aula 2:</b> o que é a sociologia e como nasceu; o que é o positivismo; quem criou o conceito de facto social; os dois elementos das empresas capitalistas segundo Marx; em que Weber divergia de Marx; Harriet Martineau; Ibn Khaldun; estrutura social.</li><li><b>Aula 3:</b> abordagens teóricas modernas; o que deve investigar o funcionalismo; perspetivas do conflito; interacionismo simbólico; grandes teorias e de médio alcance; micro e macro; porquê estudar sociologia.</li><li><b>Aula 7:</b> importância da teoria; contributos do positivismo; materialismo histórico; neomarxismo; influência de Durkheim; críticas ao funcionalismo; questão de partida de Parsons; religião e capitalismo em Weber; temas do interacionismo.</li></ul>",
+   "conceitos": [],
+   "ex": [
+    {
+     "id": "s8a",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Como nasceu a sociologia?",
+     "criterios": [
+      "Revolução Francesa (1789) e Revolução Industrial",
+      "Mudanças profundas nos modos de vida tradicionais",
+      "Procura de uma ciência da sociedade (Comte)"
+     ],
+     "modelo": "<p>A sociologia nasceu da tentativa de compreender as mudanças radicais trazidas pela Revolução Francesa e pela Revolução Industrial, que destruíram os modos de vida tradicionais. Comte criou o termo e quis uma ciência da sociedade semelhante às ciências naturais; Durkheim, Marx e Weber deram-lhe as bases clássicas.</p>"
+    },
+    {
+     "id": "s8b",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Quem criou o conceito de facto social e o que significa?",
+     "criterios": [
+      "Durkheim",
+      "Aspetos da vida social que moldam a ação dos indivíduos",
+      "Exteriores aos indivíduos / estudados «como coisas»"
+     ],
+     "modelo": "<p>Émile Durkheim. Os factos sociais são aspetos da vida social que moldam a nossa ação enquanto indivíduos, como o estado da economia ou a religião. A sociedade tem uma realidade própria, e os factos sociais devem ser estudados «como coisas», com rigor científico.</p>"
+    },
+    {
+     "id": "s8c",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Quais são os dois principais elementos das empresas capitalistas, segundo Marx?",
+     "criterios": [
+      "O capital (meios de produção, dinheiro, máquinas)",
+      "O trabalho assalariado",
+      "Relação: burguesia vs proletariado"
+     ],
+     "modelo": "<p>O <b>capital</b>, isto é, qualquer bem (dinheiro, máquinas, fábricas) usado para produzir, detido pela classe capitalista; e o <b>trabalho assalariado</b>, a classe trabalhadora que não possui meios de produção e vende a sua força de trabalho.</p>"
+    },
+    {
+     "id": "s8d",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Em que é que Max Weber divergia de Karl Marx?",
+     "criterios": [
+      "Marx: fatores económicos como motor da mudança",
+      "Weber: ideias e valores também mudam a sociedade",
+      "Ética protestante e capitalismo",
+      "Ação social em vez de estruturas; racionalização em vez de conflito de classes"
+     ],
+     "modelo": "<p>Para Marx, a mudança social é impulsionada sobretudo por fatores económicos e pelo conflito de classes. Weber reconhecia a importância da economia, mas defendia que as ideias e os valores têm o mesmo impacto: a ética protestante ajudou a criar o espírito do capitalismo. Weber centrava-se na ação social e via o capitalismo marcado sobretudo pela racionalização (ciência, tecnologia, burocracia), não pelo conflito de classes.</p>"
+    },
+    {
+     "id": "s8e",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Harriet Martineau defendia que os sociólogos devem só observar a realidade, ou fazer algo mais?",
+     "criterios": [
+      "Não só observar",
+      "Agir para melhorar a sociedade / beneficiar a sociedade",
+      "Primeira socióloga; incluiu o estudo da vida doméstica e das mulheres"
+     ],
+     "modelo": "<p>Algo mais. Harriet Martineau (1802-1876), chamada a «primeira socióloga», defendia que os sociólogos não devem limitar-se a observar: devem agir para benefício da sociedade, usando o conhecimento para melhorar as condições sociais. Alargou também o objeto da sociologia à vida doméstica, ao casamento e às questões das mulheres.</p>"
+    },
+    {
+     "id": "s8f",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "O que é o neomarxismo?",
+     "criterios": [
+      "Reação ao «fracasso» da revolução, ao fascismo e ao comunismo soviético",
+      "Novas formas de teoria marxista, que rompem com algumas ideias originais",
+      "Exemplo: Escola de Frankfurt (teoria crítica)"
+     ],
+     "modelo": "<p>Depois de a classe trabalhadora europeia não ter derrubado o capitalismo, do aparecimento do fascismo e da «corrupção» do comunismo soviético, alguns marxistas concluíram que eram precisas novas formas de teoria marxista, que rompessem com algumas ideias originais: o neomarxismo. O exemplo central é a Escola de Frankfurt e a sua teoria crítica, que deu mais atenção à cultura e à ideologia.</p>"
+    },
+    {
+     "id": "s8g",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Qual foi a questão de partida de Talcott Parsons?",
+     "criterios": [
+      "O problema da ordem social",
+      "O que mantém a sociedade unida quando cada um persegue os seus interesses",
+      "Resposta: consenso moral / valores partilhados (não só o Estado de Hobbes)"
+     ],
+     "modelo": "<p>O «problema da ordem social»: o que mantém a sociedade unida se cada indivíduo procura os seus próprios interesses? Hobbes respondia com o Estado e o seu poder coercivo; Parsons respondeu com o <b>consenso moral</b>, os valores partilhados que os indivíduos interiorizam na socialização.</p>"
+    },
+    {
+     "id": "s8h",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Quais são as críticas feitas ao funcionalismo?",
+     "criterios": [
+      "Ênfase excessiva na coesão e na ordem",
+      "Minimiza conflito e desigualdades (classe, «raça», género)",
+      "Pouca atenção à ação social criativa",
+      "Atribui «necessidades» à sociedade"
+     ],
+     "modelo": "<p>O funcionalismo dá ênfase excessiva aos fatores de coesão e estabilidade e minimiza o conflito e as desigualdades de classe, «raça» e género. Dá pouca atenção à ação social criativa e tende a atribuir à sociedade «necessidades» e «objetivos», como se fosse um ser vivo.</p>"
+    },
+    {
+     "id": "s8i",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Que assuntos têm sido estudados através das abordagens interacionistas?",
+     "criterios": [
+      "Nível micro: interação face a face",
+      "Construção e transmissão de significados",
+      "Exemplos: identidade/self (Mead), conversas, rituais do quotidiano, desvio"
+     ],
+     "modelo": "<p>O interacionismo simbólico centra-se no nível micro: a interação face a face e o modo como os significados são construídos e transmitidos. Estudou a formação do eu como eu social (Mead), as conversas e os rituais do quotidiano, a apresentação de si (Goffman), a construção de identidades e de comportamentos considerados desviantes.</p>"
+    },
+    {
+     "id": "s8j",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Quais são as abordagens teóricas modernas que Giddens destaca?",
+     "criterios": [
+      "Funcionalismo",
+      "Perspetivas do conflito",
+      "Interacionismo simbólico (ação social)"
+     ],
+     "modelo": "<p>O <b>funcionalismo</b> (Parsons, Merton), que vê a sociedade como sistema de partes com funções; as <b>perspetivas do conflito</b>, inspiradas em Marx, centradas na divisão e na luta entre grupos; e as perspetivas da <b>ação social</b>, sobretudo o <b>interacionismo simbólico</b> (Mead), centrado na interação e nos significados.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "titulo": "Autodiagnóstico do professor (aula 10)",
+   "aula": "Atividade de revisão, aula 10",
+   "min": 60,
+   "guia": "<p>Na aula 10 o professor deu uma atividade de revisão com 10 perguntas e 10 conceitos para autodiagnóstico. É o retrato mais direto do que ele espera no teste. Os conceitos devem saber-se na estrutura que ele usou: <b>o que é, características, autor, exemplos</b>.</p><table><tr><th>Conceito</th><th>O que é?</th><th>Principais características</th><th>Autor</th><th>Exemplos</th></tr><tr><td><b>Imaginação sociológica</b></td><td>Faculdade que permite compreender a história de uma sociedade e a biografia de um indivíduo, e a relação entre ambas.</td><td>Distinção entre problemas pessoais e questões públicas; abstrair-se das rotinas e das ideias preconcebidas.</td><td>C. Wright Mills</td><td>Desemprego, guerra, casamento.</td></tr><tr><td><b>Teoria</b></td><td>Tentativa de identificar propriedades gerais que explicam acontecimentos observados com regularidade.</td><td>Dá sentido aos factos e orienta a pesquisa (função de comando); grandes teorias vs teorias de médio alcance.</td><td>Merton (médio alcance); Giddens</td><td>Teoria do suicídio de Durkheim; teoria da privação relativa.</td></tr><tr><td><b>Positivismo</b></td><td>Estudar o mundo social com os princípios das ciências naturais.</td><td>Conhecimento objetivo por observação, comparação e experimentação; procura de leis; lei dos três estádios.</td><td>Auguste Comte</td><td>A ideia de uma «física social».</td></tr><tr><td><b>Conceção materialista da história</b></td><td>A mudança social é impulsionada sobretudo por fatores económicos.</td><td>O conflito de classes é o motor da história; a estrutura económica determina a superestrutura.</td><td>Karl Marx</td><td>Passagem do feudalismo ao capitalismo; burguesia vs proletariado.</td></tr><tr><td><b>Funcionalismo</b></td><td>A sociedade é um sistema de partes que funcionam em conjunto para a estabilidade.</td><td>Analogia orgânica; consenso moral; funções manifestas e latentes; disfunções.</td><td>Durkheim; Parsons; Merton</td><td>A dança da chuva dos Hopi.</td></tr><tr><td><b>Interacionismo simbólico</b></td><td>Perspetiva centrada na interação face a face e nos símbolos e significados partilhados.</td><td>Nível micro; o eu é social; a linguagem permite ver-nos como os outros nos veem.</td><td>G. H. Mead (Blumer deu o nome)</td><td>Gestos, palavras («colher»), rituais do quotidiano.</td></tr><tr><td><b>Estrutura social</b></td><td>Padrões regulares de interação entre indivíduos e grupos.</td><td>A vida social não é aleatória; é como os alicerces de um edifício, mas reconstruída pela ação (estruturação).</td><td>Giddens</td><td>As rotinas do quotidiano, a organização da família ou do trabalho.</td></tr><tr><td><b>Classe</b></td><td>Grupo de pessoas que partilham uma posição económica.</td><td>Marx: relação comum com os meios de produção. Weber: também status e «partido». Hoje: ocupação, propriedade, estilos de vida.</td><td>Marx; Weber</td><td>Burguesia e proletariado; classificação EDL, PTE, TI, EE, O (aula 3).</td></tr><tr><td><b>Anomia</b></td><td>Ausência de normas sociais; sentimento de falta de objetivos ou de desespero.</td><td>Surge quando a mudança moderna faz as normas perder o poder sobre o comportamento.</td><td>Émile Durkheim</td><td>Suicídio anómico; insucesso escolar e marginalidade.</td></tr><tr><td><b>Racionalização</b></td><td>Organização da vida económica e social segundo a eficiência e o conhecimento técnico.</td><td>Afastamento da tradição e da religião; ciência, tecnologia e burocracia.</td><td>Max Weber</td><td>A burocracia; o capitalismo como prova da racionalização.</td></tr></table>",
+   "conceitos": [],
+   "ex": [
+    {
+     "id": "s9a",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Escolha uma das bases epistemológicas da sociologia e explique em que consiste.",
+     "criterios": [
+      "Identificar a base (ex.: rutura com o senso comum)",
+      "Explicar em que consiste",
+      "Exemplo"
+     ],
+     "modelo": "<p><b>Rutura com o senso comum.</b> O conhecimento sociológico começa por desconfiar das explicações espontâneas e das impressões, que tomam como natural o que é social. Rompe-se partindo do conhecimento já produzido (revisão de literatura), usando conceitos e dados. Exemplo: em vez de explicar a delinquência juvenil por patologias individuais, analisá-la como fenómeno ligado às estruturas sociais e às instituições.</p>"
+    },
+    {
+     "id": "s9b",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Quais são os requisitos que uma revisão de literatura deve cumprir?",
+     "criterios": [
+      "Científica",
+      "Abrangente",
+      "Crítica",
+      "Estruturada",
+      "Documentada"
+     ],
+     "modelo": "<p>Deve ser <b>científica</b> (fontes académicas: revistas, b-on, RCAAP), <b>abrangente</b>, <b>crítica</b>, <b>estruturada</b> e <b>documentada</b> (referências segundo a norma APA).</p>"
+    },
+    {
+     "id": "s9c",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Identifique três fontes de dados estatísticos que podem ser usadas numa investigação sociológica.",
+     "criterios": [
+      "Três fontes válidas (INE, Pordata, ESS, Eurobarómetro, DGEEC, Estatísticas da Justiça, World Inequality Database)"
+     ],
+     "modelo": "<p>Instituto Nacional de Estatística (INE), Pordata e European Social Survey. (Também: Eurobarómetro, DGEEC, Estatísticas da Justiça, World Inequality Database.)</p>"
+    },
+    {
+     "id": "s9d",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Quando nasceu a sociologia e quais foram os principais motivos para a sua emergência?",
+     "criterios": [
+      "Final do séc. XVIII / séc. XIX; termo de Comte em 1838",
+      "Revolução Francesa (1789)",
+      "Revolução Industrial",
+      "Destruição dos modos de vida tradicionais; Iluminismo, razão e ciência"
+     ],
+     "modelo": "<p>A sociologia nasceu no século XIX: o termo surge numa publicação de Comte em 1838. Emergiu para compreender as mudanças profundas trazidas pela Revolução Francesa (1789), que acabou com os velhos regimes e trouxe ideais de liberdade e cidadania, e pela Revolução Industrial, que transformou os modos de vida tradicionais. O Iluminismo deu-lhe a ideia de que a razão e o método científico podiam explicar também a vida social.</p>"
+    },
+    {
+     "id": "s9e",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "«Não conseguimos compreender nem a vida de um indivíduo, nem a história de uma sociedade, se não compreendermos ambas.» Quem escreveu esta frase e o que significa?",
+     "criterios": [
+      "C. Wright Mills (A imaginação sociológica)",
+      "Biografia e história estão ligadas",
+      "Problemas pessoais vs questões públicas",
+      "Exemplo"
+     ],
+     "modelo": "<p>C. Wright Mills, em <i>A Imaginação Sociológica</i> (1959). Significa que a vida de cada pessoa só se compreende no contexto da história e das estruturas da sua sociedade, e que a história de uma sociedade se faz das vidas dos indivíduos. É a base da imaginação sociológica: ver que um problema pessoal, como perder o emprego, pode ser uma questão pública, quando milhões o vivem por causa de uma crise económica.</p>"
+    },
+    {
+     "id": "s9f",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Quais são as características do capitalismo, de acordo com Max Weber?",
+     "criterios": [
+      "O «espírito do capitalismo»: acumulação de riqueza como fim",
+      "Estilo de vida modesto e frugal; reinvestimento em vez de gasto",
+      "Origem religiosa: puritanismo/calvinismo (ética protestante)",
+      "Racionalização: cálculo, eficiência, ciência, burocracia"
+     ],
+     "modelo": "<p>Para Weber, o capitalismo moderno distingue-se por uma atitude única face à riqueza, o <b>espírito do capitalismo</b>: os primeiros capitalistas acumulavam riqueza mas viviam de forma modesta e frugal e <b>reinvestiam</b> os lucros na expansão das empresas, em vez de os esbanjar. Essa atitude tem origem religiosa, na <b>ética protestante</b> (puritanismo), que valorizava o trabalho e a disciplina. O capitalismo é também uma expressão da <b>racionalização</b>: organização da economia pelo cálculo, pela eficiência, pela ciência e pela burocracia, mais do que pelo conflito de classes de Marx.</p>"
+    },
+    {
+     "id": "s9g",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "O que argumentavam os autores que desenvolveram o funcionalismo estrutural?",
+     "criterios": [
+      "Talcott Parsons (e Merton)",
+      "Sociedade como sistema de instituições com funções que garantem o funcionamento do todo",
+      "Problema da ordem: consenso moral, valores partilhados",
+      "Crítica: ignora conflito e mudança"
+     ],
+     "modelo": "<p>O funcionalismo estrutural, sobretudo de Talcott Parsons, defendia que as sociedades são sistemas sociais compostos por instituições (família, escola, economia, política) que desempenham funções específicas e asseguram o funcionamento do todo. Partia do problema da ordem: o que mantém a sociedade unida é o consenso moral, os valores partilhados interiorizados na socialização. Merton refinou-o com as funções manifestas e latentes e as disfunções.</p>"
+    },
+    {
+     "id": "s9h",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Considerando os dilemas teóricos da sociologia destacados por Giddens, escolha um desses dilemas e descreva-o.",
+     "criterios": [
+      "Identificar um dos quatro dilemas (ação vs estrutura; consenso vs conflito; o género negligenciado; a direção da mudança social)",
+      "Descrever as duas posições",
+      "Autores de cada lado"
+     ],
+     "modelo": "<p><b>Ação humana vs estrutura social.</b> Até que ponto somos atores criativos, com controlo sobre as nossas vidas, ou o que fazemos resulta de forças sociais fora do nosso controlo? Weber e os interacionistas simbólicos realçam a componente ativa e criativa do comportamento; Durkheim sublinha o carácter constrangedor das influências sociais (os factos sociais). Os outros dilemas de Giddens são consenso vs conflito, a questão negligenciada do género e a direção da mudança social.</p>"
+    },
+    {
+     "id": "s9i",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "O que caracteriza o pós-modernismo, segundo os defensores desta ideia?",
+     "criterios": [
+      "Fim das grandes narrativas/metanarrativas (Lyotard)",
+      "A história não tem um sentido de progresso",
+      "Sociedade pluralista, fragmentada, dominada pelos media e pelas imagens (Baudrillard)",
+      "Identidades em fluxo"
+     ],
+     "modelo": "<p>Para os pós-modernistas, desde os anos 80, deixou de fazer sentido a ideia clássica de que a história tem uma direção e conduz ao progresso: acabaram as «grandes narrativas» ou metanarrativas (Lyotard). A sociedade pós-moderna é pluralista e fragmentada, dominada pelos novos meios de comunicação e por imagens que circulam pelo mundo; para Baudrillard, os media eletrónicos destruíram a nossa relação com o passado. As identidades tornam-se instáveis e em constante transformação.</p>"
+    },
+    {
+     "id": "s9j",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Considerando as teorias sociológicas contemporâneas sobre a globalização, escolha uma dessas teorias e descreva a sua principal ideia.",
+     "criterios": [
+      "Escolher uma: Castells (economia em rede), Giddens (reflexividade, mundo em fuga), Beck (sociedade do risco)",
+      "Descrever a ideia principal",
+      "Exemplo"
+     ],
+     "modelo": "<p><b>Ulrich Beck, a sociedade do risco.</b> Estamos numa segunda modernidade, em que as instituições se globalizam e a sociedade industrial dá lugar à sociedade do risco. Os riscos já não vêm sobretudo da natureza, mas do nosso próprio desenvolvimento científico e tecnológico, e não respeitam fronteiras: as alterações climáticas são o exemplo central. (Alternativas: Castells e a economia em rede; Giddens e a reflexividade social num «mundo em fuga».)</p>"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "titulo": "Treinar a pergunta 3: artigo de imprensa e fundadores",
+   "aula": "Formato do teste",
+   "min": 75,
+   "guia": "<p>Enunciado-tipo (folha da aula): <i>«Leia o artigo da imprensa e explique como os trabalhos dos fundadores da sociologia ajudam a compreender os acontecimentos nele relatados. Assegure-se de que a sua resposta cumpre as bases epistemológicas da sociologia e integra ideias ou conceitos desenvolvidos por C. Wright Mills.»</i></p>\n<p class=nota>Não se sabe ao certo se a pergunta 3 será assim (fundadores + Mills, como na folha) ou como no ano passado (notícia analisada com duas teorias à escolha). Os exercícios desta secção treinam os dois formatos.</p><h4>Formato A · fundadores + Mills. Estrutura que funciona (cerca de 600 palavras)</h4>\n<ol><li><b>Tese</b> (2 frases): o que o acontecimento parece e o que revela à luz dos fundadores.</li>\n<li><b>Rutura com o senso comum</b>: a leitura espontânea do artigo e porque não chega. Questiona os números: quem os produz, com que critérios, se medem a mesma coisa (as críticas às estatísticas oficiais usadas por Durkheim).</li>\n<li><b>Evidência 1 + fundador</b>: cita 3 a 6 palavras do artigo e explica-as com um conceito (ex.: Marx, capital e trabalho assalariado, conflito de classes).</li>\n<li><b>Evidência 2 + outro fundador</b> (ex.: Durkheim, solidariedade orgânica e interdependência; anomia).</li>\n<li><b>Weber</b>, se houver valores ou sentidos em jogo: as ideias também movem a ação; compreender o significado que as pessoas lhe dão. (Ou racionalização e burocracia.)</li>\n<li><b>Mills</b>: escolhe um testemunho individual e mostra como o problema pessoal é uma questão pública ligada às instituições. Imaginação sociológica: biografia + estrutura + história.</li>\n<li><b>Conclusão + limites</b>: as evidências do artigo não são representativas (testemunhos escolhidos pelo jornalista, números de fontes interessadas); que dados independentes seriam precisos.</li></ol>\n<h4>Que fundador para que notícia</h4>\n<table><tr><th>Se o artigo fala de…</th><th>Usa</th></tr>\n<tr><td>Trabalho, salários, greves, precariedade, desigualdade</td><td>Marx (capital vs trabalho assalariado, conflito de classes, materialismo histórico)</td></tr>\n<tr><td>Coesão, paralisações, serviços que param, solidão, suicídio, crise de valores</td><td>Durkheim (solidariedade orgânica, factos sociais, anomia)</td></tr>\n<tr><td>Motivações, crenças, religião, burocracia, eficiência, algoritmos</td><td>Weber (sentido da ação, ética protestante, racionalização, burocracia, tipo ideal)</td></tr>\n<tr><td>Ciência, previsão, «leis» da sociedade, dados</td><td>Comte (positivismo, lei dos três estádios)</td></tr>\n<tr><td>Um testemunho pessoal num problema coletivo</td><td>Mills (problemas pessoais vs questões públicas, imaginação sociológica)</td></tr></table>\n<p class=nota>Cita as páginas do Giddens quando puderes (cap. 1: Durkheim pp. 11-12; Marx pp. 15-16; Weber pp. 16-17; perspetivas do conflito pp. 22-23). Mostra que a teoria comanda a análise.</p><h4>Formato B · notícia analisada com duas teorias à escolha</h4><ol><li><b>Rutura com o senso comum</b> (1-2 frases).</li><li><b>Teoria 1</b>: autor, conceito definido, aplicado a passagens do excerto.</li><li><b>Teoria 2</b>, de preferência em contraste (funcionalismo vs conflito; Beck vs Castells; macro vs interacionismo).</li><li><b>Comparação</b>: o que cada uma ilumina e deixa de fora.</li><li><b>Dados</b> que seriam precisos para testar a análise.</li></ol>\n<table><tr><th>Se a notícia fala de…</th><th>Par de teorias</th></tr><tr><td>Clima, pandemia, tecnologia</td><td>Beck (risco) + Giddens (reflexividade, sistemas abstratos)</td></tr><tr><td>Redes sociais, plataformas</td><td>Castells (rede) + Foucault (vigilância) ou Baudrillard</td></tr><tr><td>Escola, família, religião</td><td>Durkheim/Parsons (integração) + Marx (desigualdade) ou Merton (funções latentes)</td></tr><tr><td>Género, violência, salários</td><td>Butler (performance) + perspetivas do conflito</td></tr></table>",
+   "conceitos": [],
+   "ex": [
+    {
+     "id": "s6a",
+     "tipo": "aberta",
+     "pontos": 8,
+     "enunciado": "<p><b>Teste-tipo · Artigo: «A greve geral \"inexpressiva\" do Governo foi a \"maior de sempre\" para os sindicatos»</b> (Manuel Carvalho, <i>Público</i>, 11 dez 2025). Tens o texto completo na folha da aula; aqui fica o essencial, resumido:</p>\n<ul><li>Greve geral convocada pela UGT e pela CGTP contra a proposta de mudança da legislação laboral.</li>\n<li>Daily, cubana em Portugal há três anos, espera quase uma hora por um autocarro em Lisboa e aceita o incómodo porque os trabalhadores estão a exigir os seus direitos.</li>\n<li>Ana Carolina fica sem aulas para a filha e diz que a greve é «a única maneira» de o trabalhador mostrar descontentamento.</li>\n<li>Daniela Gama, 15 anos na mesma empresa, nunca se tinha sentido insegura; agora nota «um medo nos colegas».</li>\n<li>Ana Malveira, 33 anos no setor privado, vê na proposta um ataque à estabilidade de qualquer trabalhador.</li>\n<li>A UGT fala de uma das maiores greves de sempre. O Governo diz que cerca de 95% dos trabalhadores não aderiram; a Federação Nacional dos Médicos fala de adesões acima de 90%. Fecharam centenas de escolas, repartições, hospitais e centros de saúde.</li>\n<li>O primeiro-ministro opõe a minoria que fez greve à maioria que estava a trabalhar; a IL acusa a esquerda de «sequestrar o país». Governo e sindicatos dizem querer voltar a negociar, e uma nova greve não está excluída.</li></ul>\n<p><b>Pergunta:</b> Explique como os trabalhos dos fundadores da sociologia (mais do que um) ajudam a compreender os acontecimentos relatados. Assegure-se de que a resposta cumpre as bases epistemológicas da sociologia e integra ideias ou conceitos de C. Wright Mills.</p>",
+     "criterios": [
+      "Rutura com o senso comum: questiona a «guerra de números» e quem produz os dados",
+      "Função de comando da teoria: pelo menos dois fundadores, com conceitos definidos (ex.: Marx, Durkheim, Weber)",
+      "Evidências do artigo citadas e ligadas a cada conceito",
+      "Formulação e demonstração de argumentos (tese clara, encadeamento)",
+      "Mills: problema pessoal vs questão pública aplicado a um testemunho",
+      "Limites das evidências e dados necessários"
+     ],
+     "modelo": "<p><b>[Tese]</b> A greve geral relatada no artigo parece, à primeira vista, um episódio político passageiro. Lida à luz dos fundadores da sociologia, revela um conflito estrutural entre trabalho e capital, a interdependência que mantém unida uma sociedade moderna e o modo como a insegurança, vivida como problema pessoal, é na verdade uma questão pública.</p>\n<p><b>[Rutura com o senso comum]</b> A leitura de senso comum, reproduzida no próprio debate político, reduz a greve a um incómodo ou a uma «guerra de números»: o Governo diz que 95% dos trabalhadores não aderiram, a Federação Nacional dos Médicos fala de adesões acima de 90%. A sociologia não pode aceitar nenhum destes números à partida. Como mostraram as críticas ao uso das estatísticas oficiais por Durkheim, um dado depende de quem o produz e com que critérios (Giddens, cap. 1, p. 14). Os 95% referem-se ao conjunto dos trabalhadores, incluindo o setor privado; os 90% a uma única profissão do setor público. Não medem a mesma coisa.</p>\n<p><b>[Evidência 1 + Marx]</b> A primeira evidência são os testemunhos de trabalhadores que aderiram ou simpatizam com a greve. Ana Malveira, há 33 anos no setor privado, vê na proposta de lei laboral «um ataque à estabilidade de qualquer trabalhador». À luz de Marx, este conflito não é acidental. O capitalismo assenta numa relação entre quem detém o capital e quem depende do trabalho assalariado, uma dependência mútua mas muito desequilibrada (Giddens, cap. 1, pp. 15-16). A greve é o recurso dos trabalhadores para compensar esse desequilíbrio, como diz Ana Carolina: é «a única maneira» de mostrar descontentamento. As perspetivas do conflito ajudam ainda a ler o confronto entre Governo e sindicatos como uma luta entre quem detém a autoridade e quem está excluído dela (Giddens, cap. 1, pp. 22-23).</p>\n<p><b>[Evidência 2 + Durkheim]</b> A segunda evidência é o impacto da paralisação: centenas de escolas, repartições, hospitais e centros de saúde fecharam, e Daily esperou quase uma hora por um autocarro. Para Durkheim, as sociedades modernas assentam na solidariedade orgânica, isto é, na interdependência entre pessoas com funções diferentes (Giddens, cap. 1, pp. 11-12). A greve torna essa interdependência visível: quando um grupo de trabalhadores para, toda a sociedade sente a falta da sua contribuição. É também por isso que tem força.</p>\n<p><b>[Weber]</b> Os testemunhos mostram ainda que os trabalhadores não agem só por interesse económico. Falam de «direitos», de estabilidade, de medo. Weber lembra que as ideias e os valores também movem a ação social, e que a sociologia deve compreender o sentido que as pessoas dão às suas ações (Giddens, cap. 1, pp. 16-17).</p>\n<p><b>[Mills]</b> Daniela Gama, há 15 anos na mesma empresa, conta que nunca tinha sentido insegurança, mas agora se «instalou um medo nos colegas». Vivido individualmente, é um problema pessoal. Mas quando o medo é partilhado por muitos trabalhadores e tem origem numa mudança da legislação laboral, torna-se, nos termos de Mills, uma questão pública. Não se resolve no plano individual: exige pensar nas instituições económicas e políticas da sociedade (Mills, pp. 8-9). A imaginação sociológica permite ligar a biografia destas trabalhadoras a uma transformação estrutural do mercado de trabalho.</p>\n<p><b>[Conclusão + limite]</b> O artigo mostra, assim, que a greve é a expressão de tensões estruturais sobre o trabalho, a segurança e o poder, e não um simples transtorno. Importa reconhecer os limites destas evidências: os testemunhos foram escolhidos pelo jornalista e não são representativos, e os números de adesão vêm de fontes com interesses opostos. Para medir a adesão real seriam necessários dados recolhidos com métodos independentes e replicáveis.</p>"
+    },
+    {
+     "id": "s6b",
+     "tipo": "aberta",
+     "pontos": 8,
+     "enunciado": "<p><i>Excerto criado para treino:</i> «Os estafetas de plataformas digitais em Lisboa trabalham em média 11 horas por dia, sem contrato. A aplicação avalia cada entrega e baixa a prioridade de quem recusa pedidos. \"Somos donos do nosso horário, mas se paramos deixamos de ter trabalho\", diz um estafeta. \"Já nem conheço os outros, só o ecrã\", conta outro.»</p><p><b>Pergunta:</b> Explique como os trabalhos dos fundadores da sociologia (mais do que um) ajudam a compreender a situação descrita, cumprindo as bases epistemológicas e integrando ideias de C. Wright Mills.</p>",
+     "criterios": [
+      "Rutura com o senso comum (não é só escolha individual / empreendedorismo; a média de 11 h esconde diferenças)",
+      "Marx: capital vs trabalho assalariado aplicado à plataforma",
+      "Weber: racionalização/burocracia aplicada ao algoritmo",
+      "Durkheim: anomia/solidariedade aplicada a «já nem conheço os outros»",
+      "Mills: problema pessoal vs questão pública",
+      "Limites dos dados e evidências"
+     ],
+     "modelo": "<p><b>[Tese]</b> O que parece uma escolha livre de jovens que querem flexibilidade revela, à luz dos fundadores, uma relação de trabalho desigual, organizada por uma racionalidade técnica que isola os trabalhadores.</p><p><b>[Rutura]</b> O senso comum vê empreendedores donos do seu tempo. A frase «se paramos deixamos de ter trabalho» contradiz essa leitura. E a média de 11 horas diz pouco sem sabermos a dispersão e a fonte do número.</p><p><b>[Marx]</b> A plataforma detém os meios de produção (a aplicação, os clientes) e os estafetas vendem a sua força de trabalho, sem contrato nem proteção. A autonomia formal disfarça uma dependência real: é a relação entre capital e trabalho assalariado, agora sem sequer um contrato de trabalho.</p><p><b>[Weber]</b> A avaliação automática de cada entrega é uma forma extrema de <b>racionalização</b>: a organização do trabalho por critérios de eficiência e cálculo técnico, impessoal como a burocracia, mas sem rosto. O algoritmo decide quem trabalha.</p><p><b>[Durkheim]</b> «Já nem conheço os outros, só o ecrã» sugere fraca integração e risco de <b>anomia</b>: a divisão do trabalho não está a produzir solidariedade orgânica entre estes trabalhadores.</p><p><b>[Mills]</b> Cada estafeta vive o cansaço e a incerteza como problema pessoal. Mas quando milhares estão na mesma situação, é uma questão pública que depende das regras do trabalho de plataformas e da sua regulação.</p><p><b>[Limites]</b> O excerto dá dois testemunhos e uma média sem fonte. Seriam precisos dados quantitativos (inquéritos, INE) e entrevistas ou grupos de discussão com estafetas.</p>"
+    },
+    {
+     "id": "s6c",
+     "tipo": "aberta",
+     "pontos": 8,
+     "enunciado": "<p><i>Excerto criado para treino:</i> «Na escola do bairro, um em cada quatro alunos chumbou pelo menos uma vez até ao 9.º ano. \"Aqui ninguém espera que a gente vá para a faculdade\", diz Rúben, 15 anos. O diretor fala de falta de motivação dos alunos; os pais queixam-se de horários de trabalho que não lhes deixam tempo para acompanhar os filhos.»</p><p><b>Pergunta:</b> Explique como os trabalhos dos fundadores da sociologia (mais do que um) ajudam a compreender a situação descrita, cumprindo as bases epistemológicas e integrando ideias de C. Wright Mills.</p>",
+     "criterios": [
+      "Rutura com o senso comum (não é só «falta de motivação»)",
+      "Durkheim: facto social / integração / anomia aplicados",
+      "Marx: reprodução das desigualdades de classe aplicada aos horários dos pais",
+      "Weber: sentido dado pelos atores («ninguém espera»)",
+      "Mills: insucesso individual como questão pública",
+      "Limites dos dados"
+     ],
+     "modelo": "<p><b>[Tese]</b> O insucesso escolar descrito não é soma de falhas individuais: é um padrão social que os fundadores ajudam a explicar.</p><p><b>[Rutura]</b> O diretor explica-o pela «falta de motivação», uma explicação psicológica e individual. A sociologia pergunta porque é que essa desmotivação se concentra num bairro.</p><p><b>[Durkheim]</b> Uma taxa de retenção de um em cada quatro alunos é um <b>facto social</b>: tem regularidade e deve ser explicada por outros factos sociais, como Durkheim fez com o suicídio. A frase de Rúben sugere fraca integração na instituição escolar.</p><p><b>[Marx]</b> Os pais não têm tempo para acompanhar os filhos por causa dos horários de trabalho: as condições materiais das famílias trabalhadoras condicionam as oportunidades dos filhos, reproduzindo a desigualdade de classe de geração em geração.</p><p><b>[Weber]</b> «Aqui ninguém espera que a gente vá para a faculdade» mostra o sentido que os alunos dão à sua situação: as expectativas partilhadas também orientam a ação.</p><p><b>[Mills]</b> Cada chumbo é vivido como problema pessoal de Rúben e da família. Quando atinge um quarto dos alunos de um bairro, é uma questão pública ligada à escola, ao trabalho e à habitação.</p><p><b>[Limites]</b> Um testemunho e uma taxa de uma escola não chegam: seriam precisos dados comparáveis (DGEEC) e entrevistas a alunos, pais e professores.</p>"
+    },
+    {
+     "id": "s6d",
+     "tipo": "aberta",
+     "pontos": 8,
+     "enunciado": "<p><b>Formato B.</b> <i>Excerto criado para treino:</i> «Os estafetas de plataformas digitais em Lisboa trabalham em média 11 horas por dia, sem contrato. A aplicação avalia cada entrega e baixa a prioridade de quem recusa pedidos. \"Somos donos do nosso horário, mas se paramos deixamos de ter trabalho\", diz um estafeta.» Analise o excerto à luz de pelo menos duas teorias sociológicas.</p>",
+     "criterios": [
+      "Rutura com o senso comum (não é escolha individual/empreendedorismo)",
+      "Teoria 1 definida e aplicada a passagens (ex.: Castells, economia em rede)",
+      "Teoria 2 definida e aplicada (ex.: Marx/conflito; Foucault, vigilância)",
+      "Comparação/complementaridade das teorias",
+      "Referência a evidências ou dados necessários",
+      "Escrita argumentada e citação do excerto"
+     ],
+     "modelo": "<p>A leitura espontânea vê nos estafetas jovens que escolheram a liberdade de horários. A frase «se paramos deixamos de ter trabalho» sugere outra coisa, e a sociologia obriga a romper com essa explicação individual.</p><p>À luz de <b>Manuel Castells</b>, o excerto ilustra a <b>economia em rede</b>: o trabalho é organizado por uma aplicação, através de redes de comunicação, e não por uma fábrica ou uma hierarquia visível. A identidade profissional fica aberta e instável.</p><p>À luz das <b>perspetivas do conflito</b>, inspiradas em <b>Marx</b>, a plataforma detém os meios de produção e os estafetas vendem a sua força de trabalho sem proteção: as 11 horas diárias e a ausência de contrato mostram uma relação desigual, disfarçada de autonomia. Com <b>Foucault</b>, a avaliação de cada entrega e a penalização de quem recusa pedidos são formas de <b>disciplina e vigilância</b>.</p><p>Castells explica a forma nova de organizar o trabalho; o conflito e Foucault explicam o poder que nela se exerce. Para testar a análise seriam precisos dados quantitativos (horas, rendimentos, INE) e qualitativos (entrevistas ou grupos de discussão com estafetas).</p>"
+    },
+    {
+     "id": "s6e",
+     "tipo": "aberta",
+     "pontos": 8,
+     "enunciado": "<p><b>Formato B.</b> <i>Excerto criado para treino:</i> «Após as cheias de outubro, os moradores das zonas ribeirinhas exigem saber se as suas casas estão seguras. Os técnicos da câmara dizem que os modelos climáticos não permitem certezas. Muitos dizem que já não confiam em ninguém e procuram informação nas redes sociais.» Analise o excerto à luz de pelo menos duas teorias sociológicas.</p>",
+     "criterios": [
+      "Rutura com o senso comum (não é só um desastre natural)",
+      "Beck: sociedade do risco aplicada ao excerto",
+      "Giddens: confiança em sistemas abstratos / reflexividade aplicada",
+      "Eventual terceira teoria (Castells nas redes sociais)",
+      "Comparação e dados necessários"
+     ],
+     "modelo": "<p>O senso comum veria as cheias como uma fatalidade natural. A sociologia mostra que o risco e a resposta a ele são sociais.</p><p>Para <b>Ulrich Beck</b>, vivemos numa <b>sociedade do risco</b>, em que os perigos resultam sobretudo do nosso próprio desenvolvimento: as alterações climáticas são consequência da atividade industrial. Que «os modelos climáticos não permitam certezas» ilustra os riscos difíceis de medir que a ciência cria.</p><p>Para <b>Anthony Giddens</b>, a confiança passou a depender de <b>sistemas abstratos</b>, como os técnicos e os modelos científicos. Quando estes não dão certezas, a confiança dissolve-se («já não confiam em ninguém»), e os moradores entram num processo de <b>reflexividade</b>: procuram informação para decidir sobre a sua vida. Que a procurem nas redes sociais lê-se com <b>Castells</b>: a informação circula em rede, fora das instituições.</p><p>Beck explica a natureza do risco; Giddens explica a crise de confiança que ele gera. Seriam úteis dados sobre ocupação das zonas de risco e entrevistas aos moradores.</p>"
+    }
+   ]
+  }
+ ],
+ "antigos": [
+  {
+   "id": "socFicha",
+   "titulo": "Ficha de revisão do professor (21 perguntas)",
+   "url": "https://docs.google.com/document/d/1iTrUtN81Y9jiRSfl_0fEJmWy_BueFv92489ajQ5eHbs/edit",
+   "nota": "O professor disse que cobre quase toda a matéria. Deixei de fora a 7.2 (trabalho emocional), que não foi dada. Respostas modelo minhas, a partir da bibliografia.",
+   "ex": [
+    "s3a",
+    "s5a",
+    "s2a",
+    "s3b",
+    "s5b",
+    "s2b",
+    "s3c",
+    "s5c",
+    "s2c",
+    "s3d",
+    "s5d",
+    "s1a",
+    "s4a",
+    "s5e",
+    "s4d",
+    "s4b",
+    "s5f",
+    "s1b",
+    "s4c",
+    "s4e"
+   ],
+   "min": 150,
+   "plano": false
+  },
+  {
+   "id": "socSim",
+   "titulo": "Simulação do teste final (3 perguntas)",
+   "url": "",
+   "nota": "Montada por mim, no formato do ano passado: duas de conceitos e uma de análise de notícia. 90 minutos.",
+   "ex": [
+    "s3c",
+    "s5f",
+    "s6a"
+   ],
+   "min": 90,
+   "plano": true
+  },
+  {
+   "id": "socSimB",
+   "titulo": "Simulação do teste final, formato do ano passado",
+   "url": "",
+   "nota": "Duas perguntas de conceitos e uma notícia analisada com duas teorias à escolha. 90 minutos.",
+   "ex": [
+    "s3d",
+    "s5d",
+    "s6e"
+   ],
+   "min": 90,
+   "plano": true
+  },
+  {
+   "id": "socAuto",
+   "titulo": "Autodiagnóstico da aula 10 (10 perguntas do professor)",
+   "url": "https://drive.google.com/file/d/19mCHZ3v2ut22MxEFwcRW8__UCSaIs0cn/view",
+   "nota": "As perguntas de revisão que o professor deu na aula 10. Respostas modelo minhas.",
+   "ex": [
+    "s9a",
+    "s9b",
+    "s9c",
+    "s9d",
+    "s9e",
+    "s9f",
+    "s9g",
+    "s9h",
+    "s9i",
+    "s9j"
+   ],
+   "min": 60,
+   "plano": true
+  }
+ ]
+}

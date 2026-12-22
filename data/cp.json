@@ -1,0 +1,1769 @@
+{
+ "id": "cp",
+ "nome": "Introdução à Ciência Política",
+ "curto": "Ciência Política",
+ "docente": "Beatriz Ribeiro",
+ "cor": "#7b2328",
+ "exames": [
+  {
+   "fase": "1.ª época",
+   "data": "2027-01-04",
+   "peso": "100% da nota",
+   "principal": true
+  },
+  {
+   "fase": "2.ª época / melhoria",
+   "data": "2027-01-23",
+   "peso": "100% da nota"
+  }
+ ],
+ "formato": "Perguntas de desenvolvimento no estilo dos dois testes: cada pergunta abre com uma citação de um autor da bibliografia e pede-te que «reflitas» sobre um conceito. Nos testes eram 3 perguntas e respondias a 2. A correção segue grelhas de tópicos: definição do conceito, autor certo, tipologias completas e exemplos reais para cada tipo.",
+ "dicas": [
+  "Em quase todas as perguntas, diz que o conceito é <b>contestado</b>: está nos critérios de correção dos dois testes.",
+  "Os critérios pedem <b>exemplos autónomos</b> para cada tipo (de autoridade, de representação, de morte da democracia). Leva 1 exemplo real decorado para cada um.",
+  "Dá crédito ao autor: Weber (autoridade, Estado), Dahl (poder), Lukes (3.ª face), Pitkin (representação), Bermeo (backsliding), Schmitter e Karl (democracia), Lipsky (burocratas de nível de rua).",
+  "Liga os temas: políticas públicas ↔ teorias do poder (elitista/pluralista); democracia ↔ legitimidade e responsabilização; Estado ↔ autoridade racional-legal."
+ ],
+ "temas": [
+  {
+   "id": "cp1",
+   "titulo": "O que é a política?",
+   "aula": "Aula 1",
+   "min": 40,
+   "slides": [
+    {
+     "t": "Aula 1 – Apresentação e introdução",
+     "u": "https://drive.google.com/file/d/1-nw-6WdD-HBsrvtWGRbF_QkAltndVCnN/view"
+    }
+   ],
+   "leituras": [
+    {
+     "t": "What is politics (texto obrigatório)",
+     "u": "https://drive.google.com/file/d/15fQUDeJL1H18uPdnrWNld-EpFXvflSDw/view",
+     "tipo": "obrigatório"
+    },
+    {
+     "t": "What's 'Political' About Political Science (texto secundário)",
+     "u": "https://drive.google.com/file/d/1ymzxTv232MhdLUXfIZfQ3N7qcykPPbjm/view",
+     "tipo": "secundário"
+    }
+   ],
+   "guia": "<p>A política tem duas características de partida: é <b>inevitável</b> e é <b>impossível de definir de forma consensual</b>.</p><ul><li><b>Inevitável:</b> há diversidade (de interesses, desejos, opiniões) e escassez (de recursos). Isso obriga a fazer escolhas coletivas, e as escolhas trazem <b>conflito</b> (não há consenso) e <b>cooperação</b> (só em conjunto se influencia a decisão).</li><li><b>Conceito contestado:</b> tem vários significados legítimos em competição permanente. Não é um defeito, é a natureza do conceito.</li></ul><h4>As quatro definições (Heywood)</h4><table><tr><th></th><th>Definição</th><th>Ideia central</th><th>Autor</th></tr><tr><td rowspan=2><b>Política como arena</b><br><small>«onde» acontece</small></td><td>Arte de governar</td><td>Exercer controlo na sociedade através de decisões coletivas. A arena é o Estado (vem de <i>polis</i>).</td><td>Aristóteles, Platão</td></tr><tr><td>Assuntos públicos</td><td>Tudo o que é público (Estado + sociedade civil: empresas, sindicatos, cultura). Fica de fora o privado (família).</td><td>Hannah Arendt</td></tr><tr><td rowspan=2><b>Política como processo</b><br><small>«como» acontece</small></td><td>Compromisso e consenso</td><td>Resolver conflitos por negociação e conciliação, não pela força. Visão positiva.</td><td>Bernard Crick</td></tr><tr><td>Poder e distribuição de recursos</td><td>Luta por recursos escassos; o poder é o meio. Está em todas as relações sociais. Visão negativa (dominação) e emancipadora.</td><td>bell hooks</td></tr></table><p><b>Definição mínima</b> (para usar quando o conceito é contestado): a política é o processo de escolhas coletivas, a atividade pela qual as pessoas fazem, preservam e alteram as regras gerais sob as quais vivem, numa procura constante de resolução de conflitos.</p><p><b>Atenção:</b> Ciência Política ≠ Política. Uma é a disciplina que estuda; a outra é o objeto estudado.</p><!--texto--><h4>Do texto obrigatório: Heywood, «What is Politics?»</h4>\n<p><b>Ideias de partida:</b> a política é emocionante porque as pessoas discordam (como viver, quem fica com o quê, quem decide). Para Aristóteles era a «ciência mestra». É uma atividade <b>social</b>, sempre um diálogo: Robinson Crusoé sozinho pode ter uma economia, mas só há política quando chega o Sexta-Feira. Heywood define-a como a atividade pela qual as pessoas <b>fazem, preservam e alteram as regras gerais</b> sob as quais vivem; é a <b>procura</b> de resolução de conflitos, não a sua resolução garantida.</p>\n<p><b>Dois problemas para a definir:</b> é um termo carregado, visto como «sujo» (Samuel Johnson: um meio de subir na vida; Henry Adams: a organização sistemática dos ódios); e nem os especialistas concordam. Por isso é um conceito <b>essencialmente contestado</b>.</p><ul><li><b>1.º problema, um termo carregado:</b> a palavra «política» não é neutra. No dia a dia liga-se a manobras, interesse próprio, desonestidade e conflito. As duas citações mostram isto: para Samuel Johnson, a política serve para os políticos subirem na vida; para Henry Adams, serve para organizar os ódios entre grupos. Quem tenta definir política parte já com um juízo negativo, e é difícil estudá-la com distância.</li><li><b>2.º problema, falta de acordo académico:</b> mesmo quem a estuda não concorda sobre o que é. Discordam sobre <i>onde</i> acontece (só no governo e no Estado, ou também na família, na escola e nas empresas) e <i>como</i> acontece (por consenso ou por poder). É daqui que vêm as quatro definições abaixo.</li><li><b>Conclusão:</b> juntando os dois problemas, a política é um conceito essencialmente contestado: há várias definições legítimas em competição, e o desacordo não se resolve porque cada uma traz valores diferentes. No exame, diz isto logo no início da resposta.</li></ul>\n<h4>As quatro definições, autor a autor</h4><p>Lê-as como uma escada: cada definição alarga a anterior. As duas primeiras respondem a <i>onde</i> está a política (arena); as duas últimas a <i>como</i> se faz (processo).</p><p><b>1. Arte de governar: a política é o que o governo faz.</b></p><ul><li><b>Bismarck</b> («a política não é uma ciência, é uma arte»): governar é uma habilidade prática de quem está no poder, saber decidir e manobrar, e não a aplicação de fórmulas. Dá a ideia de base: política = atividade dos governantes.</li><li><b>David Easton</b> («alocação autoritária de valores»): diz o mesmo de forma mais rigorosa. O governo recebe pressões da sociedade e responde com decisões que distribuem «valores», isto é, coisas que as pessoas valorizam (dinheiro, direitos, benefícios, castigos). «Autoritária» quer dizer que essas decisões são obrigatórias e aceites como tal. Bismarck descreve a arte; Easton descreve o resultado.</li><li><b>Consequência:</b> se a política é só o governo, fica restrita aos gabinetes, parlamentos e ministérios, e às vezes ainda só aos partidos. Empresas, escolas e famílias ficam de fora.</li><li><b>Maquiavel e Lord Acton</b> explicam a imagem negativa que esta definição arrasta. Se a política é o que os governantes fazem, então é a arte de conquistar e manter o poder, mesmo com manipulação (Maquiavel); e quem tem poder tende a abusar dele (Acton: «o poder tende a corromper»). Daí vem a <b>antipolítica</b>: a desconfiança perante a política formal.</li></ul><p><b>2. Assuntos públicos: a política é tudo o que é público, não só o Estado.</b></p><ul><li><b>Aristóteles</b> («o homem é um animal político»): as pessoas só se realizam vivendo em comunidade e participando nela. A política é natural, faz parte de viver em sociedade, e não é um assunto só de governantes.</li><li><b>Onde fica a fronteira?</b> Há duas respostas. Na mais estreita, separa-se o Estado da sociedade civil, os «pequenos pelotões» de <b>Burke</b> (família, empresas, sindicatos, clubes), que ficam fora da política. Na mais larga, separa-se o público do <b>pessoal</b>: aí a economia e as empresas já são públicas e políticas, e só a vida pessoal fica de fora.</li><li><b>Visão positiva</b>, que liga três autores: para <b>Arendt</b>, a política é cidadãos livres e iguais a agir e a falar juntos, a atividade humana mais valiosa; <b>Rousseau</b> junta que, ao participar, os cidadãos procuram a vontade geral, o bem comum; <b>Mill</b> junta que participar educa e torna as pessoas melhores. Os três dizem que participar no que é público é bom.</li><li><b>Visão negativa:</b> os liberais querem «manter a política fora» do desporto, das empresas e da família, para proteger a liberdade privada.</li></ul><p><b>3. Compromisso e consenso: a política é uma forma de resolver conflitos.</b> Aqui deixa de importar o lugar; importa o método.</p><ul><li>A ideia: um conflito pode resolver-se pela força ou pela negociação. A solução «política» é a negociada, ao contrário da «militar». Daí a fórmula «a arte do possível»: cada lado cede uma parte.</li><li><b>Bernard Crick</b> é o autor central. A política concilia interesses diferentes dando a cada grupo uma parte do poder proporcional à sua importância. Só é possível onde o poder está repartido, e por isso Crick a defende: é imperfeita, mas melhor do que a força.</li><li><b>Crítica:</b> esta definição descreve as democracias pluralistas ocidentais e pouco diz sobre regimes de partido único ou militares, onde se decide pela força.</li><li><b>Stoker</b> liga esta definição à antipolítica: se a política é compromisso, ninguém recebe tudo o que quer, e por isso a política está «desenhada para desiludir».</li></ul><p><b>4. Poder: a política está em todas as relações onde há poder.</b> É a definição mais ampla.</p><ul><li><b>Leftwich</b> dá a tese: a política está em toda a atividade social coletiva, pública e privada, em qualquer grupo ou instituição. Desaparece a fronteira público/privado que Arendt mantinha.</li><li><b>Lasswell</b> resume-a numa pergunta: «Quem obtém o quê, quando, como?». Há recursos escassos («o quê»), e a política é a luta por eles; o poder é o meio («como»).</li><li><b>Feministas</b> aplicam a tese à família: «o pessoal é político». Quem faz as tarefas da casa ou a violência doméstica são relações de poder, logo são políticas.</li><li><b>Marxistas</b> aplicam-na à economia: o poder político é o poder organizado de uma classe para oprimir outra. A política (Estado, leis) é a superestrutura que assenta na base económica.</li></ul><p><b>Como se interligam:</b> cada definição responde a um limite da anterior. Easton prende a política ao governo; Aristóteles e Arendt alargam-na a toda a vida pública; Crick já não pergunta onde, mas como; Leftwich e Lasswell dizem que ela está em qualquer relação de poder, mesmo privada. Atravessa-as também a imagem: negativa em Maquiavel, Acton, nos liberais e em Stoker; positiva em Aristóteles, Arendt, Rousseau, Mill e Crick.</p><p class=nota>Resumo da passagem original:</p><ul><li><b>Arte de governar</b> (Bismarck: «a política não é uma ciência, é uma arte»). David Easton: «alocação autoritária de valores». Visão restrita: política é o que se passa nos gabinetes, parlamentos e ministérios; empresas, escolas e famílias ficam de fora. Ainda mais estreita: política = política partidária (os funcionários públicos e os juízes são «não políticos» enquanto forem imparciais). Daí a imagem negativa (Maquiavel, <i>O Príncipe</i>; Lord Acton: o poder tende a corromper, e o poder absoluto corrompe absolutamente) e a <b>antipolítica</b> (desilusão com a política formal).</li>\n<li><b>Assuntos públicos:</b> Aristóteles («o homem é por natureza um animal político»). Duas fronteiras possíveis: Estado vs sociedade civil (Burke: os «pequenos pelotões», família, empresas, sindicatos, clubes), ou político vs <b>pessoal</b> (aqui a economia já é pública). Visão positiva: Arendt (interação entre cidadãos livres e iguais), Rousseau (vontade geral), Mill (participar educa). Visão negativa: os liberais querem «manter a política fora» do desporto, das empresas e da família.</li>\n<li><b>Compromisso e consenso:</b> resolver conflitos por conciliação e negociação, não pela força («a arte do possível»; uma solução «política» vs uma solução «militar»). Crick, <i>In Defence of Politics</i>: conciliar interesses dando-lhes uma parte do poder proporcional à sua importância. Crítica: é enviesada para as democracias pluralistas ocidentais e pouco diz sobre regimes de partido único ou militares. Stoker: a política está desenhada para desiludir.</li>\n<li><b>Poder:</b> a mais ampla e radical. Leftwich: a política está no centro de toda a atividade social coletiva, pública e privada. Lasswell: «Quem obtém o quê, quando, como?». Defendida por feministas («o pessoal é político», segunda vaga dos anos 60) e marxistas (o poder político é o poder organizado de uma classe para oprimir outra; política como superestrutura).</li></ul>\n<h4>Os conceitos que o texto define, explicados</h4><p><b>Poder.</b> No sentido mais geral, é a <b>capacidade de influenciar</b> o resultado de alguma coisa. Heywood distingue duas formas:</p><ul><li><b>«Poder para»</b> (<i>power to</i>): a capacidade de fazer, de agir em conjunto e alcançar objetivos. Ex.: os cidadãos que se organizam e conseguem que a câmara abra uma creche.</li><li><b>«Poder sobre»</b> (<i>power over</i>): uma relação entre pessoas, em que A consegue que B faça o que não faria. Ex.: um patrão que obriga os empregados a fazer horas extra sob ameaça de despedimento.</li><li><b>Ligação:</b> é esta segunda ideia que a definição de política como poder (Lasswell, Leftwich) usa: há política onde alguém tem «poder sobre» outros.</li></ul><p><b>Autoridade: o poder legítimo.</b></p><ul><li><b>A diferença entre poder e autoridade.</b> O poder é a <i>capacidade</i> de influenciar, por exemplo pela força ou pela ameaça. A autoridade é o <i>direito</i> de influenciar: as pessoas obedecem não por medo, mas porque acham que quem manda tem esse direito. Ex.: um assaltante armado tem poder sobre ti, mas não autoridade; um polícia que te manda parar tem autoridade, e tu obedeces mesmo que ele não use a força.</li><li><b>Legítimo</b> quer dizer <b>aceite como justo e correto</b> por quem obedece. Por isso a autoridade é a forma mais estável e mais «barata» de poder: não precisa de vigilância nem de castigos constantes.</li><li><b>A pergunta de Weber:</b> porque é que as pessoas aceitam obedecer? Responde com três fontes de legitimidade, os três tipos de autoridade. São <b>tipos-ideais</b>: modelos puros, que na realidade aparecem misturados.</li></ul><table><tr><th>Tipo</th><th>Obedece-se porque…</th><th>Exemplo</th></tr><tr><td><b>Tradicional</b></td><td>sempre foi assim. A autoridade vem de costumes e da história, e passa muitas vezes por herança.</td><td>Um rei numa monarquia hereditária; o chefe de uma tribo; o patriarca numa família tradicional.</td></tr><tr><td><b>Carismática</b></td><td>a pessoa tem qualidades excecionais. A autoridade vem da personalidade do líder, da sua capacidade de inspirar e mobilizar. É instável: desaparece com o líder ou quando ele falha.</td><td>Gandhi, Martin Luther King, Napoleão, um líder revolucionário.</td></tr><tr><td><b>Racional-legal</b></td><td>as regras o dizem. A autoridade vem do cargo, definido por leis claras, e não da pessoa: quem sai do cargo perde-a.</td><td>Um primeiro-ministro eleito, um juiz, um funcionário público. É o tipo do Estado moderno e da burocracia.</td></tr></table><ul><li><b>No exame:</b> para cada tipo, define-o, diz de onde vem a legitimidade e dá um exemplo teu. Pode ser útil mostrar a mistura: um líder eleito (racional-legal) que também tem carisma.</li><li><b>Ligação:</b> a democracia e o Estado moderno assentam na autoridade racional-legal, e é por isso que este tema volta nas perguntas sobre Estado e legitimidade.</li></ul><p><b>Consenso: acordo, mas sobre o quê?</b></p><ul><li><b>Procedimental:</b> acordo sobre as <i>regras do jogo</i>, a forma de decidir e de resolver conflitos. Ex.: todos os partidos aceitam que quem ganha as eleições governa, mesmo discordando das políticas do vencedor.</li><li><b>Substantivo:</b> acordo sobre o <i>conteúdo</i>, os valores ou as políticas. Ex.: no pós-guerra, os grandes partidos europeus concordavam em manter o Estado Social.</li><li><b>Ligação:</b> a política como compromisso (Crick) precisa pelo menos de consenso procedimental; o substantivo é mais raro.</li></ul><p><b>Sociedade civil.</b> O espaço de associações e grupos autónomos que ficam <b>fora do Estado</b>: famílias, empresas, sindicatos, clubes, igrejas, associações. São os «pequenos pelotões» de Burke. É a fronteira usada na definição da política como assuntos públicos: para uns, a sociedade civil fica fora da política; para outros (Arendt), faz parte da vida pública e portanto da política.</p><p class=nota>Os exemplos destes conceitos são meus, para ilustrar; os conceitos e as distinções vêm do Heywood.</p>\n<p><b>Abordagens ao estudo da política:</b> filosófica/normativa (Platão, Aristóteles: o que <i>deve</i> ser); empírica (Aristóteles a classificar constituições, Maquiavel, Montesquieu); científica (positivismo, cursos de ciência política em Oxford, Paris e Columbia nos anos 1870; <b>behaviouralismo</b> nos anos 50-60, baseado em comportamento observável e quantificável, criticado por só descrever o que existe e não ser verdadeiramente livre de valores); <b>escolha racional</b> (Downs, Olson; indivíduos racionais e interessados; dilema do prisioneiro: o comportamento racional leva ao pior resultado conjunto); <b>novo institucionalismo</b> (instituições como regras, formais e informais); abordagens <b>críticas</b> (marxismo, feminismo, construtivismo, pós-estruturalismo de Foucault: o conhecimento é poder).</p>\n<p><b>A ciência política pode ser objetiva?</b> Sim: o objetivo é explicar, o método científico permite verificar ou falsificar hipóteses (Popper: só se pode falsificar), e os intelectuais podem distanciar-se (Mannheim). Não: a neutralidade é um mito (todos têm origem social e simpatias); o conhecimento serve para emancipar (Marx: os filósofos interpretaram o mundo, o que importa é transformá-lo); e os pós-positivistas dizem que há várias realidades. Ferramentas: <b>conceitos</b> (ideias gerais; «gato» vs um gato concreto), <b>modelos</b> e <b>teorias</b>; Weber: tipos-ideais.</p>",
+   "conceitos": [
+    [
+     "Conceito contestado",
+     "Conceito com vários significados aceitáveis e legítimos em constante competição."
+    ],
+    [
+     "Política como arena",
+     "Define a política pelo lugar onde ocorre (Estado ou esfera pública)."
+    ],
+    [
+     "Política como processo",
+     "Define a política pela forma como ocorre (consenso ou poder), em qualquer interação social."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "cp1a",
+     "tipo": "mc",
+     "enunciado": "Hannah Arendt define a política como…",
+     "opcoes": [
+      "a arte de governar, exercida pelo Estado.",
+      "tudo o que diz respeito à vida pública, por oposição ao privado.",
+      "a resolução de conflitos através do compromisso.",
+      "a luta por recursos escassos através do poder."
+     ],
+     "correta": 1,
+     "explicacao": "Arendt alarga a arena do Estado para toda a vida pública (incluindo a sociedade civil), deixando de fora apenas a esfera pessoal e privada."
+    },
+    {
+     "id": "cp1b",
+     "tipo": "mc",
+     "enunciado": "Qual das definições tem uma visão «intrinsecamente positiva» da política?",
+     "opcoes": [
+      "Política como poder e distribuição de recursos (bell hooks)",
+      "Política como arte de governar (Platão)",
+      "Política como compromisso e consenso (Bernard Crick)",
+      "Política como assuntos públicos (Arendt)"
+     ],
+     "correta": 2,
+     "explicacao": "Para Crick, a política resolve conflitos pela negociação e não pela força: não é perfeita, mas é melhor do que a anarquia ou a guerra."
+    },
+    {
+     "id": "cp1c",
+     "tipo": "mc",
+     "enunciado": "Porque é que a política é «inevitável»?",
+     "opcoes": [
+      "Porque o Estado existe desde sempre.",
+      "Porque a diversidade e a escassez obrigam a fazer escolhas coletivas.",
+      "Porque todas as pessoas votam.",
+      "Porque o poder é sempre violento."
+     ],
+     "correta": 1,
+     "explicacao": "Diversidade + escassez ⇒ necessidade constante de escolher ⇒ conflito e cooperação. O Estado é histórico (nem sempre existiu)."
+    },
+    {
+     "id": "cp1d",
+     "tipo": "mc",
+     "enunciado": "A crítica de que «assim corremos o risco de ver tudo como político» dirige-se sobretudo…",
+     "opcoes": [
+      "à política como arte de governar",
+      "à política como processo",
+      "à definição mínima de política",
+      "ao behaviorismo"
+     ],
+     "correta": 1,
+     "explicacao": "Se a política ocorre em todas as interações sociais (política como processo), torna-se difícil distinguir o que não é político."
+    },
+    {
+     "id": "cp1e",
+     "tipo": "aberta",
+     "pontos": 10,
+     "enunciado": "Vivien Lowndes, David Marsh e Gerry Stoker (2017) afirmaram que «para aqueles que estudam a Ciência Política pela primeira vez, pode ser desconcertante que não exista uma abordagem ou método de estudo consensual. Na verdade, nem sequer existe um consenso sobre a natureza da própria política». Reflita sobre a natureza contestável do conceito de Política, as diferentes formas de o definir e como isso se traduz em diferentes teorias na disciplina.",
+     "criterios": [
+      "Política é um conceito contestado (e explicar o que isso significa)",
+      "Política é inevitável (diversidade e escassez → escolhas, conflito e cooperação)",
+      "Política como arena: arte de governar e assuntos públicos",
+      "Política como processo: consenso/compromisso e poder/recursos",
+      "A forma como se define política tem impacto na forma como se faz ciência política",
+      "Teorias da arena: behaviorismo, escolha racional, institucionalismo",
+      "Teorias do processo: feminismo, marxismo, abordagens pós-positivistas"
+     ],
+     "modelo": "<p>A política é um <b>conceito contestado</b>: tem vários significados legítimos que competem entre si, e é por isso que não há consenso sobre a sua natureza. Ao mesmo tempo é <b>inevitável</b>, porque a diversidade de interesses e a escassez de recursos obrigam a escolhas coletivas, que trazem conflito e exigem cooperação.</p><p>As definições dividem-se em dois grupos. A <b>política como arena</b> pergunta <i>onde</i> acontece: para Aristóteles e Platão é a <i>arte de governar</i> exercida no Estado; para Hannah Arendt é todo o domínio dos <i>assuntos públicos</i>, incluindo a sociedade civil, e só o privado fica de fora. A <b>política como processo</b> pergunta <i>como</i> acontece: para Bernard Crick é a resolução de conflitos por <i>compromisso e consenso</i>; para bell hooks é a luta pelo <i>poder e pela distribuição de recursos</i>, presente em todas as relações sociais.</p><p>A definição escolhida funciona como os «óculos» da investigação e determina a teoria. Quem vê a política como arena tende a estudar instituições e comportamentos observáveis: o <b>behaviorismo</b> (porque votam as pessoas em partidos populistas?), a <b>teoria da escolha racional</b> (atores racionais que maximizam o interesse próprio) e o <b>institucionalismo</b> (regras formais e informais que moldam o comportamento). Quem a vê como processo estuda relações de poder fora do Estado: o <b>feminismo</b> (o pessoal é político), o <b>marxismo</b> (a estrutura económica determina a superestrutura) e as <b>abordagens pós-positivistas</b>, como o construtivismo e o pós-estruturalismo de Foucault (poder-saber). A falta de consenso não é, portanto, uma fraqueza: explica a pluralidade de abordagens da disciplina.</p>"
+    },
+    {
+     "id": "cp1t1",
+     "tipo": "mc",
+     "enunciado": "Para David Easton, a política é…",
+     "opcoes": [
+      "a arte do possível",
+      "a alocação autoritária de valores",
+      "quem obtém o quê, quando, como",
+      "o pessoal é político"
+     ],
+     "correta": 1,
+     "explicacao": "Visão da política como arte de governar: o governo responde às pressões da sociedade alocando benefícios e penalizações."
+    },
+    {
+     "id": "cp1t2",
+     "tipo": "mc",
+     "enunciado": "«Quem obtém o quê, quando, como?» é o título de uma obra de…",
+     "opcoes": [
+      "Bernard Crick",
+      "Harold Lasswell",
+      "Hannah Arendt",
+      "Adrian Leftwich"
+     ],
+     "correta": 1,
+     "explicacao": "Lasswell (1936): política como poder e distribuição de recursos."
+    },
+    {
+     "id": "cp1t3",
+     "tipo": "mc",
+     "enunciado": "A principal crítica à definição de Crick (compromisso e consenso) é…",
+     "opcoes": [
+      "ser demasiado ampla",
+      "estar enviesada para as democracias pluralistas ocidentais",
+      "ignorar o Estado",
+      "ser marxista"
+     ],
+     "correta": 1,
+     "explicacao": "Pouco diz sobre regimes de partido único ou militares."
+    },
+    {
+     "id": "cp1t4",
+     "tipo": "mc",
+     "enunciado": "No dilema do prisioneiro, se ambos agirem de forma racional e egoísta…",
+     "opcoes": [
+      "ficam os dois livres",
+      "obtêm o pior resultado conjunto",
+      "um fica com 10 anos e o outro sai",
+      "cooperam sempre"
+     ],
+     "correta": 1,
+     "explicacao": "Ambos confessam e ficam 6 anos cada: a racionalidade individual dá o pior resultado coletivo. Repetido, o jogo pode ensinar a cooperar."
+    },
+    {
+     "id": "cp1t5",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "Pode o estudo da política ser objetivo e neutro? Apresente argumentos dos dois lados.",
+     "criterios": [
+      "A favor: explicar vs praticar; método científico (verificar/falsificar, Popper); intelectuais desvinculados (Mannheim)",
+      "Contra: mito da neutralidade (origem social, valores); conhecimento emancipatório (Marx); pós-positivismo, realidades concorrentes",
+      "Posição própria fundamentada"
+     ],
+     "modelo": "<p>Quem defende a objetividade lembra que o estudante quer compreender e explicar, ao contrário do político que quer mudar as coisas; que o método científico permite testar hipóteses contra a evidência (para Popper, falsificá-las); e que a formação académica ajuda a distanciar-se das lealdades de origem, como sugeria Mannheim com os intelectuais «socialmente desvinculados». Do outro lado, a política estuda a própria sociedade em que crescemos, por isso a origem social, a situação económica e as simpatias políticas pesam sempre; muitos estudam política para a mudar (Marx: o que importa é transformar o mundo); e os pós-positivistas negam que exista uma única verdade independente do observador. Uma posição equilibrada: a neutralidade total é impossível, mas é possível ser rigoroso, explicitar os próprios valores e submeter as conclusões à crítica.</p>"
+    }
+   ]
+  },
+  {
+   "id": "cp2",
+   "titulo": "Como se faz Ciência Política?",
+   "aula": "Aula 2",
+   "min": 50,
+   "slides": [
+    {
+     "t": "Aula 2 – O que é e como se faz Ciência Política?",
+     "u": "https://drive.google.com/file/d/1ITQQHEMbNEr8uvhOm7R1STTFJJlUBkbV/view"
+    }
+   ],
+   "leituras": [
+    {
+     "t": "Theory and Methods in Political Science – Introduction (obrigatório)",
+     "u": "https://drive.google.com/file/d/1SeGnG2oO-HuWOncpjIVmip30CBfLs6cP/view",
+     "tipo": "obrigatório"
+    },
+    {
+     "t": "Theory and Methods – Relevance of Political Science (secundário)",
+     "u": "https://drive.google.com/file/d/1bU6EJWQB2sXsGDOZonB8VYsCUqENj1Cn/view",
+     "tipo": "secundário"
+    }
+   ],
+   "guia": "<p>A investigação em Ciência Política assenta em cinco camadas, cada uma condicionada pela anterior:</p><ol><li><b>Ontologia</b> (teoria do «ser»): existe um mundo real lá fora, independente de nós? <i>Fundacional</i> (sim) vs <i>anti-fundacional</i> (não, o mundo é construído socialmente).</li><li><b>Epistemologia</b> (teoria do conhecimento): o que podemos saber? <i>Positivismo</i> (ciências sociais = naturais; observação direta; causalidade) e <i>realismo crítico</i> (causalidade, mas nem tudo é observável; foco nas estruturas) vêm da ontologia fundacional. <i>Interpretativismo</i> (não há verdades objetivas; foco nas interpretações e nos discursos) vem da anti-fundacional.</li><li><b>Teoria</b>: os «óculos». Positivismo → behaviorismo, escolha racional. Realismo crítico → institucionalismo, marxismo. Interpretativismo → feminismo, construtivismo, pós-estruturalismo.</li><li><b>Método</b>: quantitativo (N grande), comparado, qualitativo (N pequeno, estudo de caso), experimental.</li><li><b>Metodologia</b>: técnicas concretas. Quantitativo → inquéritos, sondagens, dados V-Dem. Qualitativo → entrevistas, etnografia, focus group.</li></ol><h4>As teorias</h4><ul><li><b>Behaviorismo</b> (anos 50/60, EUA): porque é que as pessoas se comportam assim? Pró: estudos replicáveis. Contra: abandona conceitos normativos (justiça, liberdade).</li><li><b>Escolha racional</b> (anos 80): racionalidade + interesse pessoal. Crítica: o <i>dilema do prisioneiro</i> mostra que a escolha racional individual pode prejudicar todos, e a teoria ignora a cooperação (ex.: reciclagem).</li><li><b>Institucionalismo</b> (anos 90): as instituições importam. Instituição ≠ organização: são regras formais (leis) e informais (normas) estáveis.</li><li><b>Feminismo</b>: origem social; quer compreender <i>e mudar</i> as relações de poder entre géneros.</li><li><b>Marxismo</b>: burguesia explora o proletariado; a estrutura determina a superestrutura (Estado, cultura). Atual nos interesses económicos (Oxfam: 1% mais rico), menos na previsão de revolução.</li><li><b>Pós-positivismo</b>: construtivismo (construções sociais explicam a ação; ex.: porque há mais enfermeiras do que enfermeiros?) e pós-estruturalismo (Foucault, <i>poder-saber</i>).</li></ul><h4>Correlação ≠ causalidade</h4><p>Correlação espúria: relação que parece causal mas não é (margarina e divórcios no Maine). Para afirmar que X causa Y, verificar: (1) mecanismo causal credível; (2) Y não causa X; (3) covariação entre X e Y; (4) não há uma variável Z que explique ambas. No mundo social as relações são <b>multivariadas</b> e <b>probabilísticas</b>.</p><!--texto--><h4>Do texto obrigatório: Lowndes, Marsh e Stoker, <i>Theory and Methods in Political Science</i>, «Introduction» (lido na íntegra)</h4>\n<p><b>Definição de partida:</b> a ciência política define-se melhor por <b>aquilo que os cientistas políticos fazem</b>. Para quem começa, pode ser desconcertante que não haja uma abordagem ou um método consensual, nem sequer acordo sobre o que é a política. Os autores defendem que isso deve ser celebrado: Herbert Simon (Nobel) acredita no <b>pluralismo na ciência</b>, porque qualquer direção tem grande probabilidade de estar errada e é bom que outros explorem outras.</p>\n<p><b>História:</b> o estudo da política remonta pelo menos a <b>Platão</b>; como disciplina académica tem pouco mais de um século (American Political Science Association, <b>1903</b>) e tornou-se internacional. Com a globalização, as decisões tomam-se numa dinâmica de <b>governança</b>: os resultados não são determinados por Estados coesos, mas por redes de atores dentro e fora do Estado. A fronteira entre política interna e relações internacionais estreitou-se (migrações, direitos humanos, aquecimento global, pandemias, energia); surge uma <i>world politics</i> com atores não estatais e cidades como possíveis «novos soberanos». As perguntas são as mesmas a todos os níveis: como se exerce o poder? que papel têm interesses e identidades? como se coopera? o que é justo?</p>\n<table><tr><th>Abordagem</th><th>Âmbito do estudo político</th><th>Ideia de ciência</th><th>Relação com a prática</th></tr>\n<tr><td>Behaviouralismo</td><td>Política e governo convencionais</td><td>Leis gerais testáveis e falsificáveis por observação direta</td><td>Neutra, livre de valores</td></tr>\n<tr><td>Escolha racional</td><td>Condições da ação coletiva</td><td>Leis gerais com poder preditivo</td><td>Conselhos técnicos sobre como organizar a política</td></tr>\n<tr><td>Institucionalismo</td><td>Regras, normas e valores que governam as trocas políticas</td><td>Conhecimento organizado, empírico e teórico</td><td>Trabalha ao lado dos praticantes</td></tr>\n<tr><td>Construtivismo</td><td>Os significados que os atores dão às suas ações</td><td>O mundo humano é diferente do físico</td><td>Comentário irónico sobre as narrativas</td></tr>\n<tr><td>Abordagens psicológicas</td><td>Personalidade e cognição dos políticos</td><td>Generalizações testáveis empiricamente</td><td>Como a política podia funcionar melhor</td></tr>\n<tr><td>Feminismo</td><td>O pessoal pode ser político</td><td>Variada (antifundacionalista, realista crítica)</td><td>Envolvimento político forte</td></tr>\n<tr><td>Marxismo</td><td>Luta entre grupos, sobretudo classes</td><td>Realismo crítico: forças profundas guiam os acontecimentos</td><td>Envolvimento nas lutas dos oprimidos; o objetivo é mudar o mundo</td></tr>\n<tr><td>Pós-estruturalismo</td><td>A política está em todas as instituições e ambientes</td><td>Não há pretensão científica: a realidade é mediada pela linguagem e pelo discurso</td><td>Crítica das pretensões de verdade dos outros</td></tr></table>\n<p>A 9.ª abordagem é a <b>teoria normativa</b>: a ciência política estuda «o que é» (empírico) e «o que deve ser» (normativo); a investigação empírica pode ser guiada pela teoria normativa e vice-versa (Bauböck). Cada abordagem é como <b>um par de óculos</b>: muda o foco e mostra aspetos diferentes do fenómeno. A teoria facilita, não atrapalha.</p>\n<p><b>O que é a política? (ontologia)</b> Dizer que se «estuda política» é uma afirmação <b>ontológica</b> (sobre o que existe). Duas definições (Leftwich, Hay): <b>arena</b> (a política acontece em arenas limitadas: parlamento, executivo, administração, partidos, grupos de interesse, eleições, depois tribunais, exército, polícia; usada por behaviouralistas, escolha racional e alguns institucionalistas; é o sentido de quem diz que está farto da política) e <b>processo</b> (mais solta: o poder está inscrito em todos os processos sociais, da família à escola; feminismo, construtivismo, pós-estruturalismo, marxismo). Exemplo feminista: a violência doméstica, que a polícia britânica chamava «a domestic» e não era assunto seu, é afinal uma relação de poder, logo política. Crítica à definição de processo: «esticamento conceptual» (se tudo é político, nada separa o político do social). Os autores: as duas definições têm valor (dualidade, não dualismo), e todas as abordagens reconhecem que a política é sobre <b>poder</b>. Goodin e Klingemann: a política é <b>«o uso constrangido do poder social»</b>, um processo de escolha coletiva sem recurso simples à força, e sobre o que molda e limita essas escolhas.</p>\n<p><b>A política pode ser uma ciência? (epistemologia)</b> Na versão minimalista, sim: oferece conhecimento ordenado baseado em investigação sistemática. <b>Ontologia</b> = o que podemos saber sobre o mundo; <b>epistemologia</b> = como o podemos saber. <b>Realistas/fundacionalistas:</b> existe um mundo real independente do nosso conhecimento. <b>Construtivistas/antifundacionalistas:</b> o mundo é socialmente construído; <b>dupla hermenêutica</b> (Giddens): os atores interpretam o mundo e o observador interpreta essas interpretações. Positivistas (behaviouralismo, escolha racional) procuram relações causais e modelos preditivos; <b>realistas críticos</b> (marxismo, institucionalismo histórico) admitem estruturas profundas não observáveis. Os behaviouralistas aceitam hoje o 1.º nível da hermenêutica (a perceção subjetiva da classe pelo eleitor conta), mas não o 2.º (a interpretação parcial do investigador). Os pós-estruturalistas são a forma mais radical de construtivismo.</p>\n<p><b>Uma celebração da diversidade?</b> Em público aceita-se a pluralidade, em privado há uma «guerra silenciosa» (positivistas acham os outros «contadores de histórias»; construtivistas acham os positivistas ingénuos). Três argumentos a favor da pluralidade: (1) <b>ganho epistemológico</b> (os behaviouralistas melhoraram com as críticas construtivistas e vice-versa); (2) ainda não há fragmentação que impeça o diálogo, mas são precisas regras de envolvimento (clareza conceptual, transparência nos métodos, situar-se na literatura); (3) <b>relevância</b>: os economistas, com uma abordagem única, ganharam o ouvido dos decisores, mas falharam na crise de 2008; num mundo plural, sem um único príncipe, a diversidade é uma vantagem. Almond avisa contra uma disciplina de «seitas separadas»: deve ser eclética e sinérgica.</p>",
+   "conceitos": [
+    [
+     "Ontologia",
+     "Teoria do ser: qual é a natureza da realidade."
+    ],
+    [
+     "Epistemologia",
+     "Teoria do conhecimento: o que podemos saber sobre a realidade."
+    ],
+    [
+     "Instituição",
+     "Conjunto estável de regras formais e informais que guiam o comportamento (≠ organização)."
+    ],
+    [
+     "Correlação espúria",
+     "Relação entre duas variáveis que parece causal mas é explicada por outra coisa ou pelo acaso."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "cp2a",
+     "tipo": "mc",
+     "enunciado": "Uma investigadora acredita que não existem verdades objetivas e estuda os discursos que dão significado aos fenómenos. A sua epistemologia é…",
+     "opcoes": [
+      "positivista",
+      "realista crítica",
+      "interpretativista",
+      "behaviorista"
+     ],
+     "correta": 2,
+     "explicacao": "O interpretativismo parte de uma ontologia anti-fundacional e foca-se nas interpretações e nos discursos. Behaviorismo é uma teoria, não uma epistemologia."
+    },
+    {
+     "id": "cp2b",
+     "tipo": "mc",
+     "enunciado": "Segundo o institucionalismo, qual destes é um exemplo de instituição que <b>não</b> é uma organização?",
+     "opcoes": [
+      "A ONU",
+      "O Parlamento",
+      "A família",
+      "Um partido político"
+     ],
+     "correta": 2,
+     "explicacao": "Instituições são conjuntos de regras que guiam o comportamento de forma estável. A família é o exemplo dado em aula de instituição que não é uma «coisa»."
+    },
+    {
+     "id": "cp2c",
+     "tipo": "mc",
+     "enunciado": "Qual destas teorias está associada ao realismo crítico?",
+     "opcoes": [
+      "Teoria da escolha racional",
+      "Marxismo",
+      "Construtivismo",
+      "Behaviorismo"
+     ],
+     "correta": 1,
+     "explicacao": "Realismo crítico → institucionalismo e marxismo (causalidade, mas nem tudo é observável; foco nas consequências das estruturas)."
+    },
+    {
+     "id": "cp2d",
+     "tipo": "mc",
+     "enunciado": "Num estudo, conclui-se que municípios com mais bibliotecas têm maior participação eleitoral. Antes de afirmar causalidade, qual pergunta corresponde ao teste da «variável Z»?",
+     "opcoes": [
+      "Há um mecanismo que ligue bibliotecas a votar?",
+      "Votar mais pode levar a construir bibliotecas?",
+      "Há outra variável, como o rendimento médio, ligada às duas?",
+      "As duas variáveis variam em conjunto?"
+     ],
+     "correta": 2,
+     "explicacao": "O 4.º critério procura uma terceira variável (Z) relacionada com X e Y que torne a associação espúria. O rendimento pode explicar as duas."
+    },
+    {
+     "id": "cp2e",
+     "tipo": "mc",
+     "enunciado": "O dilema do prisioneiro é usado em aula como crítica à…",
+     "opcoes": [
+      "teoria da escolha racional",
+      "teoria feminista",
+      "abordagem pós-estruturalista",
+      "teoria elitista"
+     ],
+     "correta": 0,
+     "explicacao": "Mostra que a escolha racional individual (denunciar o colega) leva a um resultado pior para ambos, e que a teoria ignora a cooperação."
+    },
+    {
+     "id": "cp2f",
+     "tipo": "aberta",
+     "pontos": 6,
+     "enunciado": "Explique a relação entre ontologia, epistemologia e teoria, dando um exemplo de uma teoria associada a cada posição epistemológica.",
+     "criterios": [
+      "Definir ontologia (fundacional vs anti-fundacional)",
+      "Definir epistemologia e mostrar que depende da ontologia",
+      "Positivismo → behaviorismo/escolha racional",
+      "Realismo crítico → institucionalismo/marxismo",
+      "Interpretativismo → feminismo/construtivismo/pós-estruturalismo",
+      "Teoria como «óculos» que guiam método e metodologia"
+     ],
+     "modelo": "<p>A <b>ontologia</b> é a teoria do ser e pergunta se existe um mundo real independente do nosso conhecimento (posição <i>fundacional</i>) ou se o mundo é construído socialmente (<i>anti-fundacional</i>). A <b>epistemologia</b> decorre dessa resposta: se há um mundo real, há verdades objetivas a descobrir (positivismo e realismo crítico); se não há, só existem interpretações (interpretativismo). A <b>teoria</b> é escolhida dentro desse quadro e funciona como os «óculos» da investigação. O <b>positivismo</b> dá origem ao behaviorismo e à escolha racional; o <b>realismo crítico</b>, que aceita causalidade mas reconhece estruturas não observáveis, ao institucionalismo e ao marxismo; o <b>interpretativismo</b> ao feminismo, ao construtivismo e ao pós-estruturalismo. A cadeia continua no método (quantitativo, comparado, qualitativo) e na metodologia (sondagens, entrevistas, etnografia).</p>"
+    },
+    {
+     "id": "cp2t1",
+     "tipo": "mc",
+     "enunciado": "Para Lowndes, Marsh e Stoker, a ciência política define-se melhor…",
+     "opcoes": [
+      "pelo estudo do Estado",
+      "por aquilo que os cientistas políticos fazem",
+      "pelo método experimental",
+      "pela teoria normativa"
+     ],
+     "correta": 1,
+     "explicacao": "E não há acordo nem sobre o método nem sobre o que é a política, o que deve ser celebrado."
+    },
+    {
+     "id": "cp2t2",
+     "tipo": "mc",
+     "enunciado": "A definição da política como «arena»…",
+     "opcoes": [
+      "vê o poder em todos os processos sociais, incluindo a família",
+      "limita a política a lugares como o parlamento, o governo, os partidos e as eleições",
+      "é típica do feminismo",
+      "é a de Goodin e Klingemann"
+     ],
+     "correta": 1,
+     "explicacao": "A definição de processo é a mais ampla (feminismo, marxismo, construtivismo, pós-estruturalismo)."
+    },
+    {
+     "id": "cp2t3",
+     "tipo": "mc",
+     "enunciado": "A «dupla hermenêutica» (Giddens) significa que…",
+     "opcoes": [
+      "há duas teorias da política",
+      "os atores interpretam o mundo e o investigador interpreta as interpretações deles",
+      "a política tem duas arenas",
+      "há leis e exceções"
+     ],
+     "correta": 1,
+     "explicacao": "É central no construtivismo."
+    },
+    {
+     "id": "cp2t4",
+     "tipo": "mc",
+     "enunciado": "Ontologia e epistemologia referem-se, respetivamente, a…",
+     "opcoes": [
+      "o que podemos saber sobre o mundo e como o podemos saber",
+      "como sabemos e o que existe",
+      "o que deve ser e o que é",
+      "teoria e método"
+     ],
+     "correta": 0,
+     "explicacao": "Realistas/fundacionalistas vs construtivistas/antifundacionalistas."
+    },
+    {
+     "id": "cp2t5",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Explique as definições de política como «arena» e como «processo» segundo Lowndes, Marsh e Stoker e a posição dos autores sobre elas.",
+     "criterios": [
+      "Arena: locais limitados (parlamento, executivo, partidos, eleições…), behaviouralismo/escolha racional",
+      "Processo: poder em todos os processos sociais (família, escola), feminismo/marxismo/construtivismo",
+      "Exemplo (violência doméstica) e crítica do esticamento conceptual",
+      "Posição dos autores: ambas têm valor; todas reconhecem o poder; Goodin e Klingemann"
+     ],
+     "modelo": "<p>A definição de arena vê a política como algo que acontece em locais limitados: o parlamento, o executivo, a administração, os partidos, os grupos de interesse e as eleições (e mais tarde os tribunais, o exército e a polícia). É a usada pelos behaviouralistas e pela escolha racional, e corresponde ao sentido comum de quem diz estar farto da política. A definição de processo é mais ampla: o poder está inscrito em todos os processos sociais, incluindo a família e a escola, e é defendida pelo feminismo, pelo marxismo, pelo construtivismo e pelo pós-estruturalismo. O exemplo é a violência doméstica, que a polícia via como assunto privado e as feministas mostraram ser uma relação de poder. A crítica é o esticamento conceptual: se tudo é político, nada distingue o político do social. Os autores consideram que as duas definições têm valor e se complementam, que todas as abordagens reconhecem que a política é sobre poder, e propõem a definição de Goodin e Klingemann: o uso constrangido do poder social.</p>"
+    }
+   ]
+  },
+  {
+   "id": "cp3",
+   "titulo": "O conceito de poder",
+   "aula": "Aula 3",
+   "min": 60,
+   "slides": [
+    {
+     "t": "Aula 3 – O conceito de poder",
+     "u": "https://drive.google.com/file/d/1tF03DkebOGwNY-LZ_FmxwbBibI4fVrLP/view"
+    }
+   ],
+   "leituras": [
+    {
+     "t": "O Conceito de Poder – Robert Dahl (PT, obrigatório)",
+     "u": "https://drive.google.com/file/d/1T-T_lMrJm_3pJq1vxkRqfS67e-7kqNiH/view",
+     "tipo": "obrigatório"
+    },
+    {
+     "t": "Dahl – The concept of power (ENG)",
+     "u": "https://drive.google.com/file/d/1wqpfAnxKFHWg5DSjzHs7WELglWUhtzsn/view",
+     "tipo": "obrigatório"
+    },
+    {
+     "t": "Divided by a Common Language: Conceptualising Power (secundário)",
+     "u": "https://drive.google.com/file/d/1z3cuYcBf_y_xnbYpvog2nb3EHvc9b-dd/view",
+     "tipo": "secundário"
+    }
+   ],
+   "guia": "<p>«O poder é para a análise política o que a economia é para a ciência económica» (Hay, 2002). Mas é, de novo, um <b>conceito contestado</b>: Dahl (1957) diz que é improvável produzir uma «Teoria do Poder» única e coerente.</p><p>O poder é sempre <b>relacional</b> (acontece entre atores) e <b>comparativo</b> (um tem mais do que outro). Existe em relações interpessoais, coletivas, e nos Estados (interna e externamente). Pode exercer-se por influência ou por violência, mas <b>poder ≠ violência</b>.</p><h4>As três faces do poder</h4><ol><li><b>1.ª face (Weber, Dahl):</b> A tem poder sobre B se consegue que B faça algo que não faria sem A, e B reconhece-o. É visível e demonstrável na tomada de decisão. Ex.: serviço militar obrigatório, cinto de segurança, «põe a mesa».</li><li><b>2.ª face (Bachrach e Baratz, 1962):</b> também é poder conseguir que B <i>não</i> faça algo: controlar a agenda, decidir o que entra e o que fica de fora da discussão (não-decisão). Ex.: Câmara de Lisboa retira associações de moradores do Conselho Municipal de Habitação.</li><li><b>3.ª face (Lukes, 1974):</b> poder de moldar as próprias preferências de B, mesmo sem B ter consciência. Liga-se à <b>hegemonia cultural de Gramsci</b>: a classe dominante faz da sua visão do mundo a norma e domina pelo consenso, não pela força.</li></ol><h4>Poder legítimo: autoridade (Weber)</h4><p>Poder <b>legítimo</b> é o poder exercido com <b>autoridade</b>: quem obedece aceita a dominação como desejável ou, pelo menos, suportável e não digna de ser contestada (não implica justiça). Poder <b>ilegítimo</b> é poder sem autoridade. Ex.: a polícia faz uma operação STOP; tu não podes.</p><table><tr><th>Tipo</th><th>Fonte</th><th>Exemplo</th></tr><tr><td>Tradicional</td><td>Costume, «sempre foi assim»; ligada a género, etnia e classe</td><td>Monarquia; autoridade dos pais</td></tr><tr><td>Carismática</td><td>Qualidades pessoais do líder; surge em crise; dura pouco</td><td>Martin Luther King Jr.; Hitler</td></tr><tr><td>Racional-legal</td><td>Leis e regras escritas; impessoal; burocracia</td><td>Parlamento; Presidente da República (o cargo, não a pessoa)</td></tr></table><p>São <b>tipos-ideais</b>: raramente existem puros. Trump começou carismático e ganhou autoridade racional-legal ao ser eleito; a Princesa Diana tinha autoridade tradicional e carismática.</p><h4>Quem detém o poder?</h4><ul><li><b>Teoria elitista:</b> uma minoria coesa detém o poder, independentemente das eleições. Escola italiana (Pareto, Mosca, Michels): visão «positiva», a elite é superior e deve governar. Contemporâneos: C. Wright Mills, <i>The Power Elite</i> (1956), elite militar, política e económica dos EUA.</li><li><b>Teoria pluralista:</b> o poder está disperso entre grupos em competição. Robert Dahl, <i>Who Governs?</i> (1961), estudo de New Haven: há desigualdade, mas nenhum grupo domina tudo.</li></ul><!--texto--><h4>Do texto obrigatório: Dahl, «O Conceito de Poder» (1957)</h4>\n<p>Dahl começa com duas suspeitas: se tantas épocas falaram de poder, a Coisa deve existir; mas uma coisa com tantos nomes (poder, influência, controlo, <i>Macht</i>, <i>Herrschaft</i>, <i>auctoritas</i>…) talvez sejam muitas Coisas. Conclui que é improvável uma «Teoria do Poder» única: haverá várias teorias de âmbito limitado. Admite usar poder, influência e controlo como sinónimos neste ensaio (para Weber, a autoridade é um caso especial do poder).</p>\n<p><b>Exemplo do polícia:</b> se eu, numa esquina, «ordenar» aos condutores que circulem pela direita e eles o fizerem, ninguém diz que tenho poder (fá-lo-iam de qualquer forma). Mas o polícia no cruzamento que manda virar e o trânsito vira tem poder. Daí a definição: <b>A tem poder sobre B na medida em que consegue que B faça algo que de outra forma não faria.</b></p>\n<p>O poder é uma <b>relação entre pessoas</b> (atores: indivíduos, grupos, cargos, governos, Estados). Uma afirmação completa sobre o poder precisa de quatro elementos (exemplo do Presidente e do Congresso):</p>\n<table><tr><th>Elemento</th><th>O que é</th><th>Exemplo</th></tr><tr><td><b>Base</b></td><td>Recursos que A pode explorar (inerte, passiva)</td><td>Patronato, veto constitucional, influência no eleitorado, carisma</td></tr><tr><td><b>Meios</b></td><td>Atividade que liga a base à resposta de B (ameaças, promessas)</td><td>Prometer cargos, ameaçar com o veto, apelar ao eleitorado</td></tr><tr><td><b>Quantidade</b></td><td>Probabilidade de obter a resposta (medida M)</td><td>9 em 10 de o Senado não anular o veto se prometer cargos de juiz a cinco senadores</td></tr><tr><td><b>Âmbito</b></td><td>As respostas de B</td><td>Aprovar ou rejeitar uma lei, não anular um veto</td></tr></table>\n<p><b>Medida M:</b> diferença entre a probabilidade de B agir assim <i>com</i> a ação de A e <i>sem</i> ela. Ex.: a probabilidade de 2/3 dos senadores democratas apoiarem o apoio federal à educação é 0,6 faça Dahl o que fizer; com o apoio total do líder Johnson sobe para 0,8. Logo, Johnson tem mais poder do que Dahl sobre esses senadores nessa matéria.</p>\n<p><b>Comparar poderes</b> exige cinco fatores: diferenças de base, de meios, de âmbito, de número de respondentes comparáveis e de alteração das probabilidades. Só os três últimos (as respostas) medem verdadeiramente o poder. E só se compara o que é comparável: Dahl conseguir que 10 alunos venham a um exame numa sexta à tarde vs a polícia de New Haven conseguir que metade dos estudantes não exceda o estacionamento; convencer 49 estudantes ≠ convencer 49 senadores; o filho que toma banho e lava os dentes vs o filho do vizinho que serve o pequeno-almoço na cama.</p>\n<p><b>Conclusão em diálogo</b> entre um teórico «conceptual» e um «operacionalista»: na prática faltam dados e o poder acaba por ser «muitos conceitos» (Poder 1, Poder 2…). Mas o conceito formal continua útil como padrão para perceber os defeitos das medidas que usamos e inventar melhores.</p>",
+   "conceitos": [
+    [
+     "Poder (Dahl)",
+     "A tem poder sobre B na medida em que consegue que B faça algo que não faria sem a intervenção de A."
+    ],
+    [
+     "Não-decisão",
+     "Exercício de poder que impede certos temas de chegar à agenda (2.ª face)."
+    ],
+    [
+     "Hegemonia cultural",
+     "Dominação pelo consenso: a visão da classe dominante torna-se a norma aceite (Gramsci)."
+    ],
+    [
+     "Autoridade",
+     "Poder legítimo aos olhos de quem obedece (Weber)."
+    ],
+    [
+     "Tipo-ideal",
+     "Modelo analítico puro, difícil de encontrar em forma absoluta na realidade."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "cp3a",
+     "tipo": "mc",
+     "enunciado": "Uma empresa faz lóbi para que a regulação de um químico nunca chegue a ser discutida no Parlamento. Que face do poder está em causa?",
+     "opcoes": [
+      "1.ª face",
+      "2.ª face",
+      "3.ª face",
+      "Poder carismático"
+     ],
+     "correta": 1,
+     "explicacao": "Controlar o que entra (e não entra) na agenda é a 2.ª face, de Bachrach e Baratz: a não-decisão."
+    },
+    {
+     "id": "cp3b",
+     "tipo": "mc",
+     "enunciado": "Steven Lukes acrescenta uma terceira face do poder. O que a distingue?",
+     "opcoes": [
+      "O uso da violência física",
+      "O controlo da agenda política",
+      "A capacidade de moldar as preferências e os interesses dos outros",
+      "A autoridade racional-legal"
+     ],
+     "correta": 2,
+     "explicacao": "Na 3.ª face, A influencia as próprias preferências de B, que pode nem ter consciência disso."
+    },
+    {
+     "id": "cp3c",
+     "tipo": "mc",
+     "enunciado": "Para Weber, o poder é legítimo quando…",
+     "opcoes": [
+      "é justo do ponto de vista moral",
+      "quem obedece aceita a dominação como desejável ou pelo menos suportável",
+      "é exercido por um governo eleito",
+      "assenta na força física"
+     ],
+     "correta": 1,
+     "explicacao": "A legitimidade está nos olhos de quem obedece e não implica justiça."
+    },
+    {
+     "id": "cp3d",
+     "tipo": "mc",
+     "enunciado": "A autoridade de um juiz do Tribunal Constitucional é sobretudo…",
+     "opcoes": [
+      "tradicional",
+      "carismática",
+      "racional-legal",
+      "hegemónica"
+     ],
+     "correta": 2,
+     "explicacao": "Deriva das leis e do cargo (impessoal), não da pessoa nem da tradição."
+    },
+    {
+     "id": "cp3e",
+     "tipo": "mc",
+     "enunciado": "O estudo de Robert Dahl sobre New Haven (Who Governs?, 1961) concluiu que…",
+     "opcoes": [
+      "uma elite económica controlava todas as decisões",
+      "o poder estava disperso por vários grupos em competição",
+      "o poder era exercido sobretudo pela violência",
+      "os cidadãos tinham todos o mesmo poder"
+     ],
+     "correta": 1,
+     "explicacao": "É a base da teoria pluralista: há desigualdade, mas não há um grupo que domine tudo."
+    },
+    {
+     "id": "cp3f",
+     "tipo": "mc",
+     "enunciado": "Qual autor está associado a uma visão «positiva» das elites?",
+     "opcoes": [
+      "C. Wright Mills",
+      "Vilfredo Pareto",
+      "Robert Dahl",
+      "Steven Lukes"
+     ],
+     "correta": 1,
+     "explicacao": "A escola italiana (Pareto, Mosca, Michels) via a elite como superior e com obrigação moral de governar. Mills é contemporâneo e crítico."
+    },
+    {
+     "id": "cp3g",
+     "tipo": "aberta",
+     "pontos": 10,
+     "enunciado": "Robert Dahl (1957) afirmou que «não é provável que produzamos, certamente não num futuro próximo, algo como uma \"Teoria do Poder\" única, consistente e coerente». À luz desta afirmação, reflita sobre o conceito de Poder e a relação que este tem, ou não, com o conceito de Autoridade de Max Weber (1919).",
+     "criterios": [
+      "O poder é um conceito contestado",
+      "Primeira face do poder (Weber/Dahl), com exemplo",
+      "Segunda face do poder (Bachrach e Baratz), com exemplo",
+      "Terceira face do poder (Lukes; Gramsci), com exemplo",
+      "Poder legítimo vs ilegítimo: autoridade = poder legítimo aos olhos de quem obedece (crédito a Weber)",
+      "Três tipos de autoridade: tradicional, carismática, racional-legal",
+      "Exemplos para os três tipos de autoridade"
+     ],
+     "modelo": "<p>A citação de Dahl mostra que o poder é um <b>conceito contestado</b>: há várias definições legítimas e nenhuma esgota o fenómeno. Ainda assim, sabemos que o poder é relacional e comparativo e que não se confunde com violência.</p><p>A <b>primeira face</b>, de Weber e Dahl, é a capacidade de A fazer B agir como não agiria sem a sua intervenção; é visível e demonstrável na decisão, como na obrigação de usar cinto de segurança. A <b>segunda face</b>, de Bachrach e Baratz (1962), é a capacidade de impedir que algo aconteça, controlando a agenda: quando a Câmara de Lisboa retirou as associações de moradores do Conselho Municipal de Habitação, limitou os temas que chegariam à decisão. A <b>terceira face</b>, de Lukes (1974), é moldar as próprias preferências de B, como na hegemonia cultural de Gramsci, em que a visão da classe dominante passa por natural.</p><p>A relação com a autoridade está na <b>legitimidade</b>. Para Weber, a autoridade é o poder legítimo: quem obedece aceita a dominação como desejável ou, pelo menos, suportável e não digna de contestação. O poder sem autoridade é ilegítimo (um particular a fazer uma operação STOP). Weber distingue três tipos-ideais: a autoridade <b>tradicional</b>, baseada no costume (a monarquia britânica); a <b>carismática</b>, baseada nas qualidades do líder e típica de crises (Martin Luther King Jr.); e a <b>racional-legal</b>, impessoal e assente em leis (o cargo de Presidente da República). Assim, toda a autoridade é poder, mas nem todo o poder é autoridade, e a terceira face mostra até que a aceitação que torna o poder legítimo pode ser ela própria produto de poder.</p>"
+    },
+    {
+     "id": "cp3t1",
+     "tipo": "mc",
+     "enunciado": "No exemplo de Dahl, porque é que o homem na esquina que «ordena» aos condutores que circulem pela direita não tem poder?",
+     "opcoes": [
+      "Porque não é eleito",
+      "Porque os condutores fariam o mesmo sem a ordem dele",
+      "Porque não usa violência",
+      "Porque não tem autoridade tradicional"
+     ],
+     "correta": 1,
+     "explicacao": "Só há poder se B faz algo que de outra forma não faria."
+    },
+    {
+     "id": "cp3t2",
+     "tipo": "mc",
+     "enunciado": "Na terminologia de Dahl, o veto constitucional do Presidente é…",
+     "opcoes": [
+      "um meio",
+      "a base do poder",
+      "o âmbito",
+      "a quantidade"
+     ],
+     "correta": 1,
+     "explicacao": "A base é o recurso (inerte); o meio é ameaçar usá-lo."
+    },
+    {
+     "id": "cp3t3",
+     "tipo": "mc",
+     "enunciado": "A medida M de Dahl é…",
+     "opcoes": [
+      "o número de pessoas que obedecem",
+      "a diferença entre a probabilidade de B agir com a ação de A e sem ela",
+      "o orçamento de A",
+      "a duração do poder"
+     ],
+     "correta": 1,
+     "explicacao": "Ex.: o apoio de Johnson faz a probabilidade passar de 0,6 para 0,8."
+    },
+    {
+     "id": "cp3t4",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "Explique a definição de poder de Robert Dahl e os elementos que, segundo ele, uma afirmação completa sobre o poder deve conter.",
+     "criterios": [
+      "A tem poder sobre B se consegue que B faça o que não faria",
+      "Relação entre atores",
+      "Base, meios, quantidade (probabilidade, M), âmbito",
+      "Exemplo (Presidente/Congresso ou polícia)"
+     ],
+     "modelo": "<p>Para Dahl, o poder é uma relação entre atores: A tem poder sobre B na medida em que consegue que B faça algo que de outra forma não faria. O polícia que manda o trânsito virar tem poder; quem «ordena» aos condutores que façam o que já fariam, não. Uma afirmação completa precisa de quatro elementos: a base (os recursos que A pode usar, como o veto ou o patronato do Presidente), os meios (como os usa: ameaçar vetar, prometer cargos), a quantidade (a probabilidade de obter a resposta, medida pela diferença M entre a probabilidade com e sem a ação de A) e o âmbito (as respostas de B, como aprovar ou rejeitar uma lei).</p>"
+    }
+   ]
+  },
+  {
+   "id": "cp4",
+   "titulo": "Estado, soberania e nação",
+   "aula": "Aula 4",
+   "min": 60,
+   "slides": [
+    {
+     "t": "Aula 4 – Estado e soberania",
+     "u": "https://drive.google.com/file/d/1xzAUEAjx8-sTZgRxlGuuQWFmccj9OI9f/view"
+    }
+   ],
+   "leituras": [
+    {
+     "t": "Política como Vocação – Max Weber (PT, obrigatório)",
+     "u": "https://drive.google.com/file/d/1iFNDLWYB2Hbg9isq0DfluSeHA5t_Qdb7/view",
+     "tipo": "obrigatório"
+    },
+    {
+     "t": "Politics as a vocation (ENG)",
+     "u": "https://drive.google.com/file/d/1AlysVcLmKyqsGQ70Ver5nstf8j87Oiz0/view",
+     "tipo": "obrigatório"
+    },
+    {
+     "t": "Chapter 3 (secundário)",
+     "u": "https://drive.google.com/file/d/13iSXxBHlQUTqcwqi8S6kPzumL0z8Z2AG/view",
+     "tipo": "secundário"
+    }
+   ],
+   "guia": "<p>O Estado é o exemplo central de <b>poder legítimo</b> de Weber: a instituição cuja dominação é aceite como desejável, suportável ou não digna de contestação.</p><p><b>Origem histórica:</b> o Estado é uma instituição histórica (nem sempre existiu). Surge na Europa nos séculos XVI-XVII, ultrapassando a Igreja, os impérios e as cidades-Estado; consolida-se como Estado-Nação no séc. XIX e torna-se universal no séc. XX (democratização e descolonização). Depois da II Guerra expande-se (Estado social); nos anos 80-90 encolhe (neoliberalismo).</p><h4>Definição (Heywood, 2019, a partir de Weber)</h4><p>«Um Estado é uma associação política que estabelece uma <b>jurisdição soberana</b> dentro de <b>fronteiras territoriais definidas</b> e exerce a sua <b>autoridade</b> através de um conjunto de <b>instituições permanentes</b>.»</p><ul><li><b>Soberania interna</b>: poder absoluto acima de todos os grupos da sociedade. <b>Externa</b>: age como entidade independente (a França não decide por Portugal).</li><li><b>Fronteiras</b>: a soberania abrange todos os que vivem no território, cidadãos ou não (turistas incluídos).</li><li><b>Autoridade</b> suportada por <b>coerção</b>: o Estado detém o <b>monopólio legítimo da violência</b> (Weber). Quem usa força só o faz porque o Estado permite.</li><li><b>Instituições permanentes</b>: parlamento, governo, tribunais, polícia, e sobretudo económicas (impostos: <i>no taxation without representation</i>).</li><li>O Estado tem autoridade <b>racional-legal</b>.</li></ul><h4>Teorias do Estado</h4><table><tr><th>Teoria</th><th>Ideia</th></tr><tr><td>Pluralista</td><td>Árbitro neutro entre grupos; age no interesse de todos.</td></tr><tr><td>Capitalista (marxista)</td><td>Faz parte da superestrutura; instrumento de opressão de classe que perpetua o capitalismo.</td></tr><tr><td>Leviathan (neoliberal)</td><td>Monstro egoísta que quer crescer; parasita que ameaça a liberdade e a economia.</td></tr><tr><td>Patriarcal (feminista)</td><td>Reflete e reproduz a estrutura de opressão patriarcal.</td></tr></table><h4>Nação e nacionalismo</h4><p><b>Nação</b>: culturalmente, grupo unido por língua, religião e história; politicamente, grupo que se vê como comunidade política e procura um Estado. Benedict Anderson (1983): a nação é uma <b>«comunidade imaginada»</b>, porque ninguém conhece pessoalmente os outros membros; a identidade constrói-se pela educação e pelos media.</p><p><b>Nacionalismo</b> é uma ideologia versátil (progressista ou reacionária):</p><ul><li><b>Liberal</b>: séc. XIX, autodeterminação, todas as nações iguais (1848; Kosovo 2008).</li><li><b>Conservador</b>: coesão em nações já estabelecidas, perceção de ameaça; imigração vista como perigo (discursos do Chega).</li><li><b>Expansionista</b>: militarista, chauvinista; algumas nações devem governar outras (nazismo; colonatos na Cisjordânia).</li><li><b>Anticolonial</b>: luta contra o domínio colonial, pós-II Guerra, muitas vezes marxista (PAIGC, MPLA, FRELIMO).</li><li><b>Pós-colonial</b> e movimentos independentistas.</li></ul><!--texto--><h4>Do texto obrigatório: Weber, «A Política como Vocação» (1919)</h4>\n<p><b>O Estado define-se pelos meios, não pelos fins:</b> não há tarefa que todas as associações políticas tenham assumido sempre. O meio específico é a <b>força física</b> (Trotsky: «todo o Estado se funda na força»); sem ela haveria anarquia. A força não é o meio normal nem o único, mas é o específico. Definição: o Estado é uma comunidade humana que reivindica, com êxito, o <b>monopólio do uso legítimo da força física num determinado território</b>. Outros só podem usar a força na medida em que o Estado o permita. No passado, até a família usava a força como coisa normal.</p>\n<p><b>Política</b> = esforço por partilhar o poder ou influenciar a sua distribuição, entre Estados ou entre grupos dentro de um Estado. Quem faz política luta pelo poder, como meio para outros fins (ideais ou egoístas) ou pelo poder em si (prestígio). O Estado é uma relação de homens que dominam homens, apoiada na violência <b>considerada legítima</b>.</p>\n<p><b>Porque obedecem os homens? Três legitimações</b> (tipos puros, raramente encontrados na realidade): a do «ontem eterno» (<b>tradicional</b>: patriarca, príncipe patrimonial); a do dom pessoal extraordinário (<b>carismática</b>: profeta, senhor da guerra eleito, grande demagogo, líder de partido); e a da <b>legalidade</b> (crença em regras criadas racionalmente: o moderno servidor do Estado). Na prática, obedece-se também por medo e por esperança de recompensa. Weber interessa-se sobretudo pelo carisma, raiz da ideia de vocação: obedece-se ao líder porque se acredita nele.</p>\n<p><b>Viver «para» e viver «da» política:</b> quem vive <i>para</i> a política faz dela a sua vida (pelo gozo do poder ou pelo sentido de servir uma causa); quem vive <i>da</i> política faz dela uma fonte permanente de rendimento. Normalmente faz-se as duas coisas. Para viver só «para» a política é preciso ser economicamente independente e «dispensável» (o rentista é o caso extremo), o que tende a recrutar políticos entre os ricos; por isso a remuneração dos cargos abre a política a quem não tem fortuna.</p>\n<p><b>As três qualidades do político:</b> <b>paixão</b> (dedicação a uma causa, não a «excitação estéril» do diletante), <b>sentido de responsabilidade</b> perante essa causa, e <b>sentido de proporção</b> (distanciamento, calma; a falta de distanciamento é um pecado mortal). O inimigo diário é a <b>vaidade</b>, que leva aos dois pecados mortais da política: falta de objetividade e irresponsabilidade. O «político do poder» que adora o poder em si pode ter efeitos fortes mas o seu trabalho é vazio. A política faz-se com a cabeça, mas só a paixão a alimenta.</p>\n<p><b>Ética da convicção (dos fins últimos) vs ética da responsabilidade:</b> a primeira age segundo princípios e deixa os resultados a Deus («o cristão age corretamente e deixa os resultados nas mãos do Senhor»); a segunda responde pelas consequências previsíveis dos atos. Exemplo: o Sermão da Montanha manda dar tudo e oferecer a outra face, mas o político deve resistir ao mal pela força, senão é responsável por o mal prevalecer; um sindicalista convicto não muda de ideias se lhe provarem que a sua ação vai reforçar a reação. A ética dos fins últimos tropeça na questão de se os fins justificam os meios: quem pregava o amor contra a violência passa a pedir «a última» violência. As duas éticas não são opostas absolutas: o político maduro junta-as. A política é um trabalho lento e duro, que exige ao mesmo tempo paixão e sentido de proporção.</p>",
+   "conceitos": [
+    [
+     "Estado (Heywood/Weber)",
+     "Associação política com jurisdição soberana em fronteiras definidas, que exerce autoridade através de instituições permanentes."
+    ],
+    [
+     "Monopólio legítimo da violência",
+     "Só o Estado pode usar ou autorizar o uso da força (Weber)."
+    ],
+    [
+     "Comunidade imaginada",
+     "A nação existe porque os membros se imaginam ligados, sem se conhecerem (Anderson)."
+    ],
+    [
+     "Chauvinismo",
+     "Crença irracional na superioridade do próprio povo ou nação."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "cp4a",
+     "tipo": "mc",
+     "enunciado": "Um turista espanhol que comete um crime em Lisboa é julgado em Portugal. Que elemento da definição de Estado isto ilustra?",
+     "opcoes": [
+      "Soberania externa",
+      "Fronteiras territoriais definidas",
+      "Instituições económicas",
+      "Autoridade carismática"
+     ],
+     "correta": 1,
+     "explicacao": "A soberania abrange todos os que vivem (ou estão) dentro das fronteiras, cidadãos ou não."
+    },
+    {
+     "id": "cp4b",
+     "tipo": "mc",
+     "enunciado": "A teoria que vê o Estado como um «árbitro neutro» entre grupos é a…",
+     "opcoes": [
+      "capitalista",
+      "pluralista",
+      "Leviathan",
+      "patriarcal"
+     ],
+     "correta": 1,
+     "explicacao": "O Estado pluralista não tem interesses próprios e impede que um grupo ganhe demasiado poder."
+    },
+    {
+     "id": "cp4c",
+     "tipo": "mc",
+     "enunciado": "Benedict Anderson chama à nação «comunidade imaginada» porque…",
+     "opcoes": [
+      "as nações são ficções sem efeitos reais",
+      "os membros não se conhecem cara a cara e a identidade é construída por socialização",
+      "todas as nações têm a mesma cultura",
+      "as nações só existem quando têm Estado"
+     ],
+     "correta": 1,
+     "explicacao": "A ligação constrói-se pela educação e pela comunicação social, não pela interação direta."
+    },
+    {
+     "id": "cp4d",
+     "tipo": "mc",
+     "enunciado": "Movimentos como o MPLA ou a FRELIMO são exemplos de nacionalismo…",
+     "opcoes": [
+      "liberal",
+      "conservador",
+      "expansionista",
+      "anticolonial"
+     ],
+     "correta": 3,
+     "explicacao": "Lutaram contra o domínio colonial português pela autodeterminação, com orientação económica marxista."
+    },
+    {
+     "id": "cp4e",
+     "tipo": "mc",
+     "enunciado": "A visão do Estado como «parasita» que ameaça a liberdade individual corresponde ao Estado…",
+     "opcoes": [
+      "Leviathan",
+      "pluralista",
+      "capitalista",
+      "patriarcal"
+     ],
+     "correta": 0,
+     "explicacao": "Associada ao neoliberalismo e a uma forma radical de individualismo."
+    },
+    {
+     "id": "cp4f",
+     "tipo": "aberta",
+     "pontos": 10,
+     "enunciado": "Max Weber demonstrou em 1919 que «em última análise, pode-se definir o Estado moderno (...) em termos dos meios específicos que lhe são peculiares (...) nomeadamente, o uso da força física». A partir do excerto, reflita sobre a definição do conceito de Estado, bem como sobre a legitimidade do seu poder.",
+     "criterios": [
+      "O Estado é uma instituição histórica",
+      "Definição: associação política com jurisdição soberana, fronteiras definidas e instituições permanentes",
+      "Soberania interna e externa",
+      "Fronteiras abrangem cidadãos e não cidadãos",
+      "Autoridade suportada por coerção; monopólio legítimo da violência",
+      "Instituições permanentes, sobretudo económicas (impostos)",
+      "Legitimidade = dominação aceite como desejável/suportável (Weber); autoridade racional-legal"
+     ],
+     "modelo": "<p>O Estado é uma <b>instituição histórica</b>: surgiu na Europa nos séculos XVI-XVII e só no séc. XX se tornou a forma universal de organização política. Heywood, a partir de Weber, define-o como uma <b>associação política que estabelece uma jurisdição soberana dentro de fronteiras territoriais definidas e exerce a sua autoridade através de instituições permanentes</b>.</p><p>A soberania é <b>interna</b> (o Estado está acima de qualquer grupo da sociedade) e <b>externa</b> (age como entidade independente). As fronteiras delimitam essa soberania, que abrange todos os que estão no território, cidadãos ou não. As instituições permanentes (governo, parlamento, tribunais, polícia e, de forma decisiva, as instituições económicas que cobram impostos) tomam e aplicam as decisões coletivas.</p><p>O excerto de Weber destaca o meio específico do Estado: a força. O Estado detém o <b>monopólio legítimo da violência</b>; quem usa força só o faz porque o Estado o permite. Mas a força não é o meio normal: o que sustenta o Estado é a <b>legitimidade</b>. Para Weber, o poder é legítimo quando quem obedece aceita a dominação como desejável ou, pelo menos, suportável e não digna de ser contestada, o que não implica justiça. O Estado moderno assenta na <b>autoridade racional-legal</b>, impessoal e baseada em leis: obedecemos ao agente da PSP pelo cargo, não pela pessoa. A coerção existe para garantir que a vontade do Estado é cumprida quando a aceitação falha.</p>"
+    },
+    {
+     "id": "cp4t1",
+     "tipo": "mc",
+     "enunciado": "Para Weber, o Estado moderno define-se sobretudo…",
+     "opcoes": [
+      "pelos seus fins (bem comum, justiça)",
+      "pelo meio específico: o monopólio do uso legítimo da força física num território",
+      "pela existência de eleições",
+      "pela sua dimensão"
+     ],
+     "correta": 1,
+     "explicacao": "Não há fim que só o Estado tenha prosseguido; o que o distingue é o meio."
+    },
+    {
+     "id": "cp4t2",
+     "tipo": "mc",
+     "enunciado": "Quem vive «da» política, segundo Weber…",
+     "opcoes": [
+      "faz da política uma fonte permanente de rendimento",
+      "dedica-se a uma causa",
+      "é sempre corrupto",
+      "tem autoridade carismática"
+     ],
+     "correta": 0,
+     "explicacao": "Viver «para» a política é fazer dela o sentido da vida; as duas coisas costumam andar juntas."
+    },
+    {
+     "id": "cp4t3",
+     "tipo": "mc",
+     "enunciado": "Quais são as três qualidades decisivas do político, para Weber?",
+     "opcoes": [
+      "Coragem, honestidade e carisma",
+      "Paixão, sentido de responsabilidade e sentido de proporção",
+      "Ambição, vaidade e força",
+      "Legalidade, tradição e carisma"
+     ],
+     "correta": 1,
+     "explicacao": "O inimigo destas qualidades é a vaidade."
+    },
+    {
+     "id": "cp4t4",
+     "tipo": "mc",
+     "enunciado": "Um político que age segundo os seus princípios e não pondera as consequências segue…",
+     "opcoes": [
+      "a ética da responsabilidade",
+      "a ética da convicção (dos fins últimos)",
+      "a autoridade racional-legal",
+      "a política de poder"
+     ],
+     "correta": 1,
+     "explicacao": "A ética da responsabilidade obriga a responder pelos resultados previsíveis."
+    },
+    {
+     "id": "cp4t5",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "Distinga a ética da convicção da ética da responsabilidade em Weber e dê um exemplo atual.",
+     "criterios": [
+      "Convicção: agir segundo princípios, resultados não contam",
+      "Responsabilidade: responder pelas consequências previsíveis",
+      "Não são idênticas a irresponsabilidade/oportunismo; o político maduro combina-as",
+      "Exemplo concreto"
+     ],
+     "modelo": "<p>Na ética da convicção (ou dos fins últimos), age-se de acordo com princípios absolutos e os resultados ficam fora da avaliação: o Sermão da Montanha manda oferecer a outra face aconteça o que acontecer. Na ética da responsabilidade, o político responde pelas consequências previsíveis do que faz: se não resistir ao mal pela força, é responsável por ele prevalecer. Weber sublinha que a primeira não é sinónimo de irresponsabilidade nem a segunda de oportunismo, e que o político maduro junta as duas. Exemplo: um governo pacifista por convicção recusaria enviar armas a um país invadido; um governo guiado pela ética da responsabilidade pesaria o que acontece aos civis se não o fizer.</p>"
+    }
+   ]
+  },
+  {
+   "id": "cp5",
+   "titulo": "Democracia(s) e autocracia(s)",
+   "aula": "Aula 6",
+   "min": 50,
+   "slides": [
+    {
+     "t": "Aula 6 – Democracia(s) e autocracia(s)",
+     "u": "https://drive.google.com/file/d/1DpFMLeumdDtEJwocWOjDi3fUSx7o5zeI/view"
+    }
+   ],
+   "leituras": [
+    {
+     "t": "What Democracy Is… and Is Not – Schmitter e Karl (PT, obrigatório)",
+     "u": "https://drive.google.com/file/d/1wkYcdO0fDDP23hRXIUqdF4Kg1w1nCgKc/view",
+     "tipo": "obrigatório"
+    },
+    {
+     "t": "Conceptualising and measuring democracy (secundário)",
+     "u": "https://drive.google.com/file/d/1ev7o_6F5-8xIXUCtPUZcAdJ1Xi54OY36/view",
+     "tipo": "secundário"
+    }
+   ],
+   "guia": "<p>Um <b>regime político</b> é um sistema de governo: a forma de organizar as relações entre governantes e governados. Regime ≠ governo: os governos mudam por eleições; os regimes só mudam por revoluções ou intervenções militares. Distinguem-se pelas regras de acesso ao poder e de prestação de contas (Schmitter e Karl, 1991).</p><h4>Democracia (Schmitter e Karl, 1991)</h4><p>Conceito contestado. Definição mínima: <i>by the people, for the people</i>. Definição elaborada: «sistema de governação no qual os governantes são <b>responsabilizados</b> pelas suas ações na <b>esfera pública</b> pelos <b>cidadãos</b>, agindo indiretamente em seu nome, através da <b>competição</b> e <b>cooperação</b> dos seus <b>representantes eleitos</b>.»</p><ul><li><b>Esfera pública</b>: normas e escolhas coletivas vinculativas, apoiadas na coerção do Estado.</li><li><b>Cidadãos</b>: só há cidadãos na medida em que o regime é democrático (voto, participação).</li><li><b>Competição</b>: vários canais para expressar interesses. <b>Cooperação</b>: é preciso cooperar (partidos, associações) para competir.</li></ul><p>Dois princípios base: <b>legitimidade</b> (consentimento: não concordamos com todas as decisões, mas aceitamos o direito de as tomar) e <b>responsabilização</b> (eleições, greves, manifestações).</p><p>A democracia <b>não é</b> necessariamente mais eficiente economicamente ou administrativamente, mais ordeira ou mais igualitária («tirania da maioria»), nem o «fim da história» de Fukuyama (1992).</p><h4>Tipos (Lührmann, Tannenberg e Lindberg, 2018 – V-Dem)</h4><table><tr><th>Regime</th><th>Característica</th></tr><tr><td>Democracia liberal</td><td>Eleições + direitos individuais, minorias protegidas, igualdade perante a lei, separação de poderes. Ex.: Portugal</td></tr><tr><td>Democracia eleitoral</td><td>Eleições livres, justas e multipartidárias</td></tr><tr><td>Autocracia eleitoral</td><td>Eleições multipartidárias sem liberdades que as tornem livres e justas</td></tr><tr><td>Autocracia fechada</td><td>Sem direito a escolher governantes</td></tr></table><p><b>Autocracia</b>: poder concentrado num centro (pessoa ou grupo), absoluto, sem responsabilização. A legitimidade pode vir de eleições de fachada, de performance (resultados) ou de ideologia; o medo é o meio principal de obediência.</p><p>Os regimes mudam: Portugal foi autocracia (Estado Novo) e é democracia desde o 25 de Abril.</p><!--texto--><h4>Do texto obrigatório: Schmitter e Karl, «O que é a democracia… e o que não é» (1991)</h4>\n<p>A palavra democracia circulava «como uma moeda desvalorizada»; Dahl até tentou substituí-la por «poliarquia». A vaga de transições que começou com a <b>Revolução dos Cravos (1974)</b> e culminou em 1989 levou a uma definição comum e ao abandono de adjetivos como «popular», «guiada» ou «burguesa».</p>\n<p><b>Definição:</b> a democracia política moderna é um sistema de governação em que os <b>governantes são responsabilizados pelos cidadãos</b> pelas suas ações na esfera pública, agindo indiretamente através da competição e cooperação dos seus representantes eleitos. Um <b>regime</b> é o conjunto de padrões que define o acesso aos cargos, quem é admitido ou excluído, as estratégias permitidas e as regras de decisão; tem de estar institucionalizado.</p>\n<ul><li><b>Governantes:</b> todos os regimes os têm; o que distingue os democráticos é como chegam ao poder e como são responsabilizados.</li><li><b>Esfera pública:</b> a liberal quer-na mínima, a social-democrata alarga-a. Nenhuma é mais democrática do que a outra.</li><li><b>Cidadãos:</b> o elemento mais característico. As restrições históricas (idade, género, classe, raça, propriedade) foram levantadas, mas as informais persistem.</li><li><b>Competição:</b> a democracia clássica procurava consenso; desde Madison (<i>Federalist Papers</i>) aceita-se a competição entre fações como mal necessário.</li><li><b>Eleitoralismo:</b> a falácia de achar que ter eleições basta. As eleições são intermitentes; entre elas os cidadãos agem através de associações, movimentos e outros canais.</li><li><b>Maioria:</b> quando números e intensidades colidem, protegem-se as minorias com declarações de direitos, federalismo, consociacionalismo ou neocorporativismo. «Os votos contam-se, as influências pesam-se.»</li><li><b>Cooperação e sociedade civil</b> (Tocqueville): grupos autónomos limitam os governantes e formam melhores cidadãos.</li><li><b>Representantes:</b> a questão não é se há elite política, mas como é escolhida e responsabilizada.</li></ul>\n<p><b>Condições procedimentais mínimas (Dahl, 7):</b> decisões controladas por eleitos; eleições frequentes e justas; sufrágio quase universal; direito de se candidatar; liberdade de expressão; fontes alternativas de informação; liberdade de associação. Schmitter e Karl acrescentam duas: <b>(8)</b> os eleitos governam sem veto de não eleitos (militares, burocratas; ex.: América Central) e <b>(9)</b> o sistema é <b>autogovernado</b>, sem depender de atores externos (Porto Rico, Estados Bálticos). São condições necessárias, mas não suficientes.</p>\n<p><b>Princípios que a tornam viável:</b> <b>consentimento contingente</b> (quem ganha não usa a vitória para impedir os derrotados de competir no futuro; quem perde aceita as decisões dos vencedores) e <b>incerteza limitada</b> (não se sabe quem ganha, mas há regras sobre o que é possível). A cultura cívica é mais um produto do que um produtor da democracia.</p>\n<p><b>Como as democracias diferem</b> (não são parte da definição, servem para distinguir subtipos): consenso, participação, acesso, capacidade de resposta, regra da maioria, soberania parlamentar, governo de partido, pluralismo, federalismo, presidencialismo, freios e contrapesos. Meter tudo isto na definição seria confundir o sistema americano com o modelo universal.</p>\n<p><b>O que a democracia não é:</b> não é necessariamente mais <b>eficiente economicamente</b> (sobretudo na transição: fuga de capitais), nem mais <b>eficiente administrativamente</b> (mais atores a consultar), nem mais <b>ordeira, consensual ou estável</b>, nem tem necessariamente economias mais <b>abertas</b> (muitas democracias consolidadas foram protecionistas). A liberdade económica neoliberal não é sinónimo de liberdade política. O que se pode esperar: instituições que competem pacificamente e canalizam os conflitos, e a capacidade de mudar as regras por consenso.</p>",
+   "conceitos": [
+    [
+     "Regime político",
+     "Forma de organizar as relações entre governantes e governados; mais estável do que o governo."
+    ],
+    [
+     "Legitimidade democrática",
+     "Consentimento com as regras do jogo e com o direito dos governantes a decidir."
+    ],
+    [
+     "Responsabilização",
+     "Capacidade dos governados de responsabilizar os governantes (eleições, greves, manifestações)."
+    ],
+    [
+     "Autocracia eleitoral",
+     "Regime com eleições multipartidárias mas sem as liberdades que as tornariam livres e justas."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "cp5a",
+     "tipo": "mc",
+     "enunciado": "Um país realiza eleições multipartidárias, mas os jornalistas da oposição são presos e as manifestações proibidas. Segundo a tipologia V-Dem, é…",
+     "opcoes": [
+      "uma democracia eleitoral",
+      "uma democracia liberal",
+      "uma autocracia eleitoral",
+      "uma autocracia fechada"
+     ],
+     "correta": 2,
+     "explicacao": "Há eleições multipartidárias, mas faltam as liberdades que as tornariam livres e justas."
+    },
+    {
+     "id": "cp5b",
+     "tipo": "mc",
+     "enunciado": "Para Schmitter e Karl, a legitimidade democrática assenta sobretudo…",
+     "opcoes": [
+      "no crescimento económico",
+      "no consentimento com as regras do jogo",
+      "na concordância com todas as decisões",
+      "na força das instituições militares"
+     ],
+     "correta": 1,
+     "explicacao": "Não precisamos de concordar com todas as decisões, mas sim com o direito que os governantes têm de as tomar."
+    },
+    {
+     "id": "cp5c",
+     "tipo": "mc",
+     "enunciado": "Qual afirmação Schmitter e Karl <b>rejeitam</b>?",
+     "opcoes": [
+      "A democracia assenta na responsabilização dos governantes.",
+      "Os representantes eleitos fazem a maior parte do trabalho.",
+      "A democratização traz necessariamente crescimento económico.",
+      "Só há cidadãos na medida em que o regime é democrático."
+     ],
+     "correta": 2,
+     "explicacao": "A democracia não é necessariamente mais eficiente economicamente, nem traz por si só paz social ou o «fim da história»."
+    },
+    {
+     "id": "cp5d",
+     "tipo": "mc",
+     "enunciado": "Qual é a diferença entre regime e governo?",
+     "opcoes": [
+      "Não há diferença.",
+      "O regime é o sistema de governo e perdura; o governo muda com eleições.",
+      "O governo é mais estável do que o regime.",
+      "O regime só existe em democracias."
+     ],
+     "correta": 1,
+     "explicacao": "Em Portugal o regime democrático é estável; os governos mudam a cada legislatura."
+    },
+    {
+     "id": "cp5e",
+     "tipo": "aberta",
+     "pontos": 6,
+     "enunciado": "Explique a definição de democracia de Schmitter e Karl (1991) e os dois princípios em que assenta. Distinga democracia liberal de democracia eleitoral.",
+     "criterios": [
+      "Democracia como conceito contestado / regime político",
+      "Definição de Schmitter e Karl com os seus elementos (esfera pública, cidadãos, competição, cooperação, representantes)",
+      "Legitimidade (consentimento)",
+      "Responsabilização (eleições, greves, manifestações)",
+      "Democracia eleitoral: eleições livres, justas e multipartidárias",
+      "Democracia liberal: + direitos individuais, minorias, igualdade perante a lei, separação de poderes"
+     ],
+     "modelo": "<p>A democracia é um conceito contestado e um tipo de regime político. Schmitter e Karl definem-na como o sistema de governação em que os governantes são <b>responsabilizados</b> pelas suas ações na <b>esfera pública</b> pelos <b>cidadãos</b>, que agem indiretamente através da <b>competição e cooperação</b> dos seus <b>representantes eleitos</b>. Assenta em dois princípios: a <b>legitimidade</b>, que vem do consentimento com as regras do jogo (aceitamos o direito de o governo decidir, mesmo discordando das decisões), e a <b>responsabilização</b>, isto é, a capacidade de os governados punirem ou pressionarem os governantes por eleições, greves ou manifestações. Segundo Lührmann, Tannenberg e Lindberg, uma <b>democracia eleitoral</b> garante eleições livres, justas e multipartidárias; uma <b>democracia liberal</b> acrescenta direitos individuais, proteção das minorias, igualdade perante a lei e separação de poderes, como em Portugal.</p>"
+    },
+    {
+     "id": "cp5t1",
+     "tipo": "mc",
+     "enunciado": "O que é o «eleitoralismo», segundo Schmitter e Karl?",
+     "opcoes": [
+      "Votar sempre no mesmo partido",
+      "A falácia de que a mera realização de eleições basta para haver democracia",
+      "O sistema eleitoral proporcional",
+      "A abstenção"
+     ],
+     "correta": 1,
+     "explicacao": "As eleições são centrais mas intermitentes; a democracia tem muitos outros canais."
+    },
+    {
+     "id": "cp5t2",
+     "tipo": "mc",
+     "enunciado": "Qual destas é uma das duas condições que Schmitter e Karl acrescentam às sete de Dahl?",
+     "opcoes": [
+      "Haver um presidente eleito",
+      "Os eleitos exercem os seus poderes sem veto de funcionários não eleitos (ex.: militares)",
+      "Existir federalismo",
+      "A economia ser de mercado"
+     ],
+     "correta": 1,
+     "explicacao": "A outra é o sistema ser autogovernado, sem restrições de um sistema político externo."
+    },
+    {
+     "id": "cp5t3",
+     "tipo": "mc",
+     "enunciado": "«Consentimento contingente» significa que…",
+     "opcoes": [
+      "todos concordam com as políticas",
+      "os vencedores não impedem os derrotados de competir no futuro e os derrotados aceitam as decisões dos vencedores",
+      "o povo consente tudo o que o governo faz",
+      "só há democracia com unanimidade"
+     ],
+     "correta": 1,
+     "explicacao": "É acompanhado da incerteza limitada: não se sabe quem ganha, mas há regras."
+    },
+    {
+     "id": "cp5t4",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "Segundo Schmitter e Karl, o que é que a democracia NÃO é? Explique pelo menos três pontos.",
+     "criterios": [
+      "Não é necessariamente mais eficiente economicamente",
+      "Nem administrativamente",
+      "Nem mais ordeira/estável/consensual",
+      "Nem tem economias necessariamente mais abertas; liberdade económica ≠ liberdade política"
+     ],
+     "modelo": "<p>Os autores avisam contra esperar demasiado da democracia. Não é necessariamente mais eficiente economicamente: o crescimento e o investimento podem não ser melhores, sobretudo na transição, quando as elites reagem com fuga de capitais. Não é necessariamente mais eficiente administrativamente, porque há mais atores a consultar e a satisfazer. Não é necessariamente mais ordeira ou estável, porque a liberdade permite protestar e as novas regras são testadas e contestadas. E não tem necessariamente economias mais abertas: muitas democracias consolidadas foram protecionistas, e a liberdade económica neoliberal não é sinónimo de liberdade política. O que se pode esperar é que as instituições canalizem os conflitos de forma pacífica e que as regras possam ser mudadas por consenso.</p>"
+    }
+   ]
+  },
+  {
+   "id": "cp6",
+   "titulo": "Crise da democracia",
+   "aula": "Aula 7",
+   "min": 60,
+   "slides": [
+    {
+     "t": "Aula 7 – Crise da democracia",
+     "u": "https://drive.google.com/file/d/1PgYjffQVT7WlIIEHY8cbBoFjKcnAbvcD/view"
+    }
+   ],
+   "leituras": [
+    {
+     "t": "Democratic Backsliding – Nancy Bermeo (PT, obrigatório)",
+     "u": "https://drive.google.com/file/d/1xzbDM9lkmpQJQbsgEQPIkJwBiF_MQhoh/view",
+     "tipo": "obrigatório"
+    },
+    {
+     "t": "How Democracies Die – Levitsky e Ziblatt (secundário)",
+     "u": "https://drive.google.com/file/d/1ECUEymfdBmTSwXbgCLQzWrGyoa64xBAV/view",
+     "tipo": "secundário"
+    }
+   ],
+   "guia": "<p>Os regimes tendem a ser estáveis mas podem mudar. Como passa uma democracia a autocracia? Bermeo (2016) compara as formas antigas com as atuais.</p><table><tr><th>Antigamente (súbito)</th><th>Hoje (gradual, por dentro das instituições)</th></tr><tr><td><b>Golpe de Estado</b>: militares ou elites destituem ilegalmente o executivo. Ex.: Marcha sobre Roma (1922), Portugal (1926), Chile/Pinochet (1973), Argentina (1976).</td><td><b>Golpe «promissor»</b>: apresenta-se como defesa da democracia e promete eleições rápidas, que raramente acontecem. Ex.: Gâmbia (1994), Paquistão (1999), Fiji (2006): mais de 6 anos até eleições.</td></tr><tr><td><b>Golpe interno</b>: o executivo eleito suspende a Constituição e acumula poder de uma vez. Ex.: Yeltsin dissolve o Parlamento (Rússia, 1993).</td><td><b>Engrandecimento do executivo</b>: governos eleitos enfraquecem os controlos um a um, por vias legais. Ex.: Erdoğan/AKP na Turquia (imprensa, nomeação de juízes do Tribunal Constitucional).</td></tr><tr><td><b>Fraude eleitoral</b> no dia da votação (enchimento de urnas). Ex.: Rússia 2018, Geórgia 2024.</td><td><b>Manipulação estratégica de eleições</b>: inclinar o campo de jogo muito antes do voto (media, fundos públicos, excluir candidatos, mudar regras).</td></tr></table><p>Todos estes eventos atacam os dois pilares da democracia: <b>legitimidade</b> e <b>responsabilização</b>. O perigo atual é a erosão ser quase impercetível: não há um momento em que se «cruze a linha».</p><h4>Levitsky e Ziblatt (2018): quatro sinais de alerta</h4><p>Um político que (1) rejeita as regras democráticas (ex.: não aceitar resultados eleitorais); (2) nega a legitimidade dos adversários; (3) tolera ou encoraja a violência; (4) mostra vontade de restringir liberdades civis dos adversários e dos media. Exemplo de aula: Trump (2020, 6 de janeiro).</p><h4>Retrocesso democrático (<i>democratic backsliding</i>)</h4><p>Processo pelo qual os Estados se tornam gradualmente menos democráticos, com concentração de poder no executivo e erosão das normas. O V-Dem (531 indicadores, 175 países) mostra o aumento da mobilização pró-autocrática desde 2020 e, em Portugal, mais polarização (de 0 em 2020 para 2 em 2024) e menos deliberação.</p><p><b>Polarização</b>: <i>ideológica</i> (distância entre opiniões sobre questões substantivas) e <i>afetiva</i> («nós contra eles»; o outro partido é uma ameaça). Ambas comprometem a responsabilização: os eleitores perdoam violações das normas ao seu lado.</p><!--texto--><h4>Do texto obrigatório: Nancy Bermeo, «Sobre o retrocesso democrático» (2016)</h4>\n<p>A ciência política estudou muito <i>porque</i> caem as democracias e pouco <i>como</i> caem. <b>Retrocesso democrático</b> é o enfraquecimento ou a eliminação, <b>por parte do Estado</b>, de qualquer das instituições políticas que sustentam uma democracia existente. O termo é amplo («como um velho baú de viagem»: pesado, mas cheio de coisas úteis). Pode levar ao colapso total (mudança rápida e radical) ou a regimes híbridos (mudança gradual e circunscrita).</p>\n<table><tr><th>Formas em declínio</th><th>Formas em crescimento</th></tr>\n<tr><td><b>Golpes de Estado clássicos</b> (militares ou elites derrubam o executivo, por tempo indeterminado): a probabilidade caiu muito desde os anos 60</td><td><b>Golpes promissórios:</b> o golpe apresenta-se como defesa da democracia e promete eleições. Passaram de 35% dos golpes bem-sucedidos antes de 1990 para 85% depois. Ex.: Haiti 1991 («uma correção do processo democrático»), Gâmbia (Jammeh ganha em 2001), Fiji (Bainimarama ganha em 2014), Honduras 2009, Mali, Madagáscar, Tailândia (eleições em 2007 e novo golpe em 2014). Metade das eleições pós-golpe aceitáveis foram ganhas pelos golpistas; só o Lesoto melhorou</td></tr>\n<tr><td><b>Golpes executivos</b> (autogolpes: o eleito suspende a Constituição de uma vez): Fujimori no Peru (1992), Bielorrússia, Arménia, Zâmbia, Haiti; entre 2000 e 2013 só o Níger</td><td><b>Agigantamento do poder executivo:</b> o eleito enfraquece, um a um, os controlos sobre o seu poder, por vias <b>legais</b> (referendos, assembleias constituintes, maiorias). Ex.: <b>Erdoğan</b> (leis contra jornalistas, Gezi, referendo de 2010 dá ao presidente 14 dos 17 juízes constitucionais, 3000 juízes afastados); <b>Correa</b> no Equador (Assembleia Constituinte, 73% dos lugares, fim dos limites de mandato, leis dos media); também Wade (Senegal), Yanukovych (Ucrânia), Chávez, Orbán</td></tr>\n<tr><td><b>Fraude no dia das eleições</b> (enchimento de urnas): «hoje só os amadores roubam eleições no dia das eleições»</td><td><b>Manipulação estratégica das eleições:</b> inclinar o terreno muito antes do dia: limitar o acesso aos media, usar fundos públicos, excluir candidatos, dificultar o registo, controlar as comissões eleitorais, mudar regras, assediar opositores. Cresceu com a observação internacional</td></tr></table>\n<p><b>Desafios:</b> as democracias hoje <b>erodem-se</b> mais do que colapsam; a erosão gradual não tem uma «faísca» que mobilize, e os defensores (juristas, jornalistas, ONG) são enquadrados como interesses especiais ou agentes estrangeiros. Os retrocessos são <b>respostas racionais</b> a incentivos (os três antecessores de Correa foram afastados antes do fim do mandato) e, ironicamente, provam o sucesso parcial da promoção da democracia (as sanções reduziram os golpes, e por isso os golpistas «prometem»). São <b>ambíguos</b>: legitimados por eleições, maiorias e leis; por vezes com apoio popular ou até com agenda democratizante (grupos indígenas andinos).</p>\n<p><b>Boas notícias:</b> a mudança gradual preserva instituições que se podem corrigir umas às outras (Venezuela 2015: a oposição ganha uma supermaioria; Correa anuncia que não se recandidata). E quando há colapso, as autocracias sucessoras duram menos e são menos autoritárias.</p>",
+   "conceitos": [
+    [
+     "Retrocesso democrático",
+     "Perda gradual de qualidade democrática, com concentração de poder no executivo e erosão das normas."
+    ],
+    [
+     "Engrandecimento do executivo",
+     "Governos eleitos enfraquecem os controlos ao seu poder através de canais legais."
+    ],
+    [
+     "Polarização afetiva",
+     "Grau em que eleitores de partidos opostos se detestam e desconfiam uns dos outros."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "cp6a",
+     "tipo": "mc",
+     "enunciado": "Um governo com maioria absoluta aprova, ao longo de anos, leis que lhe permitem nomear a maioria dos juízes do Tribunal Constitucional. Segundo Bermeo, isto é…",
+     "opcoes": [
+      "um golpe de Estado interno",
+      "engrandecimento do executivo",
+      "fraude eleitoral",
+      "um golpe de Estado promissor"
+     ],
+     "correta": 1,
+     "explicacao": "É gradual, sem substituição do governo, e feito por canais legais. O golpe interno é súbito e suspende a Constituição."
+    },
+    {
+     "id": "cp6b",
+     "tipo": "mc",
+     "enunciado": "Qual é a principal diferença entre fraude eleitoral e manipulação estratégica de eleições?",
+     "opcoes": [
+      "A fraude é feita pela oposição.",
+      "A manipulação ocorre muito antes do voto e raramente viola a lei de forma óbvia.",
+      "A manipulação só acontece em autocracias fechadas.",
+      "Não há diferença."
+     ],
+     "correta": 1,
+     "explicacao": "A fraude acontece no dia (falsificar contagens); a manipulação inclina o campo de jogo antes, de forma que as eleições não pareçam fraudulentas."
+    },
+    {
+     "id": "cp6c",
+     "tipo": "mc",
+     "enunciado": "Qual destes <b>não</b> é um dos quatro sinais de alerta de Levitsky e Ziblatt?",
+     "opcoes": [
+      "Rejeitar as regras democráticas do jogo",
+      "Negar a legitimidade dos adversários",
+      "Propor aumentar impostos",
+      "Tolerar ou encorajar a violência"
+     ],
+     "correta": 2,
+     "explicacao": "Uma política fiscal não ameaça a democracia. Os outros três são sinais, tal como restringir liberdades civis dos adversários."
+    },
+    {
+     "id": "cp6d",
+     "tipo": "mc",
+     "enunciado": "O golpe militar de 1973 no Chile é um exemplo de…",
+     "opcoes": [
+      "golpe de Estado clássico",
+      "golpe promissor",
+      "engrandecimento do executivo",
+      "golpe interno"
+     ],
+     "correta": 0,
+     "explicacao": "Militares derrubaram ilegalmente o governo eleito de Allende, sem promessa credível de eleições."
+    },
+    {
+     "id": "cp6e",
+     "tipo": "aberta",
+     "pontos": 10,
+     "enunciado": "Nancy Bermeo notou em 2016 como «os e as académicos/as têm dedicado muita atenção a explicar as razões pelas quais as democracias se desmoronam, mas o trabalho sistemático e explicitamente comparativo sobre a forma exata sobre como é que isso acontece tem sido menos comum.» À luz do seu comentário, reflita sobre o conceito de Democracia, bem como sobre as formas exatas como esta pode e/ou tem vindo a desmoronar-se nos dias de hoje.",
+     "criterios": [
+      "Democracia é um regime político e um conceito contestado",
+      "Legitimidade e responsabilização como bases da democracia",
+      "Antigamente: golpes de Estado, golpes internos e fraude eleitoral",
+      "Hoje as formas são diferentes: graduais e por dentro das instituições",
+      "Golpes de Estado promissores (com exemplo real)",
+      "Engrandecimento dos governos (com exemplo real)",
+      "Manipulação de eleições (com exemplo real)"
+     ],
+     "modelo": "<p>A democracia é um <b>regime político</b> e um <b>conceito contestado</b>. Schmitter e Karl definem-na como o sistema em que os governantes são responsabilizados pelos cidadãos através da competição e cooperação de representantes eleitos, e apoiam-na em dois pilares: a <b>legitimidade</b>, baseada no consentimento com as regras do jogo, e a <b>responsabilização</b> dos governantes.</p><p>Historicamente, as democracias morriam de forma súbita e evidente: por <b>golpes de Estado</b> (Chile, 1973), por <b>golpes internos</b>, em que o executivo eleito suspende a Constituição (Yeltsin, 1993), ou por <b>fraude eleitoral</b> no dia do voto (Rússia, 2018). Bermeo mostra que estas formas são hoje menos comuns: a morte da democracia é gradual e acontece por dentro das instituições, pela mão de líderes eleitos.</p><p>Há três formas atuais. Os <b>golpes promissores</b> apresentam-se como defesa da legalidade e prometem eleições rápidas, que tardam: na Gâmbia (1994) e nas Fiji (2006) passaram mais de seis anos. O <b>engrandecimento do executivo</b> enfraquece os controlos um a um por canais legais: Erdoğan usou maiorias parlamentares para limitar a imprensa e nomear juízes do Tribunal Constitucional. A <b>manipulação estratégica de eleições</b> inclina o campo de jogo muito antes do voto, com acesso desigual aos media, uso de fundos públicos ou exclusão de candidatos, sem fraude evidente. O perigo comum é a erosão ser quase impercetível e atingir a legitimidade e a responsabilização sem um momento claro de rutura, o que se agrava com a polarização afetiva, que leva os eleitores a perdoar violações das normas ao seu próprio lado.</p>"
+    },
+    {
+     "id": "cp6t1",
+     "tipo": "mc",
+     "enunciado": "Um golpe promissório é…",
+     "opcoes": [
+      "um golpe que promete eleições e apresenta-se como defesa da democracia",
+      "um golpe feito pelo próprio presidente eleito",
+      "fraude no dia das eleições",
+      "uma revolução popular"
+     ],
+     "correta": 0,
+     "explicacao": "Passaram de 35% para 85% dos golpes bem-sucedidos depois de 1990."
+    },
+    {
+     "id": "cp6t2",
+     "tipo": "mc",
+     "enunciado": "O que distingue o agigantamento do poder executivo de um golpe executivo?",
+     "opcoes": [
+      "O primeiro é gradual e feito por vias legais; o segundo suspende a Constituição de uma só vez",
+      "O primeiro é feito por militares",
+      "O segundo é sempre apoiado por referendo",
+      "Não há diferença"
+     ],
+     "correta": 0,
+     "explicacao": "Ex.: Erdoğan e Correa (agigantamento) vs Fujimori em 1992 (golpe executivo)."
+    },
+    {
+     "id": "cp6t3",
+     "tipo": "mc",
+     "enunciado": "Porque é que a fraude no dia das eleições diminuiu, segundo Bermeo?",
+     "opcoes": [
+      "Porque as democracias são perfeitas",
+      "Porque a observação internacional a tornou mais cara e a batota passou para antes do dia das eleições",
+      "Porque deixou de haver eleições",
+      "Porque o voto passou a ser eletrónico"
+     ],
+     "correta": 1,
+     "explicacao": "A manipulação estratégica preenche o vazio."
+    },
+    {
+     "id": "cp6t4",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Explique, com exemplos, as seis variedades de retrocesso democrático de Nancy Bermeo e as tendências de cada uma.",
+     "criterios": [
+      "Em declínio: golpes clássicos, golpes executivos, fraude no dia das eleições",
+      "Em crescimento: golpes promissórios, agigantamento do executivo, manipulação estratégica",
+      "Exemplos concretos (Fujimori, Erdoğan, Correa, Fiji/Gâmbia/Tailândia)",
+      "Erosão gradual, ambiguidade, legitimação por instituições democráticas"
+     ],
+     "modelo": "<p>Bermeo define retrocesso como o enfraquecimento ou eliminação, pelo Estado, das instituições que sustentam uma democracia. Três formas estão em declínio: os golpes de Estado clássicos, os golpes executivos (o presidente suspende a Constituição de uma vez, como Fujimori no Peru em 1992) e a fraude flagrante no dia das eleições. Três estão a crescer: os golpes promissórios, que prometem eleições e dizem defender a democracia (Gâmbia, Fiji, Tailândia, onde os golpistas acabaram por ganhar ou voltar ao poder); o agigantamento do poder executivo, em que um líder eleito desmonta os controlos por vias legais, como Erdoğan com os juízes e os media ou Correa com a Assembleia Constituinte; e a manipulação estratégica das eleições, que inclina o terreno muito antes do voto. O resultado é que as democracias tendem a erodir-se aos poucos e de forma ambígua, legitimadas pelas próprias eleições e maiorias, o que torna a resistência mais difícil.</p>"
+    }
+   ]
+  },
+  {
+   "id": "cp7",
+   "titulo": "Populismo e democracia",
+   "aula": "Aula 8",
+   "min": 50,
+   "slides": [
+    {
+     "t": "Aula 8 – Populismo e democracia (João Gaio e Silva)",
+     "u": "https://drive.google.com/file/d/11lOtWaW9KvQFPtqX8Aozh-JLDhx1wPxV/view"
+    }
+   ],
+   "leituras": [
+    {
+     "t": "Populism and Democracy – Chapter 6, Mudde e Kaltwasser (PT, obrigatório)",
+     "u": "https://drive.google.com/file/d/131tfqXPa18JhYAAVqegmRUFSOYPOvmcQ/view",
+     "tipo": "obrigatório"
+    }
+   ],
+   "guia": "<p><b>Definição de base (Mudde e Kaltwasser, 2017, do texto obrigatório):</b> o populismo é uma ideologia «fina» que divide a sociedade em dois grupos homogéneos e antagónicos, o <b>«povo puro»</b> e a <b>«elite corrupta»</b>, e defende que a política deve ser a expressão da <b>vontade geral</b> do povo. Por ser «fina», junta-se a uma <b>ideologia anfitriã</b> (de direita ou de esquerda).</p><h4>Uma relação ambígua com a democracia</h4><table><tr><th>Efeitos positivos</th><th>Efeitos negativos</th></tr><tr><td>Dá voz a quem não se sente representado</td><td>Usa a regra da maioria para contornar direitos das minorias</td></tr><tr><td>Mobiliza e integra setores excluídos</td><td>Invoca a soberania popular contra instituições liberais</td></tr><tr><td>Aumenta a resposta a políticas desejadas pelos excluídos</td><td>Cria novas clivagens e dificulta coligações</td></tr><tr><td>Reforça a responsabilização ao politizar temas ignorados</td><td>Moraliza a política e torna o compromisso difícil</td></tr></table><p>O populismo pode ser um <b>corretivo</b> (mais inclusão) ou uma <b>ameaça</b> (menos contestação pública). Depende da consolidação democrática, de estar na oposição ou no governo, e da ideologia anfitriã. Na oposição tende a incluir; no poder tende a erodir freios e contrapesos. Teoria da <b>inclusão-moderação</b>: ao entrar em coligações, adapta-se às instituições.</p><h4>Três dimensões do impacto (Caiani e Graziano, 2022)</h4><ul><li><b>Policies</b> (políticas públicas): políticas nativistas (Hungria, Polónia, Itália); chauvinismo de bem-estar (exclusivista) vs programas universais (inclusivista).</li><li><b>Politics</b> (competição partidária): fragmentação, polarização, declínio dos partidos tradicionais; <b>efeito de contágio</b> nos partidos tradicionais.</li><li><b>Polity</b> (instituições): controlo dos tribunais e reformas constitucionais (Fidesz, PiS); presidencialismo e plebiscitarismo (Chávez, Morales).</li></ul><h4>Que democracia querem os populistas?</h4><p>Privilegiam a <b>dimensão popular</b> (plebiscitos, democracia direta, legitimidade do povo) sobre a <b>dimensão constitucional</b> (mediação, freios e contrapesos, pluralismo). Gaio e Silva (2024): é a <b>ideologia anfitriã</b>, mais do que o populismo, que molda as agendas. O populismo <b>inclusivista</b> (ex.: La France Insoumise) propõe reformas participativas e alarga a cidadania; o <b>exclusivista</b> (ex.: Chega, «IV República», menos deputados, restrições à nacionalidade, contra quotas) propõe reformas restritivas e reforça o executivo. A direita radical populista tende a ser a maior ameaça à democracia liberal.</p><!--texto--><h4>Do texto obrigatório: Huber e Schimpf, «Populismo e democracia: considerações teóricas e empíricas» (cap. 6)</h4>\n<p><i>Nota: na Drive o ficheiro aparece como Mudde e Kaltwasser, mas o capítulo é de Robert Huber e Christian Schimpf, que se apoiam muito no modelo de Mudde e Rovira Kaltwasser (2012).</i></p>\n<p><b>Definição:</b> o populismo é um conjunto de ideias com três elementos: <b>antielitismo</b>, crença numa <b>vontade geral do povo</b> (<i>volonté générale</i>) e uma <b>visão maniqueísta</b> (povo puro vs elite corrupta). Pode ser visto como ideologia de base estreita (Mudde) ou como enquadramento. «Atores populistas» são partidos (Europa) ou líderes (América Latina).</p>\n<ul><li><b>Populista ≠ extremista:</b> os partidos populistas podem ser radicais, mas não são anticonstitucionais; criticam o sistema democrático por dentro. Pappas chega a definir os populistas como os partidos democráticos mas <b>antiliberais</b>.</li><li><b>Conflito com a democracia liberal:</b> a democracia liberal equilibra o governo da maioria com limites antimaioritários (Estado de direito, freios e contrapesos). Os populistas rejeitam os intermediários entre o povo e a decisão e preferem a democracia direta. <b>Urbinati</b> vê o populismo como oposto ao pluralismo, uma forma moderada de fascismo. <b>Müller</b>: os populistas não rejeitam a representação, dizem é que só eles representam o povo verdadeiro. <b>Canovan</b>: a democracia tem um lado pragmático (instituições que medeiam) e um lado redentor («governo do povo, pelo povo, para o povo»); os populistas só olham para o redentor.</li></ul>\n<table><tr><th>Efeitos positivos (corretivo)</th><th>Efeitos negativos (ameaça)</th></tr><tr><td>Trazem questões importantes mas negligenciadas para a agenda; responsabilizam as elites; mobilizam e aumentam a participação; incluem grupos excluídos (indígenas na América Latina); cumprem promessas para chegar ao poder</td><td>No governo minam os freios e contrapesos, que veem como obstáculo à vontade geral (atitude de «tudo vale»); excluem minorias; usam plebiscitos para contornar instituições (Chávez mudou a Constituição assim); dificultam coligações estáveis e compromissos; podem colidir com direitos LGBT, das mulheres e liberdades religiosas</td></tr></table>\n<p><b>Duplo papel:</b> o efeito depende de fatores moderadores: o <b>nível de consolidação democrática</b> do país e o <b>papel</b> do ator (na oposição tende a ser corretivo; no governo, sobretudo numa democracia pouco consolidada, tende a ser ameaça); o <b>tipo de governo</b> (num governo de coligação com mais partidos do que o necessário, o populista é mais contido; em sistemas presidenciais o poder concentra-se); os <b>mandatos consecutivos</b> (os efeitos negativos crescem com o tempo); o <b>apoio público</b> e a percentagem de lugares; e a <b>ideologia hospedeira</b> (de esquerda ou de direita, que limita as propostas).</p>\n<p><b>Medir a democracia:</b> V-Dem (Índice de Democracia Liberal, o mais claro para a democracia liberal), Polity IV (capta mudanças institucionais), UDS (junta vários índices) e Barómetro da Democracia (mais detalhado). Casos: Áustria (FPÖ), Hungria (Fidesz: após 2010 todos os índices descem), Eslováquia (SMER) e Venezuela (Chávez, a partir de 1999). Os índices podem divergir mesmo assentes no mesmo conceito, por isso é preciso saber o que cada um mede.</p>",
+   "conceitos": [
+    [
+     "Populismo (Mudde)",
+     "Ideologia fina que opõe o povo puro à elite corrupta e defende a vontade geral."
+    ],
+    [
+     "Ideologia anfitriã",
+     "Ideologia mais completa (nacionalismo, socialismo) a que o populismo se junta."
+    ],
+    [
+     "Efeito de contágio",
+     "Partidos tradicionais adotam temas e discurso populistas por medo de perder votos."
+    ],
+    [
+     "Plebiscitarismo",
+     "Uso de referendos e eleições como expressão direta da vontade popular, sem mediação."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "cp7a",
+     "tipo": "mc",
+     "enunciado": "Segundo Gaio e Silva (2024), o que molda mais as agendas de reforma democrática dos partidos populistas?",
+     "opcoes": [
+      "O populismo em si",
+      "A ideologia anfitriã",
+      "O sistema eleitoral",
+      "A idade dos eleitores"
+     ],
+     "correta": 1,
+     "explicacao": "As ideologias anfitriãs, mais do que o populismo, explicam se as reformas são inclusivas ou restritivas."
+    },
+    {
+     "id": "cp7b",
+     "tipo": "mc",
+     "enunciado": "A proposta do Chega de reduzir o número de deputados enquadra-se em que dimensão populista?",
+     "opcoes": [
+      "Nativismo",
+      "Antielitismo",
+      "Democracia participativa",
+      "Federalismo"
+     ],
+     "correta": 1,
+     "explicacao": "Limitar regalias e o peso da elite política representativa é antielitismo; as restrições à nacionalidade seriam nativismo."
+    },
+    {
+     "id": "cp7c",
+     "tipo": "mc",
+     "enunciado": "Qual destes é um efeito <b>positivo</b> do populismo na democracia?",
+     "opcoes": [
+      "Moralizar a política",
+      "Politizar temas ignorados pelas elites",
+      "Contornar direitos das minorias",
+      "Dificultar coligações estáveis"
+     ],
+     "correta": 1,
+     "explicacao": "Politizar temas ignorados reforça a responsabilização. Os outros três são efeitos negativos (Mudde e Kaltwasser)."
+    },
+    {
+     "id": "cp7d",
+     "tipo": "mc",
+     "enunciado": "Quando os partidos tradicionais adotam o discurso anti-imigração de um partido populista por medo de perder votos, fala-se de…",
+     "opcoes": [
+      "inclusão-moderação",
+      "efeito de contágio",
+      "plebiscitarismo",
+      "desintermediação"
+     ],
+     "correta": 1,
+     "explicacao": "É o efeito de contágio na dimensão <i>politics</i>, ligado à normalização (mainstreaming)."
+    },
+    {
+     "id": "cp7e",
+     "tipo": "aberta",
+     "pontos": 8,
+     "enunciado": "«O populismo pode ser tanto um corretivo como uma ameaça para a democracia.» Discuta esta afirmação, distinguindo populismo inclusivista e exclusivista e dando exemplos.",
+     "criterios": [
+      "Definição de populismo (povo puro vs elite corrupta; vontade geral; ideologia fina)",
+      "Efeitos positivos (voz aos excluídos, responsabilização)",
+      "Efeitos negativos (minorias, instituições liberais, compromisso)",
+      "Fatores moderadores: oposição vs governo, consolidação, ideologia anfitriã",
+      "Inclusivista: reformas participativas (ex.: LFI)",
+      "Exclusivista: reformas restritivas, reforço do executivo (ex.: Chega, Fidesz, PiS)"
+     ],
+     "modelo": "<p>Para Mudde e Kaltwasser, o populismo é uma ideologia fina que opõe o «povo puro» à «elite corrupta» e exige que a política expresse a vontade geral. Como corretivo, dá voz a grupos que não se sentem representados, mobiliza excluídos e politiza temas ignorados, reforçando a responsabilização. Como ameaça, usa a regra da maioria contra as minorias, invoca a soberania popular contra tribunais e media e moraliza a política, tornando o compromisso difícil. O efeito depende de estar na oposição ou no governo (no poder tende a erodir freios e contrapesos), da consolidação da democracia e da ideologia anfitriã. Gaio e Silva (2024) mostram que o populismo <b>inclusivista</b>, como a La France Insoumise, propõe reformas participativas e alarga a representação; o <b>exclusivista</b>, como o Chega, com a «IV República», a restrição da nacionalidade e a recusa das quotas, propõe reformas restritivas e reforça o executivo, tal como o Fidesz e o PiS fizeram ao controlar os tribunais.</p>"
+    },
+    {
+     "id": "cp7t1",
+     "tipo": "mc",
+     "enunciado": "Quais são os três elementos da definição de populismo usada no texto?",
+     "opcoes": [
+      "Nacionalismo, autoritarismo e xenofobia",
+      "Antielitismo, vontade geral do povo e visão maniqueísta",
+      "Esquerda, direita e centro",
+      "Democracia direta, referendos e plebiscitos"
+     ],
+     "correta": 1,
+     "explicacao": "A ideologia hospedeira (esquerda ou direita) acompanha estes elementos."
+    },
+    {
+     "id": "cp7t2",
+     "tipo": "mc",
+     "enunciado": "Porque é que os partidos populistas não são, teoricamente, extremistas?",
+     "opcoes": [
+      "Porque são pequenos",
+      "Porque não são anticonstitucionais: criticam a democracia por dentro",
+      "Porque são sempre de centro",
+      "Porque não concorrem a eleições"
+     ],
+     "correta": 1,
+     "explicacao": "Os extremistas são antidemocráticos; os populistas são antiliberais."
+    },
+    {
+     "id": "cp7t3",
+     "tipo": "mc",
+     "enunciado": "Segundo Canovan, os populistas privilegiam…",
+     "opcoes": [
+      "o lado pragmático da democracia",
+      "o lado redentor da democracia («governo do povo, pelo povo, para o povo»)",
+      "a separação de poderes",
+      "os tribunais"
+     ],
+     "correta": 1,
+     "explicacao": "Opõem-se às instituições que medeiam, porque travam a vontade geral."
+    },
+    {
+     "id": "cp7t4",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "O populismo é uma ameaça ou um corretivo para a democracia? Fundamente com os argumentos do texto.",
+     "criterios": [
+      "Definição (antielitismo, vontade geral, maniqueísmo)",
+      "Corretivo: agenda, responsabilização, participação, inclusão",
+      "Ameaça: freios e contrapesos, minorias, plebiscitos, coligações",
+      "Duplo papel: depende da consolidação democrática, do papel (oposição/governo), tipo de governo, mandatos, ideologia hospedeira",
+      "Exemplo (Fidesz, Chávez)"
+     ],
+     "modelo": "<p>Os autores rejeitam uma resposta simples. O populismo, entendido como antielitismo, crença numa vontade geral do povo e visão maniqueísta, pode ser corretivo: traz para a agenda temas que as elites ignoravam, responsabiliza-as, mobiliza eleitores e inclui grupos excluídos, como os indígenas na América Latina. Mas também pode ser uma ameaça, sobretudo à democracia liberal: no governo tende a ver os tribunais, os media e os freios e contrapesos como obstáculos à vontade do povo, a excluir minorias e a usar plebiscitos para contornar instituições, como Chávez fez na Venezuela ou o Fidesz na Hungria depois de 2010. Por isso tem um duplo papel, e o efeito depende do grau de consolidação democrática, de estar na oposição ou no governo, do tipo de governo, do número de mandatos e da ideologia hospedeira.</p>"
+    }
+   ]
+  },
+  {
+   "id": "cp8",
+   "titulo": "Políticas públicas",
+   "aula": "Aula 9",
+   "min": 60,
+   "slides": [
+    {
+     "t": "Aula 9 – Políticas públicas",
+     "u": "https://drive.google.com/file/d/1W44nngPpo_WYCjb0Qb3gvD54yU9KniBO/view"
+    }
+   ],
+   "leituras": [
+    {
+     "t": "What is Public Policy – Cairney (PT, obrigatório)",
+     "u": "https://drive.google.com/file/d/1DllMZy3FvSsHQa3I_zXMZpiWj2FE-wkU/view",
+     "tipo": "obrigatório"
+    },
+    {
+     "t": "The policy process at the street level (secundário)",
+     "u": "https://drive.google.com/file/d/1kLSGeGBk77vNuStS6THCErOfdLDRjc3t/view",
+     "tipo": "secundário"
+    }
+   ],
+   "guia": "<p><b>Políticas públicas</b> são conjuntos de normas, legislações e decisões adotadas pelo Estado com o objetivo de assegurar direitos e/ou resolver problemas públicos (Janini e Calegatto, 2018). Ex.: Lei 56/79 (criação do SNS), Lei de Bases do Sistema Educativo, protocolo com a APAV.</p><p>Estudamo-las para perceber porque se tomam certas decisões (lei da nacionalidade, pacote laboral) e também porque <b>não</b> se tomam: a inação também é uma ação (Heclo, 2010). Ex.: crise da habitação.</p><h4>Políticas públicas e poder</h4><p>Poder → Estado → políticas públicas. Qualquer discussão tem de assentar numa análise da natureza do poder no Estado: quem decidiu, quem não decidiu e porquê. <b>Teoria elitista</b>: uma pequena elite decide. <b>Teoria pluralista</b>: vários grupos disputam a decisão.</p><h4>O ciclo (processo sequencial e interdependente)</h4><ol><li><b>Definição do problema</b>: reconhecer que há um problema (não reconhecer também é uma escolha política, ex.: femicídio como crime autónomo, que existe no Brasil e não em Portugal) e definir como. A definição condiciona tudo: habitação como problema de oferta (construir casas) ou de acessibilidade (tetos às rendas, habitação social).</li><li><b>Formulação</b>: discussão interna do Estado; objetivos, custos, efeitos, escolha de instrumentos.</li><li><b>Tomada de decisão</b>: escolha de um caminho, que é a política pública.</li><li><b>Implementação</b>: execução pelas burocracias. <i>Top-down</i> (processo racional e controlável) vs <i>bottom-up</i> (dinâmico; os atores influenciam o resultado).</li><li><b>Avaliação</b>: medir o sucesso (sempre um processo político) e decidir alterar, manter ou terminar. O ciclo recomeça.</li></ol><h4>Burocratas de nível de rua (Lipsky, 1980)</h4><p>Trabalhadores do Estado em contacto direto com o público: médicos, professores, polícias, juízes. Vivem um <b>paradoxo</b>: tratar todos por igual e responder a cada caso, com recursos limitados e necessidades ilimitadas. Isso só é possível com <b>autonomia</b> e <b>discricionariedade</b>.</p><p><b>Coping mechanisms</b>: diminuir a procura (rotinas, estereótipos, triagem, ex.: <i>stop and frisk</i>) e controlar a oferta (redefinir o próprio trabalho, ex.: urgências). Geram <b>divergência de nível de rua</b> (Gofen, 2014): os burocratas são <i>policy takers</i> e <i>policy makers</i>. A discricionariedade é um problema (decisores não eleitos alteram a política) e uma força (adaptar regras gerais a casos concretos).</p><!--texto--><h4>Do texto obrigatório: Cairney, «O que são as políticas públicas? Como devemos estudá-las?» (cap. 2)</h4>\n<p>As políticas públicas importam porque o Estado chega a quase todos os aspetos da vida, mas, como democracia ou poder, são fáceis de reconhecer e difíceis de definir. Cairney não constrói uma definição única; retira pontos-chave: a política pode ser um <b>objetivo</b>, uma <b>decisão</b> ou um <b>resultado</b>; inclui <b>o que os decisores não fazem</b>; e é feita por muitos atores, com ou sem autoridade formal.</p>\n<ul><li><b>Hogwood e Gunn:</b> «política» pode ser um campo (política de saúde), uma intenção («vamos melhorar a saúde»), propostas (manifesto, livro branco), decisões formais (legislação), um programa (leis + pessoal + dinheiro), resultados (mais médicos) ou impactos.</li><li>Manter o <i>status quo</i> é tão política como mudá-lo. Os decisores podem ignorar um tema porque é pouco prioritário, porque não têm meios ou porque enfrentariam oposição (liga-se à 2.ª face do poder).</li><li><b>Instrumentos:</b> despesa pública, sanções económicas (impostos sobre o tabaco), regulação, legislação, informação e campanhas, financiar investigação, mudar organizações, prestar serviços diretamente ou via ONG, etc.</li><li><b>Tipologia de Lowi (1964):</b> políticas <b>regulatórias</b>, <b>distributivas</b>, <b>redistributivas</b> e <b>constituintes</b>; cada tipo tem um estilo político próprio («a política determina a política»).</li><li><b>Medir a mudança</b> depende do instrumento que se olha, do período (curto vs longo prazo), do nível de governo e da forma de interpretar (uma multa de 1 milhão é muito para uma pessoa e pouco para a BP). Daí as <b>narrativas concorrentes</b> sobre a mesma política (a proibição de fumar em espaços públicos pode ser contada como rutura ou como incrementalismo).</li><li><b>Modelos e teorias:</b> o modelo é uma representação simplificada (como um modelo de carro); a teoria diz o que procurar e ajuda a explicar. Ninguém produziu uma teoria única das políticas públicas.</li></ul>\n<p><b>O ciclo de políticas</b> serve para <b>prescrever</b> (como os decisores devem agir) e para <b>descrever</b> (como agem). Fases: definição da agenda → formulação → legitimação → implementação → avaliação → manutenção, sucessão ou cessação. Foi pensado sobretudo para os EUA (legislativo forte, orçamento negociado). Foi substituído por outras teorias porque a realidade não segue fases arrumadas, mas os termos ficaram.</p>\n<p><b>Implementação:</b> há uma <b>lacuna de implementação</b> entre o que os decisores esperam e o que acontece. Condições da implementação «perfeita» (tipo ideal, abordagem top-down): objetivos claros e coerentes; uma teoria válida de causa-efeito; recursos suficientes; funcionários competentes e obedientes (na prática a discricionariedade é inevitável, cf. Lipsky e o <i>street-level</i>); poucas dependências e pontos de veto; apoio de grupos influentes mantido; condições externas que não atrapalhem (crises, envelhecimento). <b>Caso de Oakland</b> (Pressman e Wildavsky): fundos federais para obras públicas contra o desemprego e a agitação racial falharam por materiais não garantidos, demasiados pontos de decisão, dependência de muitas entidades, custos acima do orçamento, quadro jurídico inadequado, objetivos incompatíveis e oposição local.</p>",
+   "conceitos": [
+    [
+     "Política pública",
+     "Normas, leis e decisões do Estado para assegurar direitos e/ou resolver problemas públicos."
+    ],
+    [
+     "Inação",
+     "Não decidir também é uma decisão política (Heclo)."
+    ],
+    [
+     "Burocrata de nível de rua",
+     "Agente do Estado que implementa políticas em contacto direto com o público (Lipsky)."
+    ],
+    [
+     "Discricionariedade",
+     "Margem de escolha entre várias ações possíveis numa situação."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "cp8a",
+     "tipo": "mc",
+     "enunciado": "Um governo decide que a crise da habitação se resolve com tetos às rendas. Em que fase foi tomada a escolha que mais condiciona esta solução?",
+     "opcoes": [
+      "Avaliação",
+      "Definição do problema",
+      "Implementação",
+      "Nenhuma: foi aleatória"
+     ],
+     "correta": 1,
+     "explicacao": "Definir o problema como falta de casas acessíveis (e não falta de casas) conduz a tetos às rendas e habitação social."
+    },
+    {
+     "id": "cp8b",
+     "tipo": "mc",
+     "enunciado": "Uma médica das urgências passa a considerar «urgente» só o que põe a vida em risco, para dar conta dos doentes. É um exemplo de…",
+     "opcoes": [
+      "diminuir a procura",
+      "controlar a oferta",
+      "implementação top-down",
+      "avaliação"
+     ],
+     "correta": 1,
+     "explicacao": "Modificar a perceção do próprio trabalho para o tornar compatível com os recursos é «controlar a oferta» (Lipsky)."
+    },
+    {
+     "id": "cp8c",
+     "tipo": "mc",
+     "enunciado": "Na perspetiva bottom-up da implementação…",
+     "opcoes": [
+      "os formuladores controlam totalmente o resultado",
+      "a implementação é mecânica e racional",
+      "os atores no terreno influenciam o resultado final",
+      "não há burocratas envolvidos"
+     ],
+     "correta": 2,
+     "explicacao": "A implementação é dinâmica e interativa, e não pode ser totalmente controlada por quem formula."
+    },
+    {
+     "id": "cp8d",
+     "tipo": "mc",
+     "enunciado": "Segundo Heclo (2010), a ausência de uma lei sobre femicídio em Portugal é…",
+     "opcoes": [
+      "irrelevante para as políticas públicas",
+      "também uma política pública (a inação é uma ação)",
+      "um problema exclusivamente jurídico",
+      "uma fase de avaliação"
+     ],
+     "correta": 1,
+     "explicacao": "Não reconhecer um problema é uma escolha política e diz-nos quem «se senta à mesa»."
+    },
+    {
+     "id": "cp8e",
+     "tipo": "aberta",
+     "pontos": 10,
+     "enunciado": "Paul Cairney afirmou que «as políticas públicas são importantes porque o campo de ação do Estado se estende a quase todos os aspetos da nossa vida» (2011). À luz desta afirmação, reflita sobre a relevância do estudo das Políticas Públicas para a Ciência Política, não deixando de elaborar sobre as diferentes fases do Processo das Políticas Públicas e a relação que as mesmas têm entre si.",
+     "criterios": [
+      "Definição de políticas públicas (normas, leis, decisões do Estado para assegurar direitos/resolver problemas)",
+      "Exemplos de políticas públicas",
+      "Analisar decisões implica analisar quem as fez (e quem não as fez): teorias do poder elitista e pluralista",
+      "Qualquer discussão sobre políticas públicas tem de assentar numa análise da natureza do poder no Estado",
+      "As cinco fases: identificação do problema, formulação, tomada de decisão, implementação, avaliação",
+      "O processo é cíclico e interdependente"
+     ],
+     "modelo": "<p>As <b>políticas públicas</b> são conjuntos de normas, legislações e decisões adotadas pelo Estado para assegurar direitos ou resolver problemas públicos, como a lei que criou o SNS em 1979 ou a Lei de Bases do Sistema Educativo. Como o Estado intervém em quase todas as áreas da vida, estudá-las é estudar o impacto concreto da política.</p><p>Para a Ciência Política, o seu estudo é inseparável do <b>poder</b>. Analisar uma decisão implica perguntar quem a tomou, quem ficou de fora e porquê; mesmo a inação é uma decisão (Heclo). A resposta depende da teoria do poder: para os <b>elitistas</b>, uma minoria decide; para os <b>pluralistas</b>, vários grupos competem pela decisão.</p><p>O processo tem cinco fases interdependentes. Na <b>definição do problema</b>, reconhece-se e enquadra-se a questão; definir a crise da habitação como falta de casas ou como falta de casas acessíveis leva a soluções diferentes. Na <b>formulação</b>, o Estado estabelece objetivos, custos e instrumentos. Na <b>tomada de decisão</b>, escolhe um caminho. Na <b>implementação</b>, as burocracias executam: numa visão top-down de forma controlada, numa visão bottom-up com influência dos burocratas de nível de rua de Lipsky, que usam a sua discricionariedade e podem gerar divergência face à política formal. Na <b>avaliação</b>, mede-se o sucesso, o que é sempre político, e decide-se manter, alterar ou terminar. Como cada fase depende da anterior e a avaliação devolve o processo à definição do problema, o ciclo é <b>contínuo e interdependente</b>.</p>"
+    },
+    {
+     "id": "cp8t1",
+     "tipo": "mc",
+     "enunciado": "Segundo Cairney, a decisão de um governo de manter o status quo…",
+     "opcoes": [
+      "não é uma política pública",
+      "é tão política como a decisão de mudar",
+      "só conta se for legislada",
+      "é sempre uma não-decisão ilegítima"
+     ],
+     "correta": 1,
+     "explicacao": "As políticas incluem também o que os decisores não fazem."
+    },
+    {
+     "id": "cp8t2",
+     "tipo": "mc",
+     "enunciado": "Na tipologia de Lowi, um imposto progressivo que financia prestações sociais é sobretudo uma política…",
+     "opcoes": [
+      "regulatória",
+      "distributiva",
+      "redistributiva",
+      "constituinte"
+     ],
+     "correta": 2,
+     "explicacao": "Retira recursos a uns grupos para os dar a outros."
+    },
+    {
+     "id": "cp8t3",
+     "tipo": "mc",
+     "enunciado": "A «lacuna de implementação» é…",
+     "opcoes": [
+      "a diferença entre as expectativas dos decisores e o resultado real",
+      "o tempo entre eleições",
+      "a falta de leis",
+      "o défice orçamental"
+     ],
+     "correta": 0,
+     "explicacao": "O caso de Oakland (Pressman e Wildavsky) é o exemplo clássico."
+    },
+    {
+     "id": "cp8t4",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Descreva as fases do ciclo de políticas e explique por que razão foi substituído por outras teorias, dando um exemplo de falha de implementação.",
+     "criterios": [
+      "Fases: agenda, formulação, legitimação, implementação, avaliação, manutenção/sucessão/cessação",
+      "Função prescritiva e descritiva",
+      "Críticas: realidade não segue fases; muitos atores; pensado para os EUA",
+      "Condições da implementação perfeita e caso de Oakland ou outro"
+     ],
+     "modelo": "<p>O ciclo divide o processo em fases: definição da agenda (que problemas merecem atenção), formulação (objetivos, custos, escolha de instrumentos), legitimação (garantir apoio, por exemplo aprovação parlamentar), implementação, avaliação e, por fim, manutenção, sucessão ou cessação. Serve tanto para dizer como os decisores devem agir como para simplificar o estudo de como agem. Foi substituído porque a realidade raramente segue fases ordenadas: há muitos atores, várias fases ao mesmo tempo e o modelo foi pensado para os EUA. Na implementação, por exemplo, a política só resulta se os objetivos forem claros, houver recursos, poucos pontos de veto e apoio mantido. Em Oakland, os fundos federais para criar emprego falharam porque dependiam de demasiadas entidades, os custos derraparam e os objetivos eram incompatíveis.</p>"
+    }
+   ]
+  },
+  {
+   "id": "cp9",
+   "titulo": "Representação política",
+   "aula": "Aula 10",
+   "min": 50,
+   "slides": [
+    {
+     "t": "Aula 10 – Representação política",
+     "u": "https://drive.google.com/file/d/18sta2IRxZpbyyarHQ2pSTDrjd39C1bsa/view"
+    }
+   ],
+   "leituras": [
+    {
+     "t": "Political Representation – Suzanne Dovi (PT, obrigatório)",
+     "u": "https://drive.google.com/file/d/1dI-X1H_Zo94dLk8Bl9fK1y2p1Pa-naGy/view",
+     "tipo": "obrigatório"
+    },
+    {
+     "t": "The Concept of Representation – Introduction, Pitkin (secundário)",
+     "u": "https://drive.google.com/file/d/1J4L7rLVg-SlhOJCTnCHFmkwEXflgT45-/view",
+     "tipo": "secundário"
+    }
+   ],
+   "guia": "<p>A representação política é um <b>conceito contestado</b>. Representar é «tornar presente algo que não está de facto presente» (Pitkin, 1967). Representação política é tornar presentes as vozes, opiniões e perspetivas dos cidadãos na arena política; ocorre quando atores falam, simbolizam, advogam ou agem em nome de outros (Dovi, 2018).</p><h4>Cinco componentes (Dovi)</h4><ol><li>Quem representa (ex.: a Assembleia da República)</li><li>Quem é representado (a população portuguesa)</li><li>O que é representado (interesses, opiniões)</li><li>O contexto (político, institucional)</li><li>O que fica de fora (ex.: os interesses de quem se absteve)</li></ol><p>Duas questões: <b>normativa</b> (como <i>deve</i> ser feita) e <b>empírica</b> (como <i>é</i> feita).</p><h4>Como deve ser feita?</h4><ul><li><b>Delegados</b> (Madison): seguem as preferências expressas dos representados.</li><li><b>Trustees</b> (Burke): seguem o seu próprio juízo sobre o melhor a fazer.</li></ul><p>Exemplo de aula: a AE deve cancelar a sala a um grupo de extrema-direita porque a RGA o votou (delegado) ou decidir com base no programa e nos valores democráticos (trustee)? Pitkin: o paradoxo é irreconciliável e desejável; ambas as posições devem ser preservadas. Por isso, mais útil do que discutir como <i>deve</i> ser feita é olhar para como é <i>efetivamente</i> feita.</p><h4>Como pode ser feita? Os quatro tipos de Pitkin</h4><table><tr><th>Tipo</th><th>O que é</th><th>Exemplo</th></tr><tr><td>Formalística</td><td>Arranjos institucionais: <b>autorização</b> (como chegam ao cargo: eleições, nomeação, tradição) e <b>responsabilização</b> (capacidade de punir)</td><td>Eleições legislativas</td></tr><tr><td>Simbólica</td><td>Significado e reação que o representante provoca nos representados</td><td>Um monarca vs um deputado</td></tr><tr><td>Descritiva</td><td>Semelhança com os representados (aparência, experiências)</td><td>O «squad» de AOC; % de mulheres no parlamento (Ruanda 64%, Portugal ~33%)</td></tr><tr><td>Substantiva</td><td>Defesa ativa dos interesses de um grupo</td><td>Deputado/a que propõe leis sobre violência doméstica</td></tr></table><p>Fatores para haver mais mulheres no parlamento: culturais (igualdade) e institucionais (representação proporcional, quotas, partidos). Efeitos: simbólico, arena mais aberta, mais participação feminina, possíveis efeitos substantivos. Pergunta aberta: quem defende mais os «interesses das mulheres», um deputado homem feminista ou uma deputada antifeminista?</p><!--texto--><h4>Do texto obrigatório: Suzanne Dovi, «Representação política» (Stanford Encyclopedia)</h4>\n<p>O conceito é «enganosamente simples». <b>Pitkin</b> dá a definição mais simples: representar é <b>«tornar presente novamente»</b>: tornar presentes as vozes, opiniões e perspetivas dos cidadãos na decisão política. Mas isto não chega, porque a representação tem dimensões concorrentes e sujeita os representantes a padrões incompatíveis.</p>\n<p><b>Cinco componentes</b> de quase toda a representação: (1) alguém que representa; (2) alguém que é representado; (3) algo que é representado (opiniões, interesses, perspetivas); (4) um contexto; (5) <b>algo que fica de fora</b>.</p>\n<p><b>Delegado vs mandatário (trustee):</b> o delegado segue as preferências dos eleitores (Madison); o mandatário segue o seu próprio juízo do que é melhor. <b>Burke</b> (1790): o Parlamento não é um congresso de embaixadores de interesses hostis, é a assembleia deliberativa de uma nação com um interesse, o do todo. Pitkin defende preservar este paradoxo, salvaguardando a autonomia do representante e a dos representados.</p>\n<table><tr><th>Visão de Pitkin</th><th>O que é</th><th>Pergunta</th><th>Como avaliar</th></tr><tr><td><b>Formalista: autorização</b></td><td>Como o representante obtém o cargo e a legitimidade</td><td>Por que processo adquire poder (eleições)?</td><td>Só se ocupa legitimamente o cargo</td></tr><tr><td><b>Formalista: responsabilização</b></td><td>Capacidade dos eleitores de o punir; a sua capacidade de resposta</td><td>Que sanções existem? Responde às preferências?</td><td>Se pode ser sancionado</td></tr><tr><td><b>Simbólica</b></td><td>O significado que o representante tem para os representados</td><td>Que reação suscita?</td><td>Grau de aceitação</td></tr><tr><td><b>Descritiva</b></td><td>Semelhança com os representados (género, etnia, experiências)</td><td>Parece-se com eles?</td><td>Exatidão da semelhança</td></tr><tr><td><b>Substantiva</b></td><td>As ações em nome e no interesse dos representados</td><td>Promove os seus interesses?</td><td>Se os resultados servem os seus melhores interesses</td></tr></table>\n<p>Pitkin achava a representação descritiva oposta à responsabilização; muitos debates sobre quotas partem daí. O foco na representação formal foi útil na Guerra Fria para distinguir as democracias ocidentais (Plotke).</p>\n<p><b>Novas realidades:</b> globalização, organizações internacionais, ONG e vida associativa obrigam a rever o conceito. <b>Mansbridge</b> distingue várias formas de representação num sistema (promissória, antecipatória, giroscópica, substituta). <b>Disch</b> mostra que as preferências dos eleitores dependem do contexto, o que complica a ideia de simples resposta. A <b>viragem construtivista</b> (Saward, <i>The Representative Claim</i>): os representantes <b>criam e enquadram</b> as identidades e reivindicações dos representados; avalia-se as condições em que se fazem as reivindicações de representação.</p>",
+   "conceitos": [
+    [
+     "Representar (Pitkin)",
+     "Tornar presente algo que não está de facto presente."
+    ],
+    [
+     "Delegado vs trustee",
+     "Seguir as preferências dos representados (Madison) vs seguir o próprio juízo (Burke)."
+    ],
+    [
+     "Representação descritiva",
+     "Semelhança entre representante e representados."
+    ],
+    [
+     "Representação substantiva",
+     "Defesa ativa dos interesses de um grupo."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "cp9a",
+     "tipo": "mc",
+     "enunciado": "A percentagem de mulheres no parlamento é usada como medida de que tipo de representação?",
+     "opcoes": [
+      "Formalística",
+      "Simbólica",
+      "Descritiva",
+      "Substantiva"
+     ],
+     "correta": 2,
+     "explicacao": "Mede a semelhança entre representantes e representados (Hinojosa, 2021)."
+    },
+    {
+     "id": "cp9b",
+     "tipo": "mc",
+     "enunciado": "Um deputado vota contra a vontade da maioria dos seus eleitores porque acredita que é melhor para eles. Atua como…",
+     "opcoes": [
+      "delegado (Madison)",
+      "trustee (Burke)",
+      "representante simbólico",
+      "burocrata de nível de rua"
+     ],
+     "correta": 1,
+     "explicacao": "O trustee segue o seu próprio entendimento sobre a melhor ação."
+    },
+    {
+     "id": "cp9c",
+     "tipo": "mc",
+     "enunciado": "As duas componentes da representação formalística são…",
+     "opcoes": [
+      "semelhança e defesa de interesses",
+      "autorização e responsabilização",
+      "símbolo e significado",
+      "competição e cooperação"
+     ],
+     "correta": 1,
+     "explicacao": "Autorização (como se obtém o cargo) e responsabilização (capacidade de punir)."
+    },
+    {
+     "id": "cp9d",
+     "tipo": "mc",
+     "enunciado": "No exemplo da Assembleia da República, «o que fica de fora» são…",
+     "opcoes": [
+      "os deputados",
+      "os interesses da população que se absteve",
+      "o contexto político nacional",
+      "os interesses da população portuguesa"
+     ],
+     "correta": 1,
+     "explicacao": "É o 5.º componente de Dovi: algo que está a ser deixado de fora."
+    },
+    {
+     "id": "cp9e",
+     "tipo": "aberta",
+     "pontos": 10,
+     "enunciado": "Suzanne Dovi argumentou que «o conceito de representação política é enganadoramente simples: toda a gente parece saber o que é, mas poucos conseguem chegar a um acordo sobre uma definição específica». À luz do supracitado, reflita sobre a natureza e definição do conceito de representação política, bem como sobre os quatro tipos de representação apresentados por Hanna Pitkin (1967).",
+     "criterios": [
+      "Conceito contestado",
+      "Representar é «tornar presente algo que não está de facto presente» (Pitkin)",
+      "Cinco componentes da representação (representante, representado, objeto, contexto, o que fica de fora)",
+      "Como «deve» ser feita: delegados vs trustees; difícil chegar a consenso",
+      "Pitkin: mais útil olhar para como é efetivamente feita",
+      "Representação formalística, simbólica, descritiva e substantiva",
+      "Exemplos autónomos para cada um dos quatro tipos"
+     ],
+     "modelo": "<p>A representação política é um <b>conceito contestado</b>: parece simples, mas não há acordo sobre a sua definição. Pitkin define representar como «tornar presente algo que não está de facto presente», e Dovi descreve a representação política como tornar presentes as vozes e perspetivas dos cidadãos na arena política, sempre que alguém fala ou age em nome de outros.</p><p>Dovi identifica cinco componentes: quem representa (a Assembleia da República), quem é representado (a população), o que é representado (os interesses), o contexto (o sistema político nacional) e o que fica de fora (por exemplo, os interesses de quem se absteve).</p><p>Sobre como a representação <i>deve</i> ser feita não há consenso: para Madison, o representante é um <b>delegado</b> que segue as preferências dos representados; para Burke, um <b>trustee</b> que segue o seu juízo. Pitkin defende que este paradoxo é irreconciliável e até desejável, e que é mais útil olhar para como a representação é <i>efetivamente</i> feita.</p><p>Propõe quatro tipos. A <b>formalística</b> diz respeito aos arranjos institucionais: autorização e responsabilização, como nas eleições legislativas, em que os eleitores escolhem e podem punir os deputados. A <b>simbólica</b> é o significado que o representante tem para os representados, como o rei de Espanha enquanto símbolo de unidade nacional. A <b>descritiva</b> é a semelhança entre representantes e representados: Portugal tem cerca de 33% de mulheres no parlamento, o Ruanda 64%. A <b>substantiva</b> é a defesa ativa dos interesses de um grupo, como uma deputada que propõe tornar o femicídio crime autónomo. As duas últimas nem sempre coincidem, o que levanta a questão de quem defende melhor os interesses das mulheres: um deputado feminista ou uma deputada antifeminista.</p>"
+    },
+    {
+     "id": "cp9t1",
+     "tipo": "mc",
+     "enunciado": "Para Hanna Pitkin, representar é…",
+     "opcoes": [
+      "obedecer aos eleitores",
+      "«tornar presente novamente»",
+      "governar sozinho",
+      "ser eleito"
+     ],
+     "correta": 1,
+     "explicacao": "Tornar presentes as vozes e perspetivas dos cidadãos nas decisões."
+    },
+    {
+     "id": "cp9t2",
+     "tipo": "mc",
+     "enunciado": "Um deputado que vota contra a vontade dos eleitores porque acha que é o melhor para o país age como…",
+     "opcoes": [
+      "delegado",
+      "mandatário (trustee), à maneira de Burke",
+      "representante descritivo",
+      "representante simbólico"
+     ],
+     "correta": 1,
+     "explicacao": "O delegado segue as preferências expressas dos eleitores (Madison)."
+    },
+    {
+     "id": "cp9t3",
+     "tipo": "mc",
+     "enunciado": "As quotas de género nas listas eleitorais procuram sobretudo reforçar a representação…",
+     "opcoes": [
+      "formalista",
+      "simbólica",
+      "descritiva",
+      "de autorização"
+     ],
+     "correta": 2,
+     "explicacao": "Aproximar a composição do parlamento da composição da sociedade."
+    },
+    {
+     "id": "cp9t4",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Explique as quatro visões da representação de Hanna Pitkin com um exemplo para cada.",
+     "criterios": [
+      "Formalista (autorização e responsabilização)",
+      "Simbólica",
+      "Descritiva",
+      "Substantiva",
+      "Exemplos concretos"
+     ],
+     "modelo": "<p>A visão formalista olha para os mecanismos institucionais: a autorização (o deputado ganhou legitimamente as eleições) e a responsabilização (os eleitores podem não o reeleger). A simbólica olha para o que o representante significa para os representados: um Presidente da República que une o país mesmo sem decidir políticas. A descritiva mede a semelhança entre representante e representados: um parlamento com mulheres, jovens ou pessoas racializadas em proporção próxima da sociedade, objetivo das quotas. A substantiva avalia o que o representante faz: se as leis que propõe e vota servem os interesses de quem representa, por exemplo um deputado que defende o aumento do salário mínimo para os trabalhadores do seu círculo. Pitkin considera que as visões são parciais e que o paradoxo da representação deve ser preservado.</p>"
+    }
+   ]
+  },
+  {
+   "id": "cp10",
+   "titulo": "Género e feminismo",
+   "aula": "Aula 11",
+   "min": 40,
+   "slides": [
+    {
+     "t": "Aula 11 – Género e feminismo",
+     "u": "https://drive.google.com/file/d/1cHi5uoizZhihuDfiRag5v6W4auzJq6hy/view"
+    }
+   ],
+   "leituras": [
+    {
+     "t": "Todos Devemos Ser Feministas – Chimamanda Ngozi Adichie (obrigatório)",
+     "u": "https://drive.google.com/file/d/1JDYWyNFTKNfhqTcegbpd2MEMu-zX0T0L/view",
+     "tipo": "obrigatório"
+    },
+    {
+     "t": "Mulheres Invisíveis – Caroline Criado Perez (secundário)",
+     "u": "https://drive.google.com/file/d/1cfOfdceM74FjC0svlDvXoQtlWhtVSymm/view",
+     "tipo": "secundário"
+    }
+   ],
+   "guia": "<p><b>Sexo ≠ género.</b> Sexo: características biológicas (cromossomas, hormonas, órgãos reprodutivos) que levam a atribuir à nascença as categorias homem, mulher ou intersexo (~2%). Género: categoria <b>socialmente construída</b> a partir do sexo; determina o que é esperado, permitido e valorizado. Ex.: fato vs vestido, aperto de mão vs dois beijinhos, «diz quando chegares a casa».</p><p>O género dita <b>normas</b> (como nos devemos comportar: homem confiante e forte, mulher empática e paciente), <b>papéis</b> (profissões: 97% dos construtores são homens; 89% dos cuidadores são mulheres) e <b>relações</b> entre grupos. O género é uma <b>performance</b> constante, estável pela repetição e não por ser inato.</p><p><b>Patriarcado</b>: sistema de dominação masculina baseado na ideia de inferioridade feminina (Conselho da Europa). <b>Feminismo</b>: crença na igualdade social, económica e política entre os sexos; enquanto movimento, luta contra o sexismo, a exploração e a opressão.</p><h4>As vagas</h4><ol><li><b>1848-1920</b>: igualdade política, direito de voto (sufragistas). Nova Zelândia 1893; Portugal 1976 (sufrágio pleno); Arábia Saudita 2015.</li><li><b>1960-1980</b>: direitos sociais, sexuais e reprodutivos; <i>o pessoal é político</i>; violência de género na agenda.</li><li><b>1991-?</b>: Anita Hill acusa Clarence Thomas de assédio; onda difusa (assédio, disparidade salarial, imagem corporal); <b>interseccionalidade</b>, género como performance, direitos trans.</li><li><b>2008(?)-?</b>: #MeToo (Tarana Burke, 2006; explode em 2017 com Weinstein); quebrar a impunidade na violência sexual.</li></ol><h4>Igualdade hoje?</h4><ul><li><b>Económica</b>: <i>gender pay gap</i> de 7% em Portugal e 11% na UE (Eurostat, 2024). Razões: segregação setorial, trabalho não remunerado, <i>glass ceiling</i>, discriminação salarial.</li><li><b>Política</b>: mulheres ocupam ~1/4 dos assentos legislativos; sem direito de voto no Afeganistão, Eritreia e Vaticano.</li><li><b>Social</b>: violência contra as mulheres (psicológica, física, sexual). 1 em cada 3 mulheres já foi vítima de violência de género (OMS, 2024); femicídios em Portugal: 24 em 2025, 30 em 2026 (UMAR).</li></ul><p><b>Liga ao resto da matéria:</b> teoria feminista (aula 2), Estado patriarcal (aula 4), representação descritiva e substantiva das mulheres (aula 10), femicídio como problema não reconhecido (aula 9).</p><!--texto--><h4>Do texto obrigatório: Chimamanda Ngozi Adichie, «Todos Devemos Ser Feministas» (TEDxEuston, 2012)</h4>\n<p>A palavra «feminista» está presa a estereótipos, tal como a imagem de África (a sua palestra anterior era sobre «o perigo de uma só história»). O amigo Okoloma chamou-lhe feminista aos 14 anos como se fosse um insulto. Depois ouviu que as feministas são infelizes e não arranjam marido, que o feminismo é antiafricano e ocidental, e que as feministas odeiam os homens: daí, com ironia, a «feminista feliz africana que não odeia homens e usa batom e saltos para si mesma».</p>\n<p><b>Exemplos que usa (bons para citar):</b></p><ul><li><b>O monitor da turma:</b> teve a melhor nota, mas a professora escolheu um rapaz, porque «era óbvio». Se repetimos uma coisa muitas vezes, torna-se normal (ligação à socialização e à 3.ª face do poder).</li><li><b>O arrumador em Lagos:</b> ela deu a gorjeta e ele agradeceu ao amigo Louis, porque o dinheiro só podia ser do homem.</li><li><b>O hotel:</b> uma nigeriana sozinha é tratada como prostituta; em muitos bares uma mulher só entra acompanhada; nos restaurantes o empregado cumprimenta o homem e ignora-a.</li><li><b>Dados:</b> 52% da população mundial é feminina, mas os cargos de poder são masculinos (Wangari Maathai: quanto mais perto do topo, menos mulheres); lei Lilly Ledbetter nos EUA sobre igualdade salarial.</li><li><b>A raiva:</b> disseram-lhe que o artigo tinha demasiada raiva; a raiva «não fica bem» nas mulheres. Uma gestora que fez o mesmo que o antecessor «durão» foi considerada agressiva.</li><li><b>Ser «querida»:</b> ensina-se as raparigas a agradar e a não discordar; aos rapazes não.</li><li><b>Masculinidade como jaula:</b> ensinamos os rapazes a ter medo do medo e da vulnerabilidade, e que têm de pagar a conta para provar que são homens. Também os rapazes saem prejudicados.</li></ul>\n<p><b>Argumentos centrais:</b> há mil anos fazia sentido que liderasse o mais forte fisicamente; hoje lideram os mais inteligentes, criativos e inovadores, e não há hormonas para isso. A cultura não faz as pessoas, as pessoas fazem a cultura; se a humanidade plena das mulheres não faz parte da cultura, então tem de passar a fazer. Porquê «feminista» e não «direitos humanos»? Porque seria desonesto: apagaria a especificidade de o problema atingir as mulheres <b>enquanto mulheres</b>. <b>Definição:</b> feminista é o homem ou a mulher que reconhece que há um problema de género hoje e que é preciso resolvê-lo.</p>",
+   "conceitos": [
+    [
+     "Género",
+     "Categoria socialmente construída a partir do sexo atribuído à nascença."
+    ],
+    [
+     "Patriarcado",
+     "Sistema de dominação masculina sobre as mulheres."
+    ],
+    [
+     "Gender pay gap",
+     "Diferença entre os rendimentos médios de homens e mulheres."
+    ],
+    [
+     "O pessoal é político",
+     "A experiência individual de uma mulher reflete o sexismo sistémico (2.ª vaga)."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "cp10a",
+     "tipo": "mc",
+     "enunciado": "O lema «o pessoal é político» está associado a que vaga do feminismo?",
+     "opcoes": [
+      "1.ª (1848-1920)",
+      "2.ª (1960-1980)",
+      "3.ª (1991-?)",
+      "4.ª (#MeToo)"
+     ],
+     "correta": 1,
+     "explicacao": "A 2.ª vaga trouxe para a política os direitos sexuais e reprodutivos e a violência de género."
+    },
+    {
+     "id": "cp10b",
+     "tipo": "mc",
+     "enunciado": "Qual destes é um exemplo de norma de género e não de característica de sexo?",
+     "opcoes": [
+      "Ter cromossomas XX",
+      "Produzir testosterona",
+      "Esperar-se que as mulheres sejam «compreensivas»",
+      "Ter órgãos reprodutores femininos"
+     ],
+     "correta": 2,
+     "explicacao": "É uma expectativa social sobre comportamento (norma de género). As outras são características biológicas."
+    },
+    {
+     "id": "cp10c",
+     "tipo": "mc",
+     "enunciado": "A sobrerrepresentação das mulheres em setores mal pagos, como os cuidados, é uma causa do gender pay gap chamada…",
+     "opcoes": [
+      "glass ceiling",
+      "segregação setorial",
+      "discriminação salarial direta",
+      "performance de género"
+     ],
+     "correta": 1,
+     "explicacao": "O glass ceiling refere-se à falta de mulheres em cargos de topo."
+    },
+    {
+     "id": "cp10d",
+     "tipo": "aberta",
+     "pontos": 6,
+     "enunciado": "Distinga sexo de género e explique, com exemplos, se existe hoje igualdade económica, política e social entre homens e mulheres.",
+     "criterios": [
+      "Sexo: características biológicas",
+      "Género: construção social; normas, papéis e relações",
+      "Feminismo como crença na igualdade social, económica e política",
+      "Desigualdade económica: pay gap (PT 7%, UE 11%) e causas",
+      "Desigualdade política: 1/4 dos assentos; países sem voto feminino",
+      "Desigualdade social: violência contra as mulheres, femicídios"
+     ],
+     "modelo": "<p>O <b>sexo</b> refere-se a características biológicas (cromossomas, hormonas, órgãos reprodutivos); o <b>género</b> é a categoria socialmente construída a partir dele, que dita normas, papéis e relações e define o que é esperado de homens e mulheres. O feminismo é a crença na igualdade social, económica e política entre os sexos, e essa igualdade ainda não existe. Na economia, as mulheres ganham em média menos 7% em Portugal e 11% na UE, por segregação setorial, mais trabalho não remunerado, o <i>glass ceiling</i> e discriminação. Na política, ocupam cerca de um quarto dos lugares nos parlamentos e há países onde nem votam (Afeganistão, Eritreia, Vaticano). Na sociedade, uma em cada três mulheres já sofreu violência de género, e em Portugal registaram-se 30 femicídios em 2026.</p>"
+    },
+    {
+     "id": "cp10t1",
+     "tipo": "mc",
+     "enunciado": "Para Adichie, porque não basta falar em «direitos humanos» em vez de feminismo?",
+     "opcoes": [
+      "Porque os direitos humanos não existem na Nigéria",
+      "Porque apagaria a especificidade de o problema atingir as mulheres enquanto mulheres",
+      "Porque o feminismo é contra os direitos humanos",
+      "Porque a ONU não reconhece o feminismo"
+     ],
+     "correta": 1,
+     "explicacao": "Seria fingir que as mulheres não foram excluídas ao longo dos séculos."
+    },
+    {
+     "id": "cp10t2",
+     "tipo": "mc",
+     "enunciado": "O episódio do monitor da turma ilustra sobretudo…",
+     "opcoes": [
+      "que os rapazes têm melhores notas",
+      "como a repetição torna normal a desigualdade",
+      "que a escola nigeriana é má",
+      "a autoridade carismática"
+     ],
+     "correta": 1,
+     "explicacao": "Se só os rapazes são monitores, todos passam a achar «normal» que só um rapaz o possa ser."
+    },
+    {
+     "id": "cp10t3",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "Como é que Adichie define feminista e que exemplos usa para mostrar que a desigualdade de género persiste?",
+     "criterios": [
+      "Definição: homem ou mulher que reconhece o problema de género e quer resolvê-lo",
+      "Exemplos (monitor, arrumador, hotel, restaurante, salários, raiva)",
+      "Ideia de normalização pela repetição",
+      "Homens também prejudicados (masculinidade como jaula)"
+     ],
+     "modelo": "<p>Para Adichie, feminista é o homem ou a mulher que diz que existe um problema de género ainda hoje e que é preciso resolvê-lo. Para o mostrar, conta episódios do quotidiano: teve a melhor nota da turma mas o monitor foi um rapaz, porque isso parecia óbvio à professora; em Lagos, o arrumador agradeceu a gorjeta ao amigo dela, porque o dinheiro só podia ser do homem; num hotel foi tratada como prostituta por estar sozinha; e nos restaurantes os empregados cumprimentam o homem e ignoram-na. Acrescenta dados: as mulheres são 52% da população mas raramente chegam ao topo e ganham menos pelo mesmo trabalho. O argumento central é que aquilo que se repete passa a parecer normal, e que a forma como educamos rapazes e raparigas prende ambos a papéis estreitos.</p>"
+    }
+   ]
+  }
+ ],
+ "antigos": [
+  {
+   "id": "cpT1",
+   "titulo": "1.º teste 2026/27 (19 out)",
+   "url": "https://drive.google.com/file/d/1TdyYS8easGuGuUoLZZ3lt9bY2Ws08Nt5/view",
+   "nota": "3 perguntas, respondes a 2. As grelhas de correção estão em cada pergunta.",
+   "ex": [
+    "cp4f",
+    "cp3g",
+    "cp1e"
+   ],
+   "min": 60,
+   "plano": true
+  },
+  {
+   "id": "cpT2",
+   "titulo": "2.º teste 2026/27 (15 dez)",
+   "url": "https://drive.google.com/file/d/1MO7y0utD8icvtbBSfrN3CqzwLrb5AGoJ/view",
+   "nota": "3 perguntas, respondes a 2. Critérios oficiais do teste.",
+   "ex": [
+    "cp9e",
+    "cp6e",
+    "cp8e"
+   ],
+   "min": 60,
+   "plano": true
+  }
+ ]
+}

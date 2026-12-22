@@ -1,0 +1,2361 @@
+{
+ "id": "eco",
+ "nome": "Introdução à Economia",
+ "curto": "Economia",
+ "docente": "Samuel Cardoso (regente: Ricardo Paes Mamede)",
+ "cor": "#4b3428",
+ "exames": [
+  {
+   "fase": "1.ª época",
+   "data": "2027-01-07",
+   "peso": "100% da nota",
+   "principal": true
+  },
+  {
+   "fase": "2.ª época / melhoria",
+   "data": "2027-01-28",
+   "peso": "100% da nota"
+  }
+ ],
+ "formato": "Exame de 2h15 com cerca de 11 grupos e 20 valores. Mistura três tipos de pergunta: definições curtas (0,5 a 1 valor), contas com fórmula obrigatória (PIB, taxas, balança de pagamentos, multiplicador, dívida) e comentários a afirmações ou a artigos lidos em aula (FT, BCE, Le Monde, Heimberger). As perguntas sobre a bibliografia obrigatória contam.",
+ "dicas": [
+  "Nas contas, <b>escreve sempre a fórmula antes do valor</b>: a cotação conta com isso («Apresenta a fórmula e apura o seu valor»).",
+  "Nos «comenta», a resposta certa é quase sempre «não necessariamente» seguida da condição: inflação, stock vs fluxo, peso no PIB, desencorajados.",
+  "Decora os artigos de aula: H2Whoa (água), Lagarde/Guindos vs Martins e Ferreira (inflação), Heimberger (output gap), FT sobre o défice do Reino Unido, Rigging the Game (China).",
+  "Saldos da balança de pagamentos: BC + BK + BF = 0. Se BC + BK > 0, há capacidade de financiamento e a BF é negativa."
+ ],
+ "slidesTodos": [
+  {
+   "t": "Aulas 1 e 2 – A economia e o económico",
+   "u": "https://drive.google.com/file/d/1-JyC5SRXd4Q7UGpzpOZunJRdS71zIgGd/view"
+  },
+  {
+   "t": "Aula 3 – Famílias",
+   "u": "https://drive.google.com/file/d/1IWt_W1uyEtYAOFAjwnym9qWcE_QTXu_S/view"
+  },
+  {
+   "t": "Aula 4 – Empresas",
+   "u": "https://drive.google.com/file/d/1_TUJ66TRu_nkzDFERuOI70qbZ5i16Yiv/view"
+  },
+  {
+   "t": "Aula 5",
+   "u": "https://drive.google.com/file/d/1qo89OhoVpURt3fyVUOvuFrHfnzR9O2OI/view"
+  },
+  {
+   "t": "Aula 6",
+   "u": "https://drive.google.com/file/d/1QMdfgKLTPfsY2CzLT6PxM8_TmUCHNr6d/view"
+  },
+  {
+   "t": "Aula 7",
+   "u": "https://drive.google.com/file/d/1ifFh99AWnYxDrHV_mRuel2h2M0ZWL82r/view"
+  },
+  {
+   "t": "Aula 8",
+   "u": "https://drive.google.com/file/d/1mJilVolOtBEPc97IuMuKGmxq72aW2a-p/view"
+  },
+  {
+   "t": "Aula 9",
+   "u": "https://drive.google.com/file/d/1w0bGtjPC-9mfed5MXDeaqE9awU3GUjeZ/view"
+  },
+  {
+   "t": "Aula 10",
+   "u": "https://drive.google.com/file/d/1HPePuVb1k2yDwoUlDFsmmBRxPJjPonlv/view"
+  },
+  {
+   "t": "Aula 11",
+   "u": "https://drive.google.com/file/d/1VNzJZtjr1YIMAXNeI06dZPbFIQRrEelt/view"
+  },
+  {
+   "t": "Aula 12",
+   "u": "https://drive.google.com/file/d/1m0fWB9z7b7A5xVzwTDOvLp8DZkkKKWys/view"
+  },
+  {
+   "t": "Aula 13 – Atividade, emprego e desemprego",
+   "u": "https://drive.google.com/file/d/1Bmn4MUjdHjbhmELhZYcN62SUa1qdpRpy/view"
+  },
+  {
+   "t": "Aula 14 – Balança de pagamentos",
+   "u": "https://drive.google.com/file/d/1558fvZxq3lz6pXs1Z6ZPKagvkmKGMYoy/view"
+  },
+  {
+   "t": "Aula 15 – Stocks e fluxos",
+   "u": "https://drive.google.com/file/d/1vbdg_fqzHmvGVpqvPZwQFn2DrbQVwLtt/view"
+  },
+  {
+   "t": "Aula 16 – Causalidade e correlação",
+   "u": "https://drive.google.com/file/d/1Y-sGCBLFrLr3NyUJUnblLA8_ACyRkrqi/view"
+  },
+  {
+   "t": "Aula 17 – Produtividade e competitividade",
+   "u": "https://drive.google.com/file/d/1S0ZPoT-A2DteRK_EEf9IQ9uUC2ZlNnJ7/view"
+  },
+  {
+   "t": "Aula 18 – Orçamento do Estado e dívida pública",
+   "u": "https://drive.google.com/file/d/1aMxTEOt0rmdnOQKPuDzVwxdtxFZMXOJT/view"
+  },
+  {
+   "t": "Aula 19 – Mercados de trabalho",
+   "u": "https://drive.google.com/file/d/1EwVQunRpxlpynGNpXXKLaJEiCKCt5uM8/view"
+  },
+  {
+   "t": "Aula 21 – Mercados financeiros",
+   "u": "https://drive.google.com/file/d/1PnKaetvCQy7i4yN61d_xgr9C3Nt5uCUV/view"
+  }
+ ],
+ "leiturasTodas": [
+  {
+   "t": "Sebenta – Luís Francisco Carvalho, Notas sobre conceitos e indicadores fundamentais",
+   "u": "https://drive.google.com/file/d/1S2usPbmfY22kkBoHZ-XEknn7sKdasoDE/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Ross e Sawhill (1977) – The Family as Economic Unit",
+   "u": "https://drive.google.com/file/d/13owzCIVPi32MCUhzQyjn-AltOi-cZfKC/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Louçã e Mortágua (2021) – Estado (cap. 6)",
+   "u": "https://drive.google.com/file/d/1h3G4XvxRxIopjCf2GSHteVD7o_jXXOIr/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Aulas 7 e 8 – artigo Financial Times",
+   "u": "https://drive.google.com/file/d/1-OrT8WLGmOHV-P5X1b1GrZbvAHSHqPh9/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Aulas 7 e 8 – artigo Público",
+   "u": "https://drive.google.com/file/d/1lN46-y4fr_l7BOkeveCycFr6YqVcLRZ5/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Aula 9 – artigo Financial Times",
+   "u": "https://drive.google.com/file/d/1dNH9FzVBeUsfDLnoYnn38qF60TBqk03n/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Aula 12 – Martins e Ferreira, «Esta inflação não é salarial» (Le Monde Diplomatique)",
+   "u": "https://drive.google.com/file/d/132MW4BG933Ru3Bo0As9AzxbeuUgR85_G/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Aula 14 – FT, défice da balança corrente do Reino Unido",
+   "u": "https://drive.google.com/file/d/1DHbOHXQ2yFZyD4SRxo_0gYZYNf6JaK9V/view",
+   "tipo": "obrigatório"
+  },
+  {
+   "t": "Aula 17 – FT, Europe faces 'competitiveness crisis'",
+   "u": "https://drive.google.com/file/d/1DcMiUMvSp44gBgr-CoBZ00yWs011qqdu/view",
+   "tipo": "obrigatório"
+  }
+ ],
+ "temas": [
+  {
+   "id": "e1",
+   "titulo": "A economia e o económico",
+   "aula": "Aulas 1–2",
+   "min": 30,
+   "guia": "<p>A palavra economia é ambivalente: é <b>objeto de estudo</b> (a produção, distribuição e consumo da riqueza) e <b>ciência social</b>. A definição como objeto deixa coisas de fora (inflação, poupança) e é difícil separar o económico do social.</p><h4>Cinco definições (sai sempre uma)</h4><table><tr><th>Autor</th><th>Definição</th><th>Nota</th></tr><tr><td>John Stuart Mill</td><td>Ocupa-se do humano enquanto ser que deseja obter riqueza e é capaz de julgar a eficácia comparativa dos meios, abstraindo de todos os outros motivos.</td><td>Pressupostos motivacional (só riqueza) e de racionalidade</td></tr><tr><td>Lionel Robbins</td><td>Ciência que estuda o comportamento humano como relação entre fins e meios escassos com usos alternativos.</td><td>Definição hegemónica; economia como escolha; não discute fins</td></tr><tr><td>Paul Samuelson</td><td>Estudo de como as pessoas decidem empregar recursos escassos, com usos alternativos, para produzir bens e os distribuir para consumo, agora ou no futuro.</td><td>Complementa Robbins com produção e consumo</td></tr><tr><td>Geoffrey Hodgson</td><td>Estudo das relações sociais e processos que regem a produção, distribuição e troca dos requisitos da vida humana.</td><td>Crítica à ortodoxia</td></tr><tr><td>Pereira de Moura / Jacob Viner</td><td>«A economia é aquilo que os economistas fazem.»</td><td>Ciência inserida num contexto histórico e institucional; o orador legitima o discurso</td></tr></table><p><b>Críticas</b> às definições dominantes: pressupostos motivacionais (porquê excluir comportamentos não egoístas?) e de racionalidade instrumental (há outras racionalidades, limitações cognitivas, hábito). A economia <b>neoclássica</b> é hegemónica, mas há diversidade. A economia relaciona-se com as outras ciências sociais porque os fenómenos humanos são «fenómenos sociais totais» (ex.: classes sociais estudadas pela economia, sociologia e ciência política).</p>",
+   "conceitos": [
+    [
+     "Definição de Robbins",
+     "Relação entre fins e meios escassos com usos alternativos."
+    ],
+    [
+     "Racionalidade instrumental",
+     "Escolha dos melhores meios para fins pré-determinados."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e1a",
+     "tipo": "mc",
+     "enunciado": "Qual a definição atualmente considerada «hegemónica» da ciência económica?",
+     "opcoes": [
+      "A de John Stuart Mill",
+      "A de Lionel Robbins",
+      "A de Geoffrey Hodgson",
+      "A de Pereira de Moura"
+     ],
+     "correta": 1,
+     "explicacao": "Robbins: comportamento humano como relação entre fins e meios escassos com usos alternativos."
+    },
+    {
+     "id": "e1b",
+     "tipo": "mc",
+     "enunciado": "Em relação a Mill, Robbins…",
+     "opcoes": [
+      "abandona o pressuposto da racionalidade",
+      "mantém a racionalidade mas deixa de discutir os fins",
+      "acrescenta a produção e a distribuição",
+      "define a economia como o que os economistas fazem"
+     ],
+     "correta": 1,
+     "explicacao": "Robbins abdica do pressuposto motivacional (riqueza), mas mantém a racionalidade."
+    },
+    {
+     "id": "e1c",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Apresenta e explica a definição de economia de Francisco Pereira de Moura e Jacob Viner.",
+     "criterios": [
+      "«A Economia é aquilo que os economistas fazem»",
+      "Recusa de uma definição estanque e universal",
+      "Ciência social inserida num contexto histórico, político e institucional em transformação"
+     ],
+     "modelo": "<p>«A economia é aquilo que os economistas fazem.» Em vez de uma definição estanque e universal, assume que a economia é uma ciência social inserida num contexto histórico, político e institucional em permanente transformação: o conhecimento produz-se num contexto, e quem fala legitima o discurso.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "titulo": "Famílias",
+   "aula": "Aula 3",
+   "min": 30,
+   "guia": "<p><b>O que caracteriza a família em termos económicos</b> (pergunta do exame de 2025/26): é a unidade que toma decisões de <b>consumo</b> (com rendimentos de atividade produtiva), de <b>poupança</b>, de <b>participação no mercado de trabalho</b>, e que operacionaliza formas de <b>auto-produção</b> (cuidar dos bebés, limpar a casa). Há grande dispersão de interesses entre famílias, e o conceito choca com a ideia atomística do indivíduo autónomo.</p><p>Definições do INE: família (setor institucional nas contas nacionais), família clássica, núcleo familiar, família institucional.</p><p><b>Porque existem?</b> Perspetiva funcionalista: asseguram a <b>reprodução social</b> (sobrevivência material e replicação de subjetividades e valores; tarefa muitas vezes feita pelos mais desprotegidos). Engels: a monogamia ganha expressão com o capitalismo para transmitir a propriedade privada aos filhos, perpetuando desigualdades. Explicações individuais: custo-benefício, normas sociais, hábito.</p><h4>Ross e Sawhill (1977), The Family as Economic Unit</h4><ul><li>A <b>industrialização</b> levou a família a especializar-se na criação e socialização das crianças.</li><li>Deixou de ser unidade <b>produtora</b> e passou a ser sobretudo <b>distributiva</b>.</li><li>Deixou de ser a instituição central: o <b>status</b> passou a depender da ocupação e não da família de origem.</li><li>Encolheu para o <b>núcleo</b>: já não é preciso uma escala familiar grande.</li></ul><!--leitura--><h4>Ross e Sawhill (1977), lido de ponta a ponta</h4><p>O texto divide a história da família em <b>três fases</b>:</p><ol><li><b>Pré-industrial:</b> tecnologia limitada; quase toda a atividade económica dentro de casa, organizada pelo costume e pela tradição; o estatuto depende do nascimento e da família. A família é uma <b>unidade produtiva</b> e a força física (atributo tipicamente masculino) é essencial para sobreviver.</li><li><b>Industrial</b> (séc. XVIII até hoje): a tecnologia e a especialização levam a produção de casa para a fábrica. O estatuto passa a depender da ocupação. A família especializa-se em ter e socializar crianças e deixa de ser a instituição central. Menos filhos, laços de parentesco mais fracos e passagem da família alargada à <b>nuclear</b> são adaptações: os filhos já não são precisos na quinta nem para garantir a velhice. Mas por dentro a casa continua «primitiva»: papéis definidos pela tradição, divisão arbitrária de tarefas e autoridade do homem.</li><li><b>Uma terceira fase</b> em curso: controlo da reprodução, igualdade entre os sexos e famílias como unidades de <b>consumo</b> (que juntam rendimentos).</li></ol><p><b>A família como unidade distributiva:</b> é ela, e não o Estado, a principal agência que transfere dinheiro de quem trabalha (sobretudo homens) para quem não trabalha (mulheres e crianças dependentes). Nos EUA, em 1970: Estado 74 mil milhões $, caridade 20, <b>família 313</b>. Parte da pobreza persistente vem de famílias que não conseguem cumprir este papel (muitas famílias monoparentais femininas).</p><p>A família distributiva fica obsoleta se (1) a fecundidade cair muito, (2) as oportunidades de emprego das mulheres tirarem justificação económica à divisão de trabalho, e (3) cuidados e tarefas domésticas passarem para instituições especializadas.</p><p><b>Dados:</b> mulheres na força de trabalho passam de 25% (1950) para 43% (1970); mais de metade das casadas com filhos em idade escolar trabalham; a fecundidade cai. O emprego feminino cresce nas «profissões femininas» (colarinho branco) e torna os filhos mais «caros». Cresce a procura de creches, comida pronta e lavandarias, mas os homens quase não assumem tarefas domésticas, o que cria tensão nos casamentos.</p><p><b>Efeito «Joneses»:</b> quando as famílias com dois salários se tornam a norma, a sociedade adapta-se a elas e as famílias de um só salário ficam em desvantagem (1974: 15 000 $ com mulher a trabalhar vs 12 000 $ com um só salário, mesmo ganhando as mulheres cerca de 60% do que ganham os homens). O bem-estar depende tanto do rácio entre quem ganha e quem não ganha como do nível dos salários, e as pessoas decidem pelo rendimento <b>relativo</b>.</p><p><b>Conclusão:</b> com mais independência económica das mulheres, entra-se e sai-se do casamento mais livremente; o divórcio sobe; os casamentos que durarem assentarão mais na satisfação pessoal do que na necessidade económica.</p>",
+   "conceitos": [
+    [
+     "Reprodução social",
+     "Mecanismos pelos quais uma sociedade garante a sua continuidade material e de valores."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e2a",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Elenca três fatores que caracterizam a família em termos económicos.",
+     "criterios": [
+      "Decisões de consumo",
+      "Decisões de poupança",
+      "Decisões sobre participação no mercado de trabalho",
+      "Auto-produção essencial à vida (cuidar, limpar)"
+     ],
+     "modelo": "<p>A família toma decisões de <b>consumo</b>, usando os rendimentos de atividades produtivas; decide quanto <b>poupar</b>; decide se e como os seus membros <b>participam no mercado de trabalho</b>; e assegura formas de <b>auto-produção</b> essenciais à vida, como cuidar das crianças e da casa.</p>"
+    },
+    {
+     "id": "e2b",
+     "tipo": "mc",
+     "enunciado": "Segundo Ross e Sawhill, com a industrialização a família passou a ser sobretudo uma unidade…",
+     "opcoes": [
+      "produtora",
+      "distributiva",
+      "financeira",
+      "política"
+     ],
+     "correta": 1,
+     "explicacao": "Deixou de produzir (a produção passou para as empresas) e passou a distribuir rendimentos entre os membros."
+    },
+    {
+     "id": "e2c",
+     "tipo": "mc",
+     "enunciado": "Para Engels, a monogamia ganhou expressão com o capitalismo porque…",
+     "opcoes": [
+      "aumentava a produtividade",
+      "permitia transmitir a propriedade privada aos filhos",
+      "reduzia as desigualdades de género",
+      "era imposta pelo Estado"
+     ],
+     "correta": 1,
+     "explicacao": "A herança evitava que a riqueza se diluísse na sociedade, perpetuando desigualdades."
+    },
+    {
+     "id": "e2r1",
+     "tipo": "mc",
+     "enunciado": "Segundo Ross e Sawhill, nos EUA em 1970, quem fazia a maior parte das transferências de quem trabalha para quem não trabalha?",
+     "opcoes": [
+      "O Estado",
+      "A caridade privada",
+      "A família",
+      "As empresas"
+     ],
+     "correta": 2,
+     "explicacao": "Família 313 mil milhões $, Estado 74, caridade 20."
+    },
+    {
+     "id": "e2r2",
+     "tipo": "mc",
+     "enunciado": "Qual destas NÃO é uma condição para a família «distributiva» se tornar obsoleta, segundo as autoras?",
+     "opcoes": [
+      "Queda forte da fecundidade",
+      "Mais oportunidades de emprego para as mulheres",
+      "Cuidados e tarefas domésticas passarem para instituições especializadas",
+      "Aumento da autoridade do chefe de família"
+     ],
+     "correta": 3,
+     "explicacao": "As três condições são fecundidade baixa, emprego feminino e externalização das tarefas domésticas."
+    },
+    {
+     "id": "e2r3",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Explique as três fases da família como unidade económica segundo Ross e Sawhill.",
+     "criterios": [
+      "Pré-industrial: unidade produtiva, estatuto pelo nascimento",
+      "Industrial: produção vai para a fábrica, família distributiva e nuclear",
+      "Terceira fase: consumo/pooling, igualdade entre sexos, controlo da reprodução"
+     ],
+     "modelo": "<p>Na fase pré-industrial, quase toda a produção acontecia dentro de casa e era regida pela tradição; a família era uma unidade produtiva e o estatuto social dependia do nascimento. Com a industrialização, a produção passou para as fábricas, o estatuto passou a depender da ocupação e a família especializou-se em criar e socializar as crianças; tornou-se nuclear e sobretudo distributiva, transferindo rendimentos do homem que trabalha para mulheres e filhos dependentes. Na terceira fase, ainda em curso, o controlo da reprodução e o emprego das mulheres apontam para famílias mais iguais, que funcionam como unidades de consumo que juntam rendimentos.</p>"
+    },
+    {
+     "id": "e2r4",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "O que é o efeito «keeping up with the Joneses» aplicado às famílias com dois salários?",
+     "criterios": [
+      "Famílias com dois salários tornam-se a norma",
+      "A sociedade adapta-se (horários, serviços)",
+      "Famílias de um salário ficam em desvantagem relativa",
+      "Decisões pelo rendimento relativo"
+     ],
+     "modelo": "<p>Quando as famílias em que os dois trabalham se tornam a norma, a sociedade ajusta-se a elas (horários, serviços de apoio, habitação), o que torna esse modelo ainda mais atrativo. As famílias com um só salário ficam em desvantagem no nível de vida, porque as pessoas comparam-se pelo rendimento relativo, e é quase impossível acompanhar os vizinhos quando ambos trabalham. Em 1974, a mediana das famílias jovens com mulher empregada era 15 000 $, contra 12 000 $ com um só salário.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "titulo": "Empresas",
+   "aula": "Aula 4",
+   "min": 35,
+   "guia": "<p>A empresa é uma unidade que produz bens e serviços, uma forma de organizar trabalhadores, gestores e proprietários, que combina interesses comuns e conflituantes e onde há <b>assimetria de informação</b>.</p><p><b>Divisão do valor</b> (pergunta de 2024/25): trabalhadores recebem salários; gestores recebem salários e muitas vezes bónus ou ações; proprietários recebem o <b>valor residual</b> (lucro), depois de pagar trabalhadores, gestores, fornecedores, credores e Estado. Por isso, mais lucro pode não beneficiar os trabalhadores.</p><p>Nas grandes empresas há <b>separação entre propriedade e controlo</b>: gestores podem não maximizar o lucro (prestígio, despesas pessoais); os bónus tentam alinhar interesses. Os contratos de trabalho são <b>incompletos</b>.</p><h4>Porque existem empresas?</h4><ul><li>Ganhos da especialização; o mercado não consegue coordenar mini-tarefas; evitar <i>free riding</i>.</li><li><b>Mercado</b>: descentralização do poder. <b>Empresa</b>: concentração de poder e hierarquia.</li><li><b>Contrato no mercado</b>: transfere de forma <i>permanente</i> a propriedade de um bem. <b>Contrato de trabalho</b>: transfere de forma <i>temporária</i> a autoridade sobre as atividades do trabalhador.</li><li>Relações duradouras geram <i>firm-specific assets</i>: interesses comuns.</li><li><b>Herbert Simon</b>: a empresa não é só intermediária entre procura e oferta; o chefe pode alterar tarefas, respondendo à incerteza.</li><li><b>Ronald Coase</b>: a empresa supera o mecanismo de preços (é uma pequena economia planificada, mas privada) e reduz os <b>custos de transação</b>.</li></ul><p><b>Cooperativas</b>: detidas e geridas pelos trabalhadores. Vantagens: menos supervisão, menos desigualdade, menos desemprego em crise. Problemas: financiamento bancário difícil, competir com empresas que otimizam o lucro.</p><p>«A organização dentro da empresa é o funcionamento do mercado no seu estado puro»? <b>Falso</b>: dentro da empresa há hierarquia e planeamento, o contrário do mercado.</p>",
+   "conceitos": [
+    [
+     "Assimetria de informação",
+     "Uma parte tem mais informação relevante do que a outra."
+    ],
+    [
+     "Custos de transação",
+     "Custos de descobrir preços e negociar contratos para cada transação (Coase)."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e3a",
+     "tipo": "mc",
+     "enunciado": "Para Coase, a hierarquia empresarial existe sobretudo para…",
+     "opcoes": [
+      "maximizar o lucro dos acionistas",
+      "reduzir os custos de transação",
+      "aumentar a assimetria de informação",
+      "eliminar o mercado"
+     ],
+     "correta": 1,
+     "explicacao": "Com um único contrato de trabalho evita-se negociar um novo contrato para cada tarefa."
+    },
+    {
+     "id": "e3b",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "«A organização dentro da empresa é o funcionamento do mercado no seu estado puro.» Comenta.",
+     "criterios": [
+      "A frase é incorreta",
+      "Empresa: coordenação, planeamento e hierarquia, contrários à lógica do mercado",
+      "Mercado: descentralização do poder",
+      "Contrato de mercado (permanente, propriedade) vs contrato de trabalho (temporário, autoridade)"
+     ],
+     "modelo": "<p>A frase é incorreta. Dentro da empresa funcionam mecanismos de coordenação e planeamento contrários à lógica do mercado: enquanto o mercado se define, em teoria, pela descentralização do poder, a empresa define-se pela hierarquia. Os contratos no mercado transferem de forma permanente a propriedade de um bem; os contratos de trabalho transferem de forma temporária a autoridade sobre as atividades do trabalhador para proprietários ou gestores. Coase chega a descrever a empresa como uma pequena economia planificada.</p>"
+    },
+    {
+     "id": "e3c",
+     "tipo": "mc",
+     "enunciado": "Os proprietários de uma empresa recebem…",
+     "opcoes": [
+      "um salário fixo",
+      "o valor residual, sob a forma de lucro",
+      "apenas dividendos garantidos",
+      "o mesmo que os gestores"
+     ],
+     "correta": 1,
+     "explicacao": "Recebem o que sobra depois de pagar trabalhadores, gestores, fornecedores, credores e Estado."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "titulo": "Bancos, moeda e crédito",
+   "aula": "Aula 5",
+   "min": 40,
+   "guia": "<p>Os bancos são intermediários financeiros: executam pagamentos, <b>transformam maturidades</b> (recolhem a curto prazo e emprestam a longo prazo) e recolhem e processam informação. Ao conceder crédito, os bancos <b>criam moeda</b>.</p><h4>Multiplicador monetário</h4><p>$$m = \\frac{1+c}{r+c}$$ com <b>r</b> = taxa de reserva legal (definida pelo banco central) e <b>c</b> = coeficiente de circulação (moeda que as pessoas guardam fora dos bancos; depende do comportamento das pessoas).</p><p>Concessão máxima de crédito = m × crédito inicial. Ex.: r = 3%, c = 7% → m = 1,07/0,10 = 10,7 → com 1000 €, máximo de 10 700 €.</p><ul><li>É um <b>limite máximo</b>: a concessão efetiva depende da <b>procura</b> de crédito (e das taxas de juro).</li><li>Para contrair o crédito sem mexer nos juros, o banco central <b>aumenta a taxa de reserva legal</b>.</li><li>Se o incumprimento aumenta, os lucros dos bancos caem.</li></ul><p>Leituras: Mitchell Innes, <i>What is money?</i> (a moeda como crédito, não como mercadoria) e <i>Where did money come from?</i></p><!--slides--><h4>Dos slides da aula 5</h4>\n<p><b>Definição do professor:</b> os bancos são entidades maximizadoras do lucro que <b>criam moeda</b> através da criação de depósitos quando concedem crédito. A maior parte da moeda não é moeda com curso legal (notas e moedas), é moeda criada pelos bancos ao emprestar.</p>\n<ul><li><b>Rendimento vs riqueza:</b> rendimento é o que se recebe num período (fluxo: salários, lucros, juros, transferências); riqueza é o que está acumulado, descontadas as dívidas (stock).</li>\n<li><b>Visão neoclássica:</b> credores e devedores existem por terem preferências diferentes entre presente e futuro. O professor contrapõe: as <b>diferenças de ponto de partida</b> contam tanto ou mais, porque os bancos exigem fundos próprios e os mais pobres ficam sem crédito ou pagam juros mais altos.</li>\n<li><b>Conflito credor/devedor:</b> sobre a taxa de juro, sobre o uso (mais ou menos prudente) dos fundos e sobre as condições de reembolso.</li>\n<li><b>Rentabilidade de um banco</b> depende da taxa de juro que cobra, da taxa de incumprimento e do custo do seu próprio financiamento (tem de ser mais baixo do que a taxa que cobra).</li>\n<li><b>Risco de liquidez:</b> emprestam a longo prazo e financiam-se a curto prazo.</li>\n<li><b>Banca comercial vs banca de investimento</b> (conceito #3): a de investimento financia investimentos empresariais (compra de dívida, assessoria, gestão de património) e não recebe depósitos convencionais. Nos EUA estiveram separadas por lei de 1933 a 1999.</li>\n<li><b>Mitchell Innes e Steven Hail:</b> contestam a visão tradicional (moeda nasce da troca direta). A moeda é crédito e relação social; isto desnaturaliza o dinheiro e mostra que os bancos não emprestam poupanças pré-existentes. Varoufakis: quando o banco empresta ao Jack, não vai ao cofre ver se tem as poupanças da Jill; basta acrescentar o valor à conta do Jack.</li>\n<li><b>Banco central:</b> cria moeda com curso legal e empresta aos bancos à <b>taxa diretora</b>, que ele próprio fixa. Nos países ricos é geralmente independente do poder político.</li>\n<li><b>Subida das taxas diretoras</b> → menos endividamento de famílias e empresas → menos atividade → mais desemprego → menos inflação.</li></ul>\n<p><b>Caso de aula (terramoto):</b> 80% das refinarias americanas fecham por dois anos e o petróleo passa de 60 para 120 $. Espera-se que o BCE suba as taxas para travar os efeitos de segunda ordem sobre a inflação, apesar de ser um choque de oferta (não de procura) e de a subida penalizar a atividade. Se a recuperação fosse rápida, o choque seria temporário e o BCE tenderia a não reagir.</p>",
+   "conceitos": [
+    [
+     "Taxa de reserva legal",
+     "Percentagem dos depósitos que os bancos têm de manter em reserva."
+    ],
+    [
+     "Coeficiente de circulação",
+     "Proporção de moeda mantida fora do sistema bancário."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e4a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Numa economia, a taxa de reserva legal é 5% e o coeficiente de circulação é 15%. Qual o multiplicador monetário?",
+     "resposta": 5.75,
+     "tol": 0.01,
+     "explicacao": "m = (1 + c)/(r + c) = 1,15/0,20 = <b>5,75</b>."
+    },
+    {
+     "id": "e4b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Com r = 2% e c = 8%, qual a concessão máxima de crédito para uma criação inicial de 2000 €?",
+     "resposta": 21600,
+     "tol": 1,
+     "explicacao": "m = 1,08/0,10 = 10,8 → 10,8 × 2000 = <b>21 600 €</b>."
+    },
+    {
+     "id": "e4c",
+     "tipo": "mc",
+     "enunciado": "O banco central quer contrair o crédito sem alterar as taxas de juro. O que pode fazer?",
+     "opcoes": [
+      "Baixar a taxa de reserva legal",
+      "Aumentar a taxa de reserva legal",
+      "Aumentar o coeficiente de circulação",
+      "Comprar títulos de dívida"
+     ],
+     "correta": 1,
+     "explicacao": "Com mais reservas obrigatórias, os bancos têm menos dinheiro para emprestar. O coeficiente de circulação depende das pessoas, não do banco central."
+    },
+    {
+     "id": "e4d",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "A concessão máxima de crédito calculada pelo multiplicador vai, necessariamente, verificar-se? Explica.",
+     "criterios": [
+      "Não",
+      "É um limite máximo",
+      "Depende da procura de crédito, ligada às taxas de juro"
+     ],
+     "modelo": "<p>Não. O multiplicador dá o limite máximo de crédito possível. O crédito efetivamente concedido depende da procura, que por sua vez depende das taxas de juro praticadas pelos bancos.</p>"
+    },
+    {
+     "id": "e4s1",
+     "tipo": "mc",
+     "enunciado": "Segundo os slides, a maior parte da moeda em circulação é…",
+     "opcoes": [
+      "notas e moedas emitidas pelo banco central",
+      "moeda criada pelos bancos quando concedem empréstimos",
+      "ouro depositado nos bancos",
+      "reservas legais"
+     ],
+     "correta": 1,
+     "explicacao": "A moeda com curso legal é uma parte pequena; a maior parte são depósitos criados pelo crédito."
+    },
+    {
+     "id": "e4s2",
+     "tipo": "mc",
+     "enunciado": "Porque é que os mais pobres têm menos acesso a crédito, segundo o professor?",
+     "opcoes": [
+      "Porque preferem o presente ao futuro",
+      "Porque os bancos exigem fundos próprios para o investimento",
+      "Porque o banco central o proíbe",
+      "Porque não têm conta bancária"
+     ],
+     "correta": 1,
+     "explicacao": "Os bancos pedem uma parcela de fundos próprios como garantia. O ponto de partida, não só as preferências, define quem é credor e devedor."
+    },
+    {
+     "id": "e4s3",
+     "tipo": "mc",
+     "enunciado": "Uma subida das taxas de juro diretoras tende a…",
+     "opcoes": [
+      "aumentar a inflação e reduzir o desemprego",
+      "reduzir o endividamento, a atividade e a inflação, e aumentar o desemprego",
+      "não ter efeito nos bancos comerciais",
+      "aumentar o consumo"
+     ],
+     "correta": 1,
+     "explicacao": "Crédito mais caro → menos endividamento → menos atividade → mais desemprego → menos inflação."
+    },
+    {
+     "id": "e4s4",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Um terramoto fecha 80% das refinarias do continente americano durante dois anos e o petróleo sobe de 60 para 120 $. O que se espera que faça o BCE? A resposta mudaria se a recuperação fosse rápida?",
+     "criterios": [
+      "Choque de oferta, inflação importada",
+      "BCE sobe as taxas diretoras para travar a inflação/expectativas",
+      "Custo: penaliza atividade e emprego",
+      "Se for temporário, o BCE tende a não reagir (olhar através do choque)"
+     ],
+     "modelo": "<p>É um choque de oferta: o preço da energia sobe e contamina os outros preços. Como o choque é duradouro e se não espera que o preço volte a descer, o BCE deverá subir as taxas diretoras para evitar que a inflação se instale nas expectativas e nos salários, mesmo sabendo que isso encarece o crédito, trava a atividade e aumenta o desemprego. Se a recuperação fosse rápida, o aumento de preços seria temporário e o BCE tenderia a não mexer nas taxas, para não penalizar a economia por um problema que se resolveria sozinho.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "titulo": "O Estado e a tragédia dos comuns",
+   "aula": "Aula 6",
+   "min": 35,
+   "guia": "<p>Leitura: Louçã e Mortágua, cap. 6, e Demsetz (1967).</p><h4>Tragédia dos comuns</h4><p>Bens <b>rivais mas não exclusivos</b> (pastos comuns), com fortes externalidades negativas, tendem a ser sobre-explorados.</p><ul><li><b>Hardin</b>: a solução é a <b>coerção</b>, um limite à liberdade individual em nome de um valor superior → favorece o <b>Estado</b>.</li><li><b>Demsetz</b>: a caça excessiva leva ao surgimento da <b>propriedade privada</b>; a solução é a <b>separação</b> → favorece o <b>mercado</b>.</li></ul><h4>Planeamento</h4><p>O planeamento <b>não existe só em Estados intervencionistas</b>. Modalidades: centralizado pelo Estado (estilo soviético, capitalismo de Estado, economias de guerra), dirigido pelo Estado, e centralizado dentro de empresas (multinacionais). Há sempre planeamento, feito por outros agentes.</p><!--slides--><h4>Dos slides da aula 6</h4>\n<p><b>O que é o Estado:</b> modelo jurídico-político de organização da vida coletiva (muito variável no tempo e no espaço); cobrador de impostos; criador de bens públicos; detentor do <b>monopólio da violência</b> (o exército do Estado substitui os exércitos dos nobres). Função comum a todos os Estados não socialistas: proteger a propriedade privada. Também pode intervir diretamente ou ser regulador, e define políticas sociais. Exemplo do professor: sem Estado, cada pacote de bolachas exigiria um contrato detalhado em vez das leis de defesa do consumidor.</p>\n<table><tr><th></th><th>Exclusivo</th><th>Não exclusivo</th></tr><tr><td><b>Rival</b></td><td>Bem privado</td><td><b>Bem comum</b> (pastos, peixe)</td></tr><tr><td><b>Não rival</b></td><td>Bem de clube</td><td><b>Bem público</b> (defesa, bombeiros, justiça; em sentido lato saúde e educação)</td></tr></table>\n<p>Bem público (#4): não exclusivo e não rival, difícil de vender, gera externalidades positivas. A categoria de um bem depende do contexto histórico e da forma de Estado.</p>\n<p><b>Demsetz (1967):</b> direitos de propriedade não permitem qualquer atuação que afete os outros; externalidade é o efeito de uma decisão sobre quem não participou nela; aplica a teoria aos índios do Labrador e ao comércio de peles (caça excessiva → surge a propriedade privada). Prescrição: atribuir direitos de propriedade para internalizar externalidades. <b>Hardin</b>: coerção. Ambos excluem a ação coletiva.</p>\n<h4>Visões rivais do Estado</h4><ul><li><b>Economia do bem-estar:</b> corrigir falhas de mercado.</li><li><b>Keynesiana:</b> intervencionista sem substituir os agentes; a economia raramente está em equilíbrio.</li><li><b>Neoliberal:</b> o Estado tem falhas maiores do que o mercado; Estado regulador que copia o privado (não é necessariamente «menos Estado»).</li><li><b>Institucionalista:</b> o Estado constrói o mercado.</li><li><b>Marxista:</b> aparelho de dominação de classe.</li></ul>\n<p>Planeamento: centralizado pelo Estado (soviético, capitalismo de Estado chinês, economias de guerra, como os EUA na 2.ª Guerra com Galbraith a fixar preços), dirigido pelo Estado (keynesiano) ou centralizado dentro de multinacionais.</p>\n<table><tr><th>Tipo de Estado</th><th>Ideia</th><th>Defendido por</th></tr><tr><td>Liberal-constitucional (#5)</td><td>Direitos de liberdade, separação de poderes; intervém só para garantir a propriedade privada</td><td>Neoliberalismo</td></tr><tr><td>Bem-estar social (#6)</td><td>Promove o bem-estar e organiza a economia; serviços públicos; <b>redistribuição</b> via impostos progressivos</td><td>Keynesianismo</td></tr><tr><td>Socialista (#7)</td><td>Planifica; meios de produção coletivos; atua logo na <b>distribuição</b> (na produção), etapa para o comunismo</td><td>Marxismo</td></tr></table>\n<p><b>Offshores:</b> locais com privilégios fiscais. Estão fora do domínio direto do Estado, mas o Estado está lá: sustentam-se em leis criadas para atrair capital em troca de menos impostos.</p><!--louca--><h4>Louçã e Mortágua (2021), cap. 6 «Para que serve o Estado?», resumo completo</h4>\n<p><i>Resumo meu, por secções, para relacionar conceitos e ter exemplos à mão no exame.</i></p>\n\n<h5>1. O estado do Estado</h5>\n<ul>\n<li>A ideia de que reduzir o Estado é um objetivo «científico» é uma ficção. Smith e Stuart Mill já aceitavam um papel para o Estado e limites à esfera do mercado.</li>\n<li>Crítica ao «dia da libertação de impostos»: ninguém calcula, com a mesma técnica, o «dia da libertação do SNS» ou «das Forças Armadas». As pessoas reclamam dos serviços públicos mas não querem trocá-los por alternativas privadas de acesso condicionado.</li>\n<li><b>Estado e mercado não são substitutos.</b> Historicamente cresceram em paralelo: não há expansão dos mercados sem um Estado forte que os crie, lhes dê regras e legitimidade. Um Estado que serve os mercados continua a ser Estado.</li>\n<li><b>Sequência histórica:</b> Estado liberal-constitucional (séc. XVII–XVIII; liberalismo económico + liberalismo jurídico; Revolução Francesa) → até à 1.ª Guerra → <b>Estado Social</b> no pós-2.ª Guerra (pressão operária, crash de 1929, economias de guerra, reconstrução, Guerra Fria) → «30 anos dourados» → crise de estagflação dos anos 70 → <b>Estado regulador</b> (eficiência acima dos direitos sociais; Bretton Woods reconvertido) → Grande Recessão de 2007-8: o Estado salva o sistema financeiro, o mito dos mercados eficientes cai, mas o Estado neoliberal sobrevive em formas <b>mais autoritárias</b>.</li>\n</ul>\n\n<h5>2.1 Bens públicos</h5>\n<ul>\n<li>Garantir provisão e acesso (saúde, educação, justiça, defesa) não implica provisão pública exclusiva: o conflito está na fronteira público/privado.</li>\n<li>O privado vende segundo a <b>procura efetiva</b> (compra quem tem rendimento). O Estado tem a obrigação constitucional de acesso <b>universal</b> e de proteger o doente da <b>informação assimétrica</b> (o médico sabe mais e pode impor tratamentos e custos desnecessários).</li>\n<li>Bens públicos não têm preço (não há mercado, ex.: justiça), mas têm custo e restrição orçamental. Pagá-los com impostos não é um «desconto» no rendimento, é condição da vida económica.</li>\n<li><b>Educação, três razões para a escolaridade obrigatória e gratuita:</b> (a) melhora a distribuição do rendimento; (b) gera externalidades positivas; (c) protege o direito das crianças contra o possível egoísmo de famílias que prefiram o trabalho infantil. Evolução em Portugal: 3.ª classe (até 1955) → 6 anos (1964) → 9 anos (1986) → 12 anos.</li>\n</ul>\n<table><tr><th>Tabela 6.1 (OE 2021)</th><th>M€</th><th>% PIB</th></tr>\n<tr><td>Trabalho, Solidariedade e Segurança Social</td><td>22 385</td><td>11%</td></tr>\n<tr><td>Saúde</td><td>12 565</td><td>6%</td></tr>\n<tr><td>Ensino básico e secundário</td><td>7 017</td><td>3%</td></tr>\n<tr><td>Infraestruturas e Habitação</td><td>5 030</td><td>2%</td></tr>\n<tr><td>Defesa / Justiça / Cultura</td><td>2 423 / 1 495 / 564</td><td>1% / 1% / 0%</td></tr>\n<tr><td><b>Impostos diretos</b> (IRS 13 420; IRC 5 134)</td><td>19 050</td><td>9%</td></tr>\n<tr><td><b>Impostos indiretos</b> (IVA 17 000; ISP 3 403)</td><td>24 800</td><td>12%</td></tr></table>\n<p>Nota: os impostos indiretos rendem mais do que os diretos, e o IVA sozinho rende mais do que o IRS.</p>\n\n<h5>2.2 Bens comuns: o caso da água</h5>\n<ul>\n<li>Terra e água eram vistas como dádivas comuns; a terra tornou-se propriedade. O <i>Codex Justinianus</i> já dizia que ar, água corrente e mar eram comuns. Hoje discute-se o mesmo com os códigos genéticos.</li>\n<li>Critérios: <b>rivalidade</b> e <b>excludibilidade</b> (Tabela 6.2: bens normais de mercado = rivais e exclusivos; bens comuns = rivais e não exclusivos, ex. pesca e baldios; bens públicos = não rivais e não exclusivos, ex. defesa, segurança, informação pública; não rivais e exclusivos = museu, estrada, ponte). As fronteiras são sempre contingentes e contestáveis.</li>\n<li><b>Em Portugal a água é mercadoria</b>, não património público: o acesso à rede é universal, mas o consumo depende da capacidade económica. Sendo escassa, isso cria desigualdade e conflitos (Cidade do México, 20 milhões de habitantes).</li>\n<li>A visão ortodoxa diria: deixar o preço subir resolve. Não resulta, por hábitos culturais e porque, se a tarifa sobe, as famílias podem cortar noutro consumo e não na água.</li>\n<li>Números: 2,2 mil milhões de pessoas (1 em cada 3) sem água potável segura (OMS/UNICEF). Portugal: 16% sem água canalizada em 1985, 4% em 2017, de forma desigual no território. O aquífero Tejo-Sado (Setúbal–Abrantes, ~8000 km²) é o maior da Península Ibérica. Cerca de <b>40% da água perde-se na canalização</b>.</li>\n<li><b>Petrella</b> (Lovaina): desmercadorizar a água e tratá-la como bem comum de que todos somos responsáveis, com mobilização social para mudar os consumos.</li>\n</ul>\n\n<h5>2.3 Tragédia dos comuns em duas versões</h5>\n<ul>\n<li><b>Hardin:</b> benefício de mais um animal = x; custo social = y (perda de peso de todos os animais); custo que o criador sente = <b>my/n</b> (m = cabeças dele, n = total). Mesmo com x &lt; y pode ter-se x &gt; my/n: o cálculo individual recomenda o que o social desaconselha. Hardin era ecologista e pensava no crescimento demográfico do planeta. Solução: <b>coerção mútua, acordada pela maioria</b> (recriação do Leviatã de Hobbes).</li>\n<li><b>Demsetz</b> (um ano antes): indígenas do Labrador; com os comerciantes de peles a caça intensifica-se, as externalidades deixam de ser negligenciáveis e surge a <b>propriedade privada</b> (territórios por família), que internaliza as externalidades. Princípio da <b>separação</b>; sequela da <i>Fábula das Abelhas</i>.</li>\n<li>Separação → valoriza autonomia e liberdade → Mercado. Coerção → segurança e bem comum → Estado. <b>Em comum:</b> indivíduos maximizadores e exclusão de um terceiro princípio, a <b>ação coletiva</b>.</li>\n<li><b>Elinor Ostrom</b> (Nobel 2009, primeira mulher; <i>Governing the Commons</i>, 1990): a ação coletiva pode defender bens comuns. Também mostrou que a separação pode envolver coerção quando os contratos têm poder assimétrico.</li>\n</ul>\n\n<h5>2.4 E se não soubermos o que queremos?</h5>\n<ul>\n<li><b>Paradoxo de Condorcet</b> (1785): assembleia com três partidos iguais e três propostas para um terreno (Piscina, Jardim, Escola). A: P&gt;J&gt;E; B: J&gt;E&gt;P; C: E&gt;P&gt;J. Votando duas a duas: P vence J (A e C), J vence E (A e B), E vence P (B e C). Ciclo: a escolha coletiva é <b>intransitiva</b> apesar de cada partido ser transitivo.</li>\n<li><b>Teorema da Impossibilidade de Arrow</b> (1951; Nobel 1972): nenhuma regra satisfaz ao mesmo tempo cinco critérios: (1) qualquer ordenação individual é admitida; (2) sem ditador; (3) independência das alternativas irrelevantes; (4) unanimidade (se todos preferem, a sociedade prefere); (5) transitividade. Sem comparações interpessoais de utilidade, sobram regras impostas ou ditatoriais. Os autores: o resultado vale para a agregação de preferências individuais; com escolhas sociais construídas em coletivo a ação coletiva é possível.</li>\n<li><b>Coase</b> (Nobel 1991): sem custos de transação, as partes negociariam até ao ótimo mesmo com externalidades. Exemplo de Lipsey e Chrystal: reciclar custa 6 €/t à fábrica; o rio limpo vale até 8 €/t aos utilizadores; acordam 7 €/t. <b>Crítica dos autores:</b> as vítimas pagam ao poluidor, que ainda ganha 1 €/t; e muitas vezes não há representação para negociar (os habitantes do Porto vs. os automobilistas da VCI, ou as vítimas da poluição que são elas próprias automobilistas). O ponto real de Coase: como há custos de transação, são precisas instituições (tribunais). «É preciso um Estado, resta saber que Estado.»</li>\n</ul>\n\n<h5>3. Quatro visões rivais (não «quanto», mas «como»)</h5>\n<ul>\n<li><b>Economia do bem-estar</b> (Pigou: produto líquido privado vs social; Musgrave: funções de <b>afetação, distribuição e estabilização</b>): primeiro o mercado, o Estado entra quando ele falha (bens públicos, externalidades, informação assimétrica). Economia mista. <b>Neokeynesianos/Stiglitz:</b> informação imperfeita, mercados incompletos; as crises vêm das falhas do mercado, não do excesso de Estado; mercado e governo como <b>parceria</b>. Stiglitz (Banco Mundial 1997-2000) tornou-se crítico da globalização financeira.</li>\n<li><b>Keynesiana:</b> não há equilíbrio automático; pode haver equilíbrio de subemprego. Recusa baixar salários para sair da crise. Procura efetiva, défice como estabilizador, <b>multiplicador</b>. O Estado <b>governa</b> a economia sem substituir os agentes (política orçamental e monetária); «<b>socialização do investimento</b>» (oposta à socialização dos meios de produção). Crítica de Friedman e monetaristas: intervencionismo e inflação.</li>\n<li><b>Neoliberal / Estado regulador:</b> Ha-Joon Chang: aliança entre ferramentas neoclássicas e filosofia austríaca (Mises, Hayek). <b>Escolha pública</b> (Buchanan, Nobel 1986, e Tullock): políticos e burocratas também são egoístas → <b>falhas do Estado</b> podem ser piores do que as do mercado. Contexto: estagflação, globalização, fim da URSS. Política monetária independente substitui a orçamental; políticas do lado da oferta (privatizar, liberalizar, desregulamentar); <b>New Public Management</b>. O Estado define e avalia, o privado executa. O problema é a <b>provisão</b> pública, não o financiamento: daí décadas de neoliberalismo darem «um Estado diferente», não «menos Estado».</li>\n<li><b>Institucionalista:</b> o mercado é uma <b>construção política</b>. Os preços dependem de direitos e obrigações: salários (salário mínimo, sindicatos, subsídio de desemprego, imigração), juros (decisões políticas, mesmo com banco central independente). Um mercado de trabalho totalmente «flexível» exigiria reprimir sindicatos, logo menos liberdade. O Estado constrói e redefine a economia.</li>\n</ul>\n\n<h5>3.5 Porta giratória</h5>\n<ul>\n<li>Passagem de governantes para administrações de empresas e vice-versa. Exemplo histórico: Ricardo, deputado, defendia os interesses dos industriais.</li>\n<li>Estudo de 42 países (2001): 532 empresas ligadas a políticos são 2,68% das cotadas mas <b>7,76% da capitalização</b>; têm mais crédito, menos impostos e mais poder de mercado. China: descendentes dos «oito imortais» de Mao dirigem empresas que valem um quinto da economia. Indonésia: ações de empresas ligadas a Suharto caíram 23% mais com rumores de doença; Malásia (Mahathir): 20%.</li>\n<li>Alemanha (2006-7): 28 de 605 empresas empregavam deputados; mais na finança, seguros, energia e automóvel; 76% dos deputados ligados eram dos partidos de governo. Correlação positiva com o desempenho, mas <b>não prova causalidade</b>. Caso Schröder: Nord Stream (Gazprom) e Rothschild.</li>\n<li><b>Portugal</b> (Louçã, Lopes e Costa, <i>Os Burgueses</i>): 752 governantes até 2013, 1193 cargos; cerca de metade (398) passou entre governo e empresas. A finança é o setor que mais emprega governantes (279 cargos, 201 pessoas), mais nos governos de Cavaco Silva (X, XI, XII), os das grandes privatizações. Mais de um quarto teve emprego no PSI-20; 51 ligados a PPP.</li>\n</ul>\n\n<h5>4. Ação pública e políticas públicas</h5>\n<ul>\n<li><b>Cinco formas de planeamento:</b> (1) central soviético (planos quinquenais; falhou por autoritarismo, maus incentivos, falta de qualidade e inovação, declarações fictícias, degradação ambiental); (2) capitalismo de Estado chinês (reformas desde 1978; zonas especiais; OMC em 2001; 15,5% do PIB mundial em 2018 vs 3% em 1978; mas os 10% mais ricos passam de 27% para 41% do rendimento); (3) economias de guerra (Reino Unido, Alemanha, EUA na 2.ª Guerra); (4) direção da economia (Keynes; Frisch e Tinbergen mais radicais; debate noturno de Namur em 1935 com Koopmans; planeamento regional e urbano, PDM); (5) planeamento nas <b>empresas</b> multinacionais (preços de transferência), o mais generalizado. Conclusão: o planeamento está em todo o lado. Em Portugal as Grandes Opções do Plano tornaram-se um proforma; o que conta é o Programa de Estabilidade para a UE.</li>\n<li><b>Regulação:</b> internacional (OMC, FMI, Banco Mundial, Comissão, BCE). Em Portugal: Banco de Portugal + BCE, CMVM, ASF (finança); ERSE, ANACOM (monopólios naturais privatizados); Autoridade da Concorrência. A crise de 2008 mostrou a fragilidade da regulação financeira. Também regula o ambiente (Acordo de Paris: reduzir CO₂ para menos de metade até 2030, ou pagar e comprar certificados).</li>\n<li><b>Outras políticas:</b> industrial (Chaebols coreanos: Samsung, Hyundai; Chang culpa a liberalização, não o modelo antigo, pela crise dos anos 90), regional, obras públicas. Exemplos de intervenção forte por governos liberais: <b>Bush nacionaliza Fannie Mae e Freddie Mac</b> (2008), em parte porque fundos soberanos da China e da Rússia eram grandes acionistas. Alemanha, Estratégia Indústria 2030 (campeãs nacionais) depois de Bruxelas chumbar a fusão Siemens-Alstom; ajudas de Estado na covid.</li>\n<li><b>Offshores, «o Estado sem Estado»:</b> de Delos (séc. II a.C.) a Nova Jérsia e Delaware; proliferam desde os anos 80 com a globalização financeira; mercado eurodólar em Londres nos anos 50. <b>Não são territórios sem Estado</b>: as leis foram desenhadas para atrair capital. Critérios do FMI: muitas instituições a trabalhar com não residentes; ativos externos desproporcionados; impostos baixos, regulação leve, sigilo. Tipos: <b>paraísos fiscais, paraísos judiciários, jurisdições de sigilo</b>. OCDE (2000-2009) e CRS/DAC2 com eficácia duvidosa. Tax Justice Network (2018): os maiores centros estão nos países da OCDE (Suíça, EUA, Caimão, Hong Kong, Singapura, Luxemburgo, Alemanha…); Portugal em 63.º pela <b>Zona Franca da Madeira</b>. 21 a 32 biliões de dólares em jurisdições de sigilo; 10% do PIB da UE em offshores (2016). Madeira: perda de IRC de 1796 M€ em 2009; benefícios irregulares segundo a Comissão (2020); «Suite 605», mil empresas num escritório de 100 m². Caso <b>ESCOM</b> (submarinos, 27 M€ de comissão, circuito Bahamas–Ilhas Virgens–Genebra, repatriado com o RERT). Países Baixos e Luxemburgo atraem sedes do PSI-20; a Apple na Irlanda pagou uma taxa efetiva de 0,005% segundo a Comissão.</li>\n</ul>\n\n<h5>5. A lógica da disciplina</h5>\n<ul>\n<li>O neoliberalismo não desmantela o Estado, <b>reconfigura-o</b> para servir a economia financeira globalizada.</li>\n<li><b>Roberts</b>: duas componentes. (1) Crítica da gestão pública como arcaica, despesista e sujeita aos eleitores (escolha pública, NPM). (2) <b>Despolitização</b>: regras orçamentais em tratados e constituições + tecnocratas em instituições independentes (o maior exemplo: <b>bancos centrais independentes</b>, justificados pela tese de Friedman de que os governos imprimiriam moeda e criariam inflação).</li>\n<li>Três áreas: orçamento (regras e controlo externo, ex. Comissão Europeia; Grécia e a Troika); moeda e capitais (proibição de financiar défices; os Estados ficam à mercê das agências de rating); regras da economia (acordos de comércio e investimento; tribunal arbitral do Banco Mundial: Equador condenado a pagar 1,8 mil milhões a uma petrolífera; Philip Morris contra Uruguai e Austrália).</li>\n<li>Thomas Friedman (NYT): o «<b>colete de forças dourado</b>» reduz a escolha política a «Pepsi ou Coca-Cola»; quem o rejeita sofre fuga de capitais.</li>\n</ul>\n\n<h5>6. Contas públicas</h5>\n<ul>\n<li>O Estado, ao contrário dos outros agentes, fixa as suas receitas (impostos). Para liberais radicais os impostos são desperdício e coerção (propõem acabar com a progressividade do IRS, que vai de 14,5% a 48%).</li>\n<li>Resposta dos autores: o imposto é um custo como a renda ou a energia de uma empresa, que paga serviços indispensáveis (justiça, estradas, segurança, educação); e a receita volta à economia como salários, consumo e investimento.</li>\n<li><b>Adam Smith</b> defendia impostos e que fossem mais pesados sobre o luxo (carruagens de luxo vs carroças), para a vaidade do rico aliviar o pobre. Critério: um imposto é socialmente útil se financia despesas necessárias à sociedade.</li>\n</ul>",
+   "conceitos": [
+    [
+     "Bem rival não exclusivo",
+     "O uso por um reduz o disponível para outros, mas não se pode impedir o acesso."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e5a",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Contrasta as soluções de Hardin e Demsetz para a tragédia dos comuns.",
+     "criterios": [
+      "Bens rivais mas não exclusivos / externalidades negativas",
+      "Hardin: coerção, limite à liberdade individual → Estado",
+      "Demsetz: propriedade privada, separação → mercado"
+     ],
+     "modelo": "<p>A tragédia dos comuns surge com bens rivais mas não exclusivos, sujeitos a externalidades negativas. Para Hardin, evitar o esgotamento dos pastos exige <b>coerção</b>, um limite à liberdade individual em nome de um valor superior, o que favorece o <b>Estado</b>. Para Demsetz, a sobre-exploração leva ao surgimento da <b>propriedade privada</b>, que incentiva os agentes a preservar o recurso: a solução é a <b>separação</b>, que favorece o <b>mercado</b>.</p>"
+    },
+    {
+     "id": "e5b",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "«O planeamento apenas existe em países com Estados muito intervencionistas no plano económico.» Comenta e enumera as modalidades de planeamento.",
+     "criterios": [
+      "A frase é incorreta",
+      "Centralizado pelo Estado (soviético, capitalismo de Estado, guerra)",
+      "Dirigido pelo Estado",
+      "Centralizado dentro de empresas (multinacionais)",
+      "Há sempre planeamento, por outros agentes"
+     ],
+     "modelo": "<p>A frase é incorreta. Há várias modalidades de planeamento: centralizado pelo Estado (estilo soviético, capitalismo de Estado, economias de guerra), dirigido pelo Estado, ou centralizado dentro de empresas descentralizadas, como as multinacionais. Mesmo onde o Estado intervém pouco, há sempre planeamento feito por outros agentes económicos.</p>"
+    },
+    {
+     "id": "e5s1",
+     "tipo": "mc",
+     "enunciado": "Um bem rival mas não exclusivo é…",
+     "opcoes": [
+      "um bem público",
+      "um bem comum",
+      "um bem de clube",
+      "uma mercadoria"
+     ],
+     "correta": 1,
+     "explicacao": "Bem comum: o uso de um reduz o dos outros, mas é difícil excluir alguém (ex.: pastos, stocks de peixe)."
+    },
+    {
+     "id": "e5s2",
+     "tipo": "mc",
+     "enunciado": "Qual a diferença central entre o Estado de bem-estar social e o Estado socialista, segundo os slides?",
+     "opcoes": [
+      "O primeiro redistribui depois da produção; o segundo atua logo na distribuição, coletivizando os meios de produção",
+      "O primeiro não cobra impostos",
+      "O segundo mantém a propriedade privada",
+      "Não há diferença"
+     ],
+     "correta": 0,
+     "explicacao": "Bem-estar: redistribuição (impostos progressivos), mantendo a propriedade privada. Socialista: distribuição na produção, com meios de produção coletivos."
+    },
+    {
+     "id": "e5s3",
+     "tipo": "mc",
+     "enunciado": "Para o neoliberalismo, segundo o professor, o Estado regulador significa…",
+     "opcoes": [
+      "necessariamente menos Estado",
+      "que o Estado tem falhas iguais ou maiores do que o mercado e deve adotar comportamentos do privado",
+      "que o Estado é um aparelho de classe",
+      "que o Estado deve planear a produção"
+     ],
+     "correta": 1,
+     "explicacao": "Não é necessariamente «menos Estado»: é um Estado que limita o seu poder e imita o setor privado."
+    },
+    {
+     "id": "e5s4",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Qual a relação entre o Estado e os offshores?",
+     "criterios": [
+      "Offshores = locais com privilégios fiscais",
+      "Parecem fora do Estado",
+      "Mas dependem de leis e regulamentação de Estados para atrair capital"
+     ],
+     "modelo": "<p>Os offshores são territórios com privilégios fiscais. Parecem estar fora do alcance do Estado, mas só existem porque há Estados que criam leis e regulamentos para atrair capitais em troca de impostos mais baixos. O Estado está presente, só que a favorecer a fuga aos impostos de outros Estados.</p>"
+    },
+    {
+     "id": "e5L1",
+     "tipo": "mc",
+     "enunciado": "Para Louçã e Mortágua, a relação histórica entre Estado e mercado é de…",
+     "opcoes": [
+      "Substituição: mais mercado implica menos Estado",
+      "Expansão em paralelo: os mercados precisam de um Estado que os crie e legitime",
+      "Independência total",
+      "Oposição apenas no século XX"
+     ],
+     "correta": 1,
+     "explicacao": "Os autores recusam a ideia de substitutos: o Estado cria os mercados, define regras e dá-lhes legitimidade."
+    },
+    {
+     "id": "e5L2",
+     "tipo": "num",
+     "enunciado": "Na tragédia dos comuns de Hardin, um criador tem m = 10 animais num pasto com n = 100. Mais um animal causa uma perda total y = 50 €. Que custo sente esse criador (em €)?",
+     "resposta": 5,
+     "tol": 0.01,
+     "pontos": 1,
+     "explicacao": "Custo individual = my/n = 10×50/100 = 5 €. Se o animal valer, por exemplo, x = 20 €, o criador avança (20 > 5), embora para a sociedade não compense (20 < 50)."
+    },
+    {
+     "id": "e5L3",
+     "tipo": "mc",
+     "enunciado": "Nesse mesmo exemplo, se x = 20 €, o que acontece?",
+     "opcoes": [
+      "Ninguém cria o animal",
+      "O criador cria o animal, embora o custo social (50 €) supere o benefício",
+      "O criador só cria se o Estado pagar",
+      "O custo individual e o social coincidem"
+     ],
+     "correta": 1,
+     "explicacao": "x > my/n (20 > 5) mas x < y (20 < 50): o cálculo individual contradiz o social. É a tragédia."
+    },
+    {
+     "id": "e5L4",
+     "tipo": "mc",
+     "enunciado": "No paradoxo de Condorcet da Tabela 6.3 (A: P>J>E; B: J>E>P; C: E>P>J), qual o resultado da votação Escola contra Piscina?",
+     "opcoes": [
+      "Ganha a Piscina (A e C)",
+      "Ganha a Escola (B e C)",
+      "Empate",
+      "Ganha a Escola por unanimidade"
+     ],
+     "correta": 1,
+     "explicacao": "B e C preferem Escola a Piscina. Como P vence J e J vence E, forma-se um ciclo: a escolha coletiva é intransitiva."
+    },
+    {
+     "id": "e5L5",
+     "tipo": "mc",
+     "enunciado": "Qual destes NÃO é um dos cinco critérios de Arrow?",
+     "opcoes": [
+      "Ausência de ditador",
+      "Independência das alternativas irrelevantes",
+      "Transitividade da escolha coletiva",
+      "Comparação interpessoal de utilidades"
+     ],
+     "correta": 3,
+     "explicacao": "Arrow exclui precisamente as comparações interpessoais de utilidade. Os critérios são: domínio universal, sem ditador, independência das alternativas irrelevantes, unanimidade e transitividade."
+    },
+    {
+     "id": "e5L6",
+     "tipo": "num",
+     "enunciado": "No exemplo de Coase (Lipsey e Chrystal), reciclar custa 6 €/t à fábrica e os utilizadores do rio pagam-lhe 7 €/t. Quanto ganha a fábrica por tonelada reciclada (em €)?",
+     "resposta": 1,
+     "tol": 0.01,
+     "pontos": 1,
+     "explicacao": "7 − 6 = 1 €/t. É a crítica dos autores: o poluidor acaba a lucrar e as vítimas pagam pelo crime ambiental."
+    },
+    {
+     "id": "e5L7",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "Apresenta o Teorema de Coase e as críticas de Louçã e Mortágua.",
+     "criterios": [
+      "Sem custos de transação, negociação privada chega ao ótimo mesmo com externalidades",
+      "Exemplo da fábrica e do rio (6, 8, 7 €)",
+      "Crítica 1: vítimas pagam ao poluidor, que ainda lucra",
+      "Crítica 2: falta de representação para negociar (ex. VCI no Porto)",
+      "Conclusão: há custos de transação → precisa-se de instituições/Estado"
+     ],
+     "modelo": "<p>Segundo Coase, se não houvesse custos de transação, quem ganha e quem perde com uma externalidade negociaria até ao uso mais eficiente do recurso, sem o Estado. No exemplo de Lipsey e Chrystal, a fábrica pode reciclar por 6 €/t e os utilizadores do rio valorizam o rio limpo em 8 €/t, pelo que acordam pagar 7 €/t. Os autores criticam duas coisas. Primeiro, o arranjo põe as vítimas a pagar ao poluidor, que ainda ganha 1 €/t. Segundo, em muitos casos não há como negociar: os habitantes do Porto não têm forma de se sentar à mesa com os automobilistas da VCI, e as vítimas da poluição urbana são muitas vezes os próprios automobilistas. Por isso é preciso uma ação pública com legitimidade aceite pelas partes. O próprio Coase concluía que, existindo custos de transação, são necessárias instituições como os tribunais: é preciso um Estado, falta saber qual.</p>"
+    },
+    {
+     "id": "e5L8",
+     "tipo": "aberta",
+     "pontos": 4,
+     "enunciado": "Compara as visões da Economia do bem-estar, keynesiana, neoliberal e institucionalista sobre o papel do Estado.",
+     "criterios": [
+      "Bem-estar: Estado corrige falhas de mercado (Pigou, Musgrave, Stiglitz)",
+      "Keynesiana: não há equilíbrio automático; Estado governa a procura (multiplicador, socialização do investimento)",
+      "Neoliberal: falhas do Estado (escolha pública); Estado regulador, provisão privada",
+      "Institucionalista: o mercado é construção política; Estado define direitos e obrigações",
+      "Ideia-chave: não quanto Estado, mas como"
+     ],
+     "modelo": "<p>Na <b>Economia do bem-estar</b> o mercado vem primeiro e o Estado intervém quando ele falha: bens públicos, externalidades, informação assimétrica (Pigou, Musgrave; Stiglitz acrescenta mercados incompletos e vê Estado e mercado como parceiros). Para <b>Keynes</b> não há qualquer mecanismo que garanta o equilíbrio, a economia pode ficar presa no subemprego, e o Estado deve governá-la pela procura, com investimento público e o efeito multiplicador, sem substituir os agentes (a «socialização do investimento»). O <b>neoliberalismo</b>, com a escolha pública de Buchanan e Tullock, diz que políticos e burocratas também perseguem o seu interesse, pelo que as falhas do Estado podem ser piores do que as do mercado; defende políticas do lado da oferta, bancos centrais independentes e um Estado regulador que financia mas deixa a provisão ao privado, o que dá um Estado diferente e não necessariamente mais pequeno. Para os <b>institucionalistas</b> o mercado é uma construção política: salários e juros dependem de regras e decisões públicas, e o Estado constrói e redefine a economia. A questão não é quanto Estado, mas que Estado.</p>"
+    },
+    {
+     "id": "e5L9",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "Porque dizem os autores que «não há mercado sem Estado» mesmo nos offshores?",
+     "criterios": [
+      "Offshores definidos pelo FMI (não residentes, ativos desproporcionados, impostos baixos/sigilo)",
+      "São criados por leis desenhadas para atrair capital",
+      "Tipos: paraísos fiscais, judiciários, jurisdições de sigilo",
+      "Exemplo: Madeira/CINM, ESCOM, Países Baixos",
+      "Ligação ao neoliberalismo: Estado reconfigurado, não desaparecido"
+     ],
+     "modelo": "<p>Os offshores parecem zonas onde o mercado funciona em estado puro, longe do Estado, mas são o contrário: existem porque Estados criaram leis com o objetivo de atrair fluxos financeiros estrangeiros, oferecendo impostos baixos ou nulos (paraísos fiscais), facilidades na criação de sociedades (paraísos judiciários) ou sigilo (jurisdições de sigilo). Em Portugal, a Zona Franca da Madeira custou ao Estado 1796 M€ de IRC em 2009 e chegou a ter mil empresas num só escritório; o caso ESCOM mostra como as comissões dos submarinos circularam pelas Bahamas, Ilhas Virgens e Suíça e foram depois repatriadas ao abrigo do RERT, outra lei. É a tese geral do capítulo: o neoliberalismo não fez desaparecer o Estado, reconfigurou-o para servir uma economia financeira globalizada.</p>"
+    },
+    {
+     "id": "e5L10",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "Explica a «lógica da disciplina» de Roberts e dá exemplos.",
+     "criterios": [
+      "Componente 1: crítica da gestão pública (escolha pública, NPM)",
+      "Componente 2: despolitização (regras orçamentais + tecnocratas/bancos centrais independentes)",
+      "Áreas: orçamento, moeda e capitais, regras de comércio/investimento",
+      "Exemplo: Comissão Europeia, Troika, rating, arbitragem (Equador, Philip Morris)",
+      "Colete de forças dourado (Thomas Friedman)"
+     ],
+     "modelo": "<p>Para Roberts, o Estado neoliberal foi reorganizado segundo uma lógica de disciplina com duas componentes. A primeira desacredita a gestão pública como ineficiente, despesista e refém dos eleitores (é o terreno da escolha pública e do New Public Management). A segunda é a despolitização: regras orçamentais inscritas em tratados e constituições e decisões entregues a tecnocratas em instituições independentes, sobretudo bancos centrais autónomos, justificados pela ideia monetarista de que os governos imprimiriam moeda e gerariam inflação. Isto vê-se no orçamento (controlado pela Comissão Europeia; na Grécia a Troika impôs a autonomia da administração tributária), na moeda (proibição de financiar défices, o que deixa os Estados dependentes das agências de rating) e nas regras da economia (tribunais arbitrais que condenaram o Equador a pagar 1,8 mil milhões a uma petrolífera). Thomas Friedman chamou-lhe o «colete de forças dourado»: a escolha política fica reduzida a Pepsi ou Coca-Cola, sob pena de fuga de capitais.</p>"
+    },
+    {
+     "id": "e5L11",
+     "tipo": "mc",
+     "enunciado": "Segundo o capítulo, em Portugal a água é…",
+     "opcoes": [
+      "Um bem público gratuito",
+      "Uma mercadoria, com acesso à rede universal mas consumo dependente do rendimento",
+      "Um bem de clube",
+      "Propriedade exclusiva das autarquias, sem tarifas"
+     ],
+     "correta": 1,
+     "explicacao": "A rede deve chegar a todos, mas o consumo depende da capacidade económica, o que cria desigualdade num bem indispensável. Petrella propõe desmercadorizá-la."
+    },
+    {
+     "id": "e5L12",
+     "tipo": "mc",
+     "enunciado": "Quem mostrou que a ação coletiva pode defender os bens comuns, contra Hardin e Demsetz?",
+     "opcoes": [
+      "Kenneth Arrow",
+      "Elinor Ostrom",
+      "Ronald Coase",
+      "James Buchanan"
+     ],
+     "correta": 1,
+     "explicacao": "Elinor Ostrom (Nobel 2009, primeira mulher premiada), em Governing the Commons (1990)."
+    },
+    {
+     "id": "e5L13",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "O que é a «porta giratória» e que evidência apresentam os autores?",
+     "criterios": [
+      "Definição: circulação entre cargos políticos e administrações de empresas",
+      "Estudo de 42 países (2,68% das cotadas, 7,76% da capitalização; benefícios)",
+      "Exemplos: Suharto, Mahathir, Alemanha, Schröder",
+      "Portugal: 752 governantes, cerca de metade com ligações; finança lidera",
+      "Correlação não prova causalidade"
+     ],
+     "modelo": "<p>É a circulação de governantes para administrações de empresas, ou de gestores para o governo, que permite aos interesses económicos influenciar decisões. Num estudo de 42 países, as empresas com políticos entre acionistas ou gestores eram apenas 2,68% das cotadas mas 7,76% da capitalização, com mais acesso a crédito e menos impostos. Na Indonésia as empresas ligadas a Suharto caíram 23% mais quando correram rumores da sua doença. Na Alemanha os partidos de governo concentravam 76% dos deputados com ligações empresariais, e Schröder passou da chancelaria para a Nord Stream. Em Portugal, de 752 governantes até 2013 cerca de metade circulou entre governo e empresas, sobretudo na banca, com destaque para os governos de Cavaco Silva que fizeram as grandes privatizações. Os autores lembram que a correlação entre ligações políticas e bom desempenho não prova, por si, causalidade.</p>"
+    },
+    {
+     "id": "e5L14",
+     "tipo": "mc",
+     "enunciado": "Segundo Musgrave, as funções do Estado são…",
+     "opcoes": [
+      "Afetação, distribuição e estabilização",
+      "Produção, consumo e poupança",
+      "Defesa, justiça e diplomacia",
+      "Regulação, privatização e liberalização"
+     ],
+     "correta": 0,
+     "explicacao": "Musgrave distingue as funções de afetação de recursos, distribuição e estabilização."
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "titulo": "Interdependência, crises e o trilema de Rodrik",
+   "aula": "Aulas 7–8",
+   "min": 35,
+   "guia": "<p><b>Trilema de Dani Rodrik</b>: num mundo globalizado é impossível ter ao mesmo tempo as três coisas:</p><ul><li><b>Hiperglobalização</b>: nenhuma barreira à localização de bens, serviços e investimentos;</li><li><b>Soberania nacional</b>: o governo faz políticas sem limitações de outros países ou instituições supranacionais;</li><li><b>Democracia</b> nos Estados nacionais: liberdades individuais e igualdade política.</li></ul><p>Só se podem escolher duas.</p><h4>Crise de 1929 e contabilidade nacional</h4><p>A recolha sistemática de indicadores só começa no <b>século XX</b>. Em 1929 não havia dados fiáveis sobre emprego e rendimento. Com o <i>laissez faire, laissez passer</i> não há grande necessidade de dados, porque não se pretende intervir; o planeamento (keynesiano ou socialista) precisa de dados para conhecer o contexto e avaliar resultados. A crise abriu espaço a alternativas ao liberalismo.</p><!--slides--><h4>Dos slides da aula 8</h4>\n<p><b>Interdependência (#12):</b> dependência mútua de quem troca produtos, fatores ou ativos. Há custos em quebrar a relação e riscos em mantê-la. Nem sempre é simétrica: quando é assimétrica, pode ser usada como <b>instrumento de poder</b>.</p>\n<ul><li>A lógica credor/devedor aplica-se a países: há países credores e devedores crónicos.</li>\n<li>Com livre circulação de capitais, o capital procura impostos baixos, regras ambientais fracas e menos direitos laborais; os governos ficam pressionados a não fazer certas políticas para não perder investimento.</li>\n<li><b>Crise económica (#13):</b> declínio significativo da produção, emprego, investimento e consumo, com aumento da pobreza. Pode vir de choques financeiros ou crises de dívida; pode ser setorial ou geral; muitas vezes exige intervenção do Estado (investimento, baixa de impostos, injeção de capital em bancos e empresas). Onde a crise começa determina quem é afetado e como responder.</li>\n<li><b>Cooperação vs competição:</b> o esforço coletivo gera sinergias; mas há conflitos estruturais (entre blocos por recursos, entre trabalhadores e patrões).</li>\n<li><b>Desindustrialização (#14):</b> a indústria de um território diminui ou desaparece, aumentam as importações desses bens e crescem os serviços. Resulta da livre circulação de capitais e dos salários baixos nos países pobres.</li>\n<li><b>Reindustrialização (#15):</b> reverter isso para garantir bens essenciais, domínio tecnológico, empregos, bens de alto valor acrescentado e soberania.</li>\n<li><b>Caso da UE:</b> forte (inter)dependência da China e dos EUA; desindustrialização inicialmente favorável, a China especializa-se em bens cada vez mais sofisticados, e a UE tenta reindustrializar-se. Fonte de dados: Eurostat.</li></ul>",
+   "conceitos": [
+    [
+     "Trilema de Rodrik",
+     "Hiperglobalização, soberania nacional e democracia: só se podem ter duas."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e6a",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Explica brevemente as três dimensões do trilema de Dani Rodrik.",
+     "criterios": [
+      "Impossível manter as três ao mesmo tempo",
+      "Hiperglobalização",
+      "Soberania nacional",
+      "Democracia nos Estados nacionais"
+     ],
+     "modelo": "<p>Num mundo globalizado, um país não consegue manter simultaneamente a integração total dos mercados, a soberania nacional e a democracia. A <b>hiperglobalização</b> é um mundo sem barreiras à localização de bens, serviços e investimentos; a <b>soberania nacional</b> é a capacidade de fazer políticas sem limitações de outros países ou instituições supranacionais; a <b>democracia</b> exige que o governo respeite as liberdades individuais e a igualdade política.</p>"
+    },
+    {
+     "id": "e6b",
+     "tipo": "mc",
+     "enunciado": "Porque é que os defensores do planeamento precisavam de mais dados do que os do laissez faire, na crise de 1929?",
+     "opcoes": [
+      "Porque o planeamento exige conhecer o contexto e avaliar resultados",
+      "Porque os liberais já tinham todos os dados",
+      "Porque os dados só servem para cobrar impostos",
+      "Não precisavam"
+     ],
+     "correta": 0,
+     "explicacao": "Quem não pretende intervir não precisa de medir; quem planeia precisa de saber onde atua e se resulta."
+    },
+    {
+     "id": "e6s1",
+     "tipo": "mc",
+     "enunciado": "Quando a interdependência entre dois países é assimétrica…",
+     "opcoes": [
+      "é sempre benéfica para ambos",
+      "pode ser usada como instrumento de poder",
+      "deixa de existir comércio",
+      "é sinónimo de globalização"
+     ],
+     "correta": 1,
+     "explicacao": "O país menos dependente pode usar a dependência do outro como arma (ex.: energia, terras raras)."
+    },
+    {
+     "id": "e6s2",
+     "tipo": "mc",
+     "enunciado": "A desindustrialização é normalmente acompanhada por…",
+     "opcoes": [
+      "aumento das exportações industriais",
+      "aumento das importações desses bens e crescimento dos serviços",
+      "desaparecimento dos serviços",
+      "fecho das fronteiras"
+     ],
+     "correta": 1,
+     "explicacao": "Produz-se menos internamente, importa-se mais e o emprego passa para os serviços."
+    },
+    {
+     "id": "e6s3",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Porque é que a UE procura reindustrializar-se e que objetivos tem esse processo?",
+     "criterios": [
+      "Dependência da China e dos EUA",
+      "China a subir na sofisticação tecnológica",
+      "Objetivos: bens essenciais, tecnologia, empregos, valor acrescentado, soberania"
+     ],
+     "modelo": "<p>Depois de décadas de desindustrialização, que inicialmente parecia favorável (bens baratos importados), a UE ficou muito dependente da China e dos EUA, e a China passou a produzir bens cada vez mais sofisticados. A reindustrialização procura garantir a produção de bens essenciais, recuperar o domínio tecnológico, proteger empregos, produzir bens de elevado valor acrescentado e salvaguardar a soberania (a pandemia e as guerras comerciais mostraram o risco da dependência).</p>"
+    }
+   ]
+  },
+  {
+   "id": "e7",
+   "titulo": "Relações internacionais: vantagens, especialização e protecionismo",
+   "aula": "Aulas 8–9",
+   "min": 50,
+   "guia": "<h4>Vantagens absolutas (Adam Smith)</h4><p>Com os mesmos recursos, um país produz mais numa unidade de tempo (custo em trabalho menor). Se um país é melhor em tudo, não há razão para trocar.</p><h4>Vantagens comparativas (David Ricardo)</h4><p>Cada país especializa-se no bem em que é <b>comparativamente menos mau</b>, ou seja, onde o custo de oportunidade é menor, mesmo sem vantagem absoluta em nada.</p><p><b>Método</b>: calcula, em cada país, quanto vale um bem em termos do outro.</p><p>Ex. (teste 2026): A: X = 105, Y = 110; B: X = 50, Y = 100. Em A, 1 Y = 110/105 ≈ 1,05 X; em B, 1 Y = 100/50 = 2 X. Y é relativamente mais barato em A → <b>A especializa-se em Y</b>, B em X.</p><p><b>Testar a teoria</b>: ver um país passar a produzir mais do bem previsto <i>vai no sentido</i> de validar a teoria, mas <b>não prova a causalidade</b> (podem ter mudado subsídios, qualificações…): correlação ≠ causalidade.</p><h4>Fatores de especialização</h4><ul><li><b>Economias de escala</b>: o custo unitário cai com a produção (dilui o capital fixo).</li><li><b>Economias de aglomeração</b>: vantagem de ter empresas do setor perto (mão-de-obra especializada).</li><li>Diferenças entre regiões: clima, fertilidade dos solos, abundância de fatores, políticas públicas, pontos de partida diferentes.</li></ul><h4>Políticas protecionistas (escolher 4)</h4><ul><li><b>Tarifas</b>: impostos sobre importações.</li><li><b>Quotas</b>: limite à quantidade importada.</li><li><b>Política migratória</b>: restrições ao movimento de pessoas.</li><li><b>Política monetária</b>: afeta a taxa de câmbio e o preço relativo de importações e exportações.</li><li><b>Controlo de movimentos de capitais</b>.</li><li><b>Promoção de setores</b> específicos.</li></ul><!--slides--><h4>Dos slides da aula 7</h4>\n<p>Exemplo de Ricardo: tecido custa 80 min em Inglaterra e 105 em Portugal; vinho 100 e 110. Inglaterra tem vantagem absoluta nos dois, mas em Portugal 1 vinho = 110/105 = 1,05 tecido e em Inglaterra 1 vinho = 100/80 = 1,25 tecido. O vinho é relativamente mais barato em Portugal: <b>Portugal especializa-se em vinho</b>, Inglaterra em tecido. O comércio internacional é o resultado da especialização.</p>\n<p><b>Fatores de especialização:</b> economias de escala (dilui o custo do capital fixo), economias de aglomeração (empresas do mesmo setor próximas, mão-de-obra especializada), clima, solos, abundância de fatores, políticas públicas, pontos de partida.</p>\n<p><b>Globalização (#10):</b> aprofundamento da integração económica e não económica (ex.: Tribunal Penal Internacional). Movimentos de bens, serviços, capitais e pessoas. Bases materiais: transportes, comunicações, revolução agrícola. <b>Arbitragem (#11):</b> comprar onde é mais barato e vender onde é mais caro; com arbitragem total a diferença de preços é só o custo de transporte. <b>Deslocalização:</b> transferir partes da produção para outros países (Ford, 2016: 144 mil dos 201 mil empregados fora dos EUA).</p>\n<p><b>Conflitos:</b> a especialização beneficia uns e penaliza outros (países ricos vs pobres, classes, produtores). <b>Protecionismo:</b> tarifas, quotas, política migratória, política monetária (câmbio), controlo de capitais, promoção de setores. Os consumidores pagam em média mais. Sem governo global, fazer cumprir regras é por vezes impossível.</p>\n<p><b>História:</b> globalização no séc. XIX → desglobalização (Grande Depressão à 2.ª Guerra) → reglobalização (2.ª metade do séc. XX, sobretudo após 1990, bloco soviético e China na OMC em 2001). Trajetórias: protecionismo na industrialização da Alemanha e EUA; modelo escandinavo (abertura + proteção social + impostos altos); campeões nacionais do Leste Asiático; América Latina mais fechada e penalizada pela redução de tarifas nos anos 90.</p>\n<p><b>Pessoas:</b> movem-se menos do que bens e capitais (língua, cultura, família, e restrições desde a 1.ª Guerra). Por isso os salários não convergem como os preços.</p>\n<p><b>Casos:</b> taxa de 3 € da UE sobre pequenas encomendas de fora da UE (Público, dez. 2025), que visa plataformas como Shein e Temu e protege o comércio europeu; antes das tarifas de Trump, as exportações do Reino Unido para os EUA dispararam (antecipar compras antes de ficarem mais caras).</p><!--artigos--><h4>Os dois artigos das aulas 7 e 8</h4>\n<p><b>Público (12 dez. 2025), taxa de 3 € sobre pequenas encomendas:</b> os Estados da UE aprovaram uma taxa fixa de 3 € sobre encomendas online até 150 € vindas de fora da UE, a partir de julho de 2026. Alvo: Shein, Temu, AliExpress. Em 2024 entraram mais de 4,6 mil milhões de pacotes (mais de 145 por segundo), 91% da China. Motivos: o volume impede o controlo aduaneiro, entram produtos que não cumprem as normas, há concorrência desleal com os fabricantes europeus, fraude e dano ambiental. A isenção existia desde 1983; a sua eliminação total só virá com o centro de dados aduaneiro (2028). Optou-se por uma taxa fixa (proposta francesa) porque taxar consoante o produto e a origem seria uma «tarefa hercúlea». A França fala em proteger o mercado único, os consumidores e a soberania.</p>\n<p><b>Financial Times (Rachman, set. 2024), «China, America and a global struggle for power and influence»:</b> as políticas dos dois são espelho uma da outra (cada um quer conter o outro), mas as forças são diferentes.</p><ul><li><b>EUA:</b> força militar e garantias de segurança (acordos de defesa com 56 países; ajuda a Israel e à Ucrânia; reforço de laços com Japão, Austrália, Reino Unido, Filipinas, Índia). <b>Dificuldades:</b> forças armadas esticadas, défice orçamental, sem novos acordos comerciais; o apoio a Israel prejudica-os no Sul global.</li><li><b>China:</b> força económica (128 países comerciam mais com a China do que com os EUA; mais de um bilião de dólares em infraestruturas em 140 países: Nova Rota da Seda; é o maior credor e a maior potência comercial). Só tem um tratado de defesa (Coreia do Norte) e disputas territoriais com vizinhos. <b>Dificuldades:</b> dívidas pesadas de países como Paquistão, Sri Lanka e Zâmbia; o novo impulso exportador assusta países em desenvolvimento (Indonésia, México, Brasil, Índia e Chile subiram tarifas); o apoio à Rússia custa-lhe reputação na Europa.</li><li><b>Para os outros países:</b> vantagem: num sistema bipolar podem desafiar um ou outro (Arábia Saudita, África do Sul, Brasil). Desvantagens: protecionismo e divisão da economia mundial travam o crescimento de todos; nova corrida às armas e risco de guerra; menos cooperação contra problemas globais (IA, alterações climáticas).</li></ul>",
+   "conceitos": [
+    [
+     "Vantagem comparativa",
+     "Produzir o bem com menor custo de oportunidade face aos outros países."
+    ],
+    [
+     "Economias de aglomeração",
+     "Benefícios de empresas do mesmo setor estarem próximas."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e7a",
+     "tipo": "mc",
+     "enunciado": "País X: brócolos 6 min/kg, camisa 12 min. País Y: brócolos 15, camisa 15. Y tem vantagem comparativa em…",
+     "opcoes": [
+      "brócolos",
+      "camisas",
+      "nenhum, porque X é melhor em tudo",
+      "ambos"
+     ],
+     "correta": 1,
+     "explicacao": "Em X, 1 camisa = 12/6 = 2 kg de brócolos; em Y, 1 camisa = 15/15 = 1 kg. A camisa é relativamente mais barata em Y, por isso Y tem vantagem comparativa nas camisas (e X nos brócolos)."
+    },
+    {
+     "id": "e7b",
+     "tipo": "mc",
+     "enunciado": "País A: X = 20, Y = 40 horas. País B: X = 30, Y = 45 horas. Segundo Ricardo…",
+     "opcoes": [
+      "A especializa-se em X e B em Y",
+      "A especializa-se em Y e B em X",
+      "não há troca",
+      "ambos produzem X"
+     ],
+     "correta": 0,
+     "explicacao": "Em A, 1 Y = 2 X; em B, 1 Y = 1,5 X. Y é relativamente mais barato em B (especializa-se em Y); X é relativamente mais barato em A."
+    },
+    {
+     "id": "e7c",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Após iniciar trocas, o país Y passou a produzir mais do bem em que tinha vantagem comparativa. Desconhecem-se mudanças nos subsídios ou nas qualificações. Isto valida a teoria? É suficiente para provar a relação de causalidade?",
+     "criterios": [
+      "Vai no sentido de validar a teoria",
+      "Não é suficiente para provar causalidade",
+      "Podem ter atuado outras variáveis (subsídios, qualificações): correlação ≠ causalidade"
+     ],
+     "modelo": "<p>A evolução vai no sentido de validar a teoria, porque o país passou a especializar-se como ela prevê. Mas não é suficiente para provar a causalidade: podem ter atuado outras variáveis, como subsídios ou mudanças nas qualificações, que expliquem a mesma evolução. Uma correlação não demonstra uma relação causal.</p>"
+    },
+    {
+     "id": "e7d",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Enumera e explica brevemente quatro políticas protecionistas.",
+     "criterios": [
+      "Tarifas",
+      "Quotas",
+      "Política migratória",
+      "Política monetária (câmbio)",
+      "Controlo de capitais",
+      "Promoção de setores"
+     ],
+     "modelo": "<p><b>Tarifas</b>: impostos sobre importações que as encarecem. <b>Quotas</b>: só se pode importar uma quantidade pré-determinada. <b>Política monetária</b>: ao alterar a taxa de câmbio, muda o preço relativo das importações e exportações. <b>Controlo de movimentos de capitais</b> com o exterior. (Também valem a política migratória e a promoção de setores específicos.)</p>"
+    },
+    {
+     "id": "e7s1",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Inglaterra: tecido 80 min, vinho 100 min. Quantas unidades de tecido vale 1 unidade de vinho em Inglaterra?",
+     "resposta": 1.25,
+     "tol": 0.01,
+     "explicacao": "100/80 = <b>1,25</b> unidades de tecido."
+    },
+    {
+     "id": "e7s2",
+     "tipo": "mc",
+     "enunciado": "Porque é que os salários não convergiram entre países como os preços dos bens?",
+     "opcoes": [
+      "Porque os bens não se transportam",
+      "Porque o movimento de pessoas é mais difícil e foi restringido",
+      "Porque não há arbitragem nos bens",
+      "Porque os salários são fixados pela OMC"
+     ],
+     "correta": 1,
+     "explicacao": "Barreiras culturais e familiares e restrições à migração desde a 1.ª Guerra Mundial."
+    },
+    {
+     "id": "e7s3",
+     "tipo": "mc",
+     "enunciado": "As exportações do Reino Unido para os EUA aumentaram antes das tarifas de Trump porque…",
+     "opcoes": [
+      "os produtos britânicos ficaram mais baratos",
+      "os importadores anteciparam compras antes de os bens ficarem mais caros",
+      "o Reino Unido baixou impostos",
+      "o dólar desvalorizou"
+     ],
+     "correta": 1,
+     "explicacao": "Antecipação: compra-se agora o que vai ficar mais caro com a tarifa."
+    },
+    {
+     "id": "e7s4",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Quais as empresas mais visadas pela taxa de três euros da UE sobre pequenas encomendas de fora da UE e quais os objetivos da medida?",
+     "criterios": [
+      "Plataformas de comércio online de fora da UE (Shein, Temu)",
+      "Proteger produtores/comércio europeu",
+      "Receita e controlo aduaneiro",
+      "É uma forma de protecionismo/guerra comercial"
+     ],
+     "modelo": "<p>As mais visadas são as grandes plataformas chinesas de comércio online, como a Shein, a Temu e a AliExpress, que enviam milhões de encomendas de baixo valor (até 150 €) que até agora entravam isentas de direitos aduaneiros: mais de 4,6 mil milhões de pacotes em 2024, 91% vindos da China. A taxa fixa de 3 € por encomenda, a partir de julho de 2026, pretende travar esse fluxo, reduzir a concorrência desleal com os produtores europeus (que cumprem as normas e pagam impostos), facilitar o controlo de produtos falsificados ou inseguros e proteger o mercado único e a soberania europeia. É uma medida protecionista no contexto das guerras comerciais.</p>"
+    },
+    {
+     "id": "e7r1",
+     "tipo": "aberta",
+     "pontos": 3,
+     "enunciado": "Segundo o artigo do Financial Times, quais as principais forças da China e dos EUA na disputa por influência, e quais as vantagens e desvantagens desse conflito para os restantes países?",
+     "criterios": [
+      "EUA: militar, garantias de segurança, alianças",
+      "China: comércio, investimento em infraestruturas, credor",
+      "Dificuldades de cada um",
+      "Vantagem para terceiros: margem de manobra num sistema bipolar",
+      "Desvantagens: protecionismo, crescimento, corrida às armas, menos cooperação global"
+     ],
+     "modelo": "<p>A força dos EUA é militar: têm acordos de defesa com 56 países e reforçaram alianças no Indo-Pacífico, mas as forças armadas estão sobrecarregadas e o défice impede competir no investimento. A força da China é económica: 128 países comerciam mais com ela do que com os EUA e investiu mais de um bilião de dólares em infraestruturas em 140 países; mas deixou países muito endividados, assusta os parceiros com as suas exportações (vários subiram tarifas) e perdeu reputação na Europa pelo apoio à Rússia. Para os outros países, a rivalidade dá margem para desafiar uma ou outra potência, mas o protecionismo e a divisão da economia mundial prejudicam o crescimento de todos, uma corrida às armas aumenta o risco de guerra e torna-se mais difícil cooperar contra as alterações climáticas ou os riscos da inteligência artificial.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e8",
+   "titulo": "Bens, serviços, mercadorias e mercantilização",
+   "aula": "Aulas 9–10",
+   "min": 30,
+   "guia": "<p>Nem todos os bens e serviços são <b>mercadorias</b> (produzidos para venda no mercado). A <b>mercantilização</b> é transformar em artigo comercial algo que tradicionalmente não tinha valor comercial: o mercado passa a mediar o que não mediava.</p><p><b>Limitação do PIB</b>: quando algo é mercantilizado (ex.: cuidar de crianças passa de casa para a creche), passa a contar para o PIB, embora já fosse produzido antes. O PIB indica erradamente que só agora passou a ser produzido. Por isso, <b>mais produção de mercadorias pode não significar mais bens e serviços</b>.</p><p><b>H2Whoa – the radical rebranding of water</b> (Alice Lascelles, FT, 2024): o consumo <b>não cumpre só necessidades biológicas</b>. A água engarrafada de luxo vende estatuto, identidade, estilo de vida, marketing: necessidades sociais e simbólicas construídas.</p><!--slides--><h4>Dos slides da aula 9</h4>\n<table><tr><th>Distinção</th><th>Explicação</th><th>Exemplos</th></tr><tr><td>Bens vs serviços</td><td>Materiais/tangíveis vs imateriais</td><td>Maçã, bicicleta / consulta, cabeleireiro</td></tr><tr><td>Consumo vs produção</td><td>Satisfazem logo a necessidade vs servem para produzir (intermédios e de capital); distingue-os o uso</td><td>Maçã para comer / farinha, eletricidade da fábrica, ferramentas</td></tr><tr><td>Duradouros vs não duradouros</td><td>Usam-se várias vezes vs extinguem-se com o uso</td><td>Computador, casaco / maçã, protetor solar</td></tr><tr><td>Complementares vs substitutos</td><td>Usam-se em conjunto vs satisfazem a mesma necessidade</td><td>Carro e gasolina / arroz e massa, óleo e azeite</td></tr></table>\n<p><b>Custo de oportunidade (#16):</b> o benefício de que se abdica por não escolher o uso alternativo dos recursos.</p>\n<p><b>Mercadoria:</b> produzida para ser vendida (ou comprada para revender). Um bem do quintal para autoconsumo não é mercadoria. <b>Mercantilização (#17).</b></p>\n<p><b>Polanyi, <i>A Grande Transformação</i> (1944):</b> a Revolução Industrial transformou em mercadorias o trabalho, a terra e o dinheiro, as <b>mercadorias fictícias</b> (não foram produzidas para venda). O séc. XIX viveu um <b>duplo movimento</b>: expansão do mercado e, em resposta, a sociedade a proteger-se com restrições sobre as mercadorias fictícias. <b>Incrustação:</b> grau em que a economia está ligada/constrangida por instituições não económicas; face à desincrustação surge um contramovimento.</p>\n<p><b>Caso da água (FT, «H2Whoa»):</b> a água de marca é vendida como produto de estilo de vida. A água é um bem, mas a água engarrafada de marca é uma mercadoria; os bens satisfazem também desejos e identidades, não só necessidades biológicas. Se se beber mais água de marca e menos da torneira, o <b>PIB sobe</b> mas o bem-estar não aumenta necessariamente (mais plástico, mesma necessidade satisfeita).</p><!--artigos--><h4>O artigo da aula 9: FT (Lascelles, jun. 2024), «H2Whoa — the radical rebranding of water»</h4><p>A hidratação tornou-se um estilo de vida. Marcas novas vendem água como se fosse cerveja ou bebida energética: em lata, com imagem provocadora. A <b>Liquid Death</b> (lema «Murder Your Thirst», estética heavy metal) nasceu em 2019 com água dos Alpes austríacos e vale 1,4 mil milhões de dólares, com chás, águas com gás, eletrólitos e até merchandising (relógios, camisolas, brinquedos para gatos). A ideia surgiu quando o fundador viu fãs a beber água de latas de Monster. Faz-se passar por amiga do ambiente («Death to Plastic»), mas no Tesco custa três vezes o preço da Evian. O mercado americano de água em dose individual vale 34,4 mil milhões de dólares. Há ainda águas com lúpulo («Not Beer»), com adaptogénios e nootrópicos.</p><p><b>Para a aula:</b> a água da torneira é um bem (quase bem comum/público); a água de marca é uma <b>mercadoria</b> que satisfaz desejos de identidade e estatuto, não só a sede. Se a água de lata substituir a da torneira, o PIB sobe mas o bem-estar não aumenta na mesma medida. É um bom exemplo de <b>mercantilização</b> e do argumento de Polanyi sobre a expansão do mercado a esferas que antes não mediava.</p>",
+   "conceitos": [
+    [
+     "Mercantilização",
+     "Transformar em mercadoria algo que antes não passava pelo mercado."
+    ],
+    [
+     "Mercadoria",
+     "Bem ou serviço produzido para venda no mercado."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e8a",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Define mercantilização. De que forma esse processo demonstra as limitações do PIB enquanto medida da produção de bens e serviços?",
+     "criterios": [
+      "Transformar em artigo comercial algo sem valor comercial",
+      "O mercado passa a mediar algo que não mediava",
+      "Os bens passam a contar para o PIB",
+      "Já eram produzidos antes: o PIB indica erradamente nova produção"
+     ],
+     "modelo": "<p>A mercantilização é transformar bens e serviços em artigos comerciais, tornando mercadoria algo que tradicionalmente não tinha valor comercial: o mercado passa a mediar algo que não mediava. Quando isso acontece, esses bens passam a contar para o PIB. Como já eram produzidos antes (por exemplo, o cuidado das crianças em casa), o PIB indica erradamente que só agora passaram a ser produzidos.</p>"
+    },
+    {
+     "id": "e8b",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "No artigo «H2Whoa – the radical rebranding of water» (FT, 2024), aponta-se que o consumo de bens cumpre apenas necessidades biológicas? Explica.",
+     "criterios": [
+      "Não",
+      "A água de marca vende estatuto, identidade, estilo de vida",
+      "Necessidades sociais/simbólicas, construídas pelo marketing"
+     ],
+     "modelo": "<p>Não. O artigo mostra que a água engarrafada de luxo é vendida pelo que simboliza (estatuto, saúde, estilo de vida, identidade), muito para lá da necessidade biológica de beber. O consumo responde também a necessidades sociais e simbólicas, em parte construídas pelo marketing.</p>"
+    },
+    {
+     "id": "e8c",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "«O aumento da produção de mercadorias pode não estar associado à produção de mais bens e serviços.» Comenta à luz do conceito de mercantilização.",
+     "criterios": [
+      "Verdadeiro",
+      "Bens já produzidos fora do mercado passam a mercadorias",
+      "Aumenta a produção de mercadorias sem aumentar bens/serviços"
+     ],
+     "modelo": "<p>A afirmação é verdadeira. Com a mercantilização, bens e serviços que já eram produzidos fora do mercado (em casa, por voluntariado) passam a ser comprados e vendidos. A produção de mercadorias aumenta, mas a quantidade de bens e serviços pode ser a mesma.</p>"
+    },
+    {
+     "id": "e8s1",
+     "tipo": "mc",
+     "enunciado": "Para Polanyi, as «mercadorias fictícias» são…",
+     "opcoes": [
+      "o ouro, a prata e o cobre",
+      "o trabalho, a terra e o dinheiro",
+      "os serviços públicos",
+      "as mercadorias falsificadas"
+     ],
+     "correta": 1,
+     "explicacao": "Não foram produzidas para ser vendidas, mas o capitalismo tratou-as como mercadorias."
+    },
+    {
+     "id": "e8s2",
+     "tipo": "mc",
+     "enunciado": "A farinha usada por uma padaria é um bem…",
+     "opcoes": [
+      "de consumo",
+      "de produção (intermédio)",
+      "de capital",
+      "público"
+     ],
+     "correta": 1,
+     "explicacao": "Bem intermédio, consumido na produção do pão. O forno seria um bem de capital."
+    },
+    {
+     "id": "e8s3",
+     "tipo": "mc",
+     "enunciado": "Se as pessoas trocarem água da torneira por água de marca engarrafada…",
+     "opcoes": [
+      "o PIB desce",
+      "o PIB sobe, mas o bem-estar não aumenta necessariamente",
+      "o PIB e o bem-estar sobem na mesma proporção",
+      "nada muda"
+     ],
+     "correta": 1,
+     "explicacao": "Mais despesa monetária conta no PIB, mas a necessidade satisfeita é a mesma e há externalidades negativas."
+    },
+    {
+     "id": "e8s4",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Explique o conceito de duplo movimento de Polanyi.",
+     "criterios": [
+      "Expansão do mercado autorregulado no séc. XIX",
+      "Às mercadorias fictícias (trabalho, terra, dinheiro)",
+      "Contramovimento: a sociedade protege-se com restrições/regulação",
+      "Incrustação/desincrustação"
+     ],
+     "modelo": "<p>Para Polanyi, a história social do século XIX resultou de dois movimentos em simultâneo. Por um lado, o mercado expandiu-se a todas as esferas, incluindo o trabalho, a terra e o dinheiro, que passaram a ser tratados como mercadorias embora não sejam produzidos para venda (mercadorias fictícias). Por outro, a sociedade reagiu para se proteger dos perigos de um mercado autorregulado, com leis laborais, proteção da terra e regulação monetária. Quando a economia se desincrusta das instituições sociais, surge um contramovimento que a tenta reincrustar.</p>"
+    },
+    {
+     "id": "e8r1",
+     "tipo": "mc",
+     "enunciado": "Segundo o artigo «H2Whoa», o que vende a Liquid Death, para além da água?",
+     "opcoes": [
+      "Apenas água mais pura",
+      "Uma imagem e um estilo de vida (marca, estética, merchandising)",
+      "Medicamentos",
+      "Cerveja com álcool"
+     ],
+     "correta": 1,
+     "explicacao": "É água comum vendida como identidade: o valor está na marca, não na necessidade biológica."
+    }
+   ]
+  },
+  {
+   "id": "e9",
+   "titulo": "Contabilidade nacional: PIB e as suas limitações",
+   "aula": "Aulas 10–11",
+   "min": 60,
+   "guia": "<h4>As três óticas do PIB</h4><ul><li><b>Rendimento</b>: $$Y = \\text{Salários} + \\text{Juros} + \\text{Lucros} + \\text{Rendas}$$ ou Y = Salários + Excedente Bruto de Exploração.</li><li><b>Despesa</b>: $$Y = C + I + G + X - M$$</li><li><b>Produto</b>: soma dos valores acrescentados.</li></ul><p><b>Investimento</b>: I = FBCF + Variação de existências. Investimento bruto = Investimento líquido + Amortizações.</p><p>Cuidado com os <b>distratores</b> nas tabelas: dívida pública, preços das exportações e saldo dos rendimentos com o exterior <b>não entram no PIB</b>.</p><h4>Indicadores ligados</h4><ul><li><b>Termos de troca</b> = Índice de preço das exportações / Índice de preço das importações. Mais elevados → perfil tecnológico mais avançado.</li><li><b>Grau de abertura</b> = (X + M) / PIB. Mede a exposição ao exterior: mais aberto → mais afetado por crises internacionais.</li></ul><h4>Limitações do PIB</h4><table><tr><th>Como medida da produção</th><th>Como medida de bem-estar</th></tr><tr><td>Trocas diretas / não monetizadas<br>Economia informal<br>Produção doméstica<br>Voluntariado<br>Serviços públicos (ao custo, não ao valor real)</td><td>Tempo de lazer<br>Distribuição do rendimento (social e territorial)<br>Externalidades negativas (ambientais, socioculturais)<br>Condições de produção e de quem produz</td></tr></table><p>Ex.: uma catástrofe aumenta o PIB pela reconstrução, mas o bem-estar cai.</p><p><b>PIB potencial</b> (Heimberger, 2019, <i>Output gap nonsense</i>): é estimado. Se o PIB potencial estiver <i>acima</i> do efetivo → política expansionista (mais bem-estar social); se estiver <i>abaixo</i> → política restritiva. Por isso as estimativas têm interesses: uma exportadora que beneficia de refrear a procura interna tenderia a estimar um PIB potencial mais <b>baixo</b>; uma empresa focada no mercado interno, mais <b>alto</b>.</p><!--slides--><h4>Dos slides das aulas 10 e 11</h4>\n<p>A contabilidade nacional é recente: só no séc. XX se recolhem dados sistemáticos; em 1929 não havia dados fiáveis de emprego ou rendimento (Maddison estimou o PIB do passado). Em 1941, uma equipa chefiada por <b>Keynes</b> fez os primeiros quadros para o Parlamento britânico; a ONU espalhou normas comuns.</p>\n<p><b>Identidade fundamental:</b> PRODUÇÃO = RENDIMENTO = DESPESA (a produção gera rendimentos, os rendimentos geram despesas, as despesas determinam a produção). Ótica da produção: VA = VP − CI, soma-se o VA para evitar <b>dupla contabilização</b>, e mostra o peso dos setores. Ótica do rendimento: mostra a <b>repartição funcional</b> (peso dos salários face aos rendimentos de propriedade, que tem descido). Ótica da despesa: a mais rica para analisar a conjuntura.</p>\n<ul><li>Oferta global = Y + M; procura global = C + I + G + X; procura interna = C + I + G.</li>\n<li>Bruto/líquido: PB = PL + amortizações. Interno/nacional: PN = PI + SRE (saldo dos rendimentos com o exterior, ex.: repatriação de lucros).</li>\n<li><b>Produto potencial:</b> produto com plena utilização dos fatores, ou tendência de longo prazo; não é observável, é uma estimativa. <b>Hiato do produto</b> = efetivo − potencial (positivo ou negativo). Debate CEPR vs Heimberger: as regras orçamentais da UE usam indicadores potenciais (vantagem: descontar o ciclo), mas as estimativas são <b>pró-cíclicas</b> (numa crise o potencial é revisto em baixa, o hiato parece menor e pede-se mais austeridade). Um país que queira investir mais quer mostrar um hiato negativo <b>maior</b>.</li>\n<li><b>Ciclo:</b> expansão, pico, desaceleração, recessão, fundo, recuperação. <b>Recessão técnica:</b> dois trimestres seguidos de variação negativa. <b>Depressão:</b> recessão prolongada (comum: mais de 3 anos).</li>\n<li><b>Per capita:</b> PIB cresce 1% e a população 2% → cada habitante tem em média menos.</li>\n<li><b>IDH</b> (PNUD, desde 1990; Mahbub ul Haq com Amartya Sen): média de saúde (esperança de vida), educação (anos médios e esperados de escolaridade) e nível de vida (RNB per capita em PPC). Varia entre 0,388 (Sudão do Sul) e 0,972 (Islândia); Portugal 40.º, 0,890, desenvolvimento muito elevado. Críticas: abstrato, médias ignoram desigualdades, base limitada (sem ambiente) e arbitrária. Complementos: IDH ajustado à desigualdade, Índice de Desigualdade de Género, Índice Multidimensional de Pobreza.</li>\n<li><b>Ceteris paribus (#18):</b> «tudo o resto constante»; isola o efeito de um fator, com pouca adesão à realidade.</li>\n<li><b>Gráficos enganadores:</b> manipulação de escalas, comparação de realidades diferentes, distorções visuais.</li></ul>\n<p><b>Exercícios do laboratório:</b> (1) PIB 2022 = 100 M€; em 2023 X +5 e M +10. Não se pode concluir que o PIB cai 5: depende de C, I e G e de as importações serem para consumo ou investimento (ceteris paribus cairia 5). (2) «Se X aumentar e mantivermos C, I e G, há crescimento»: falso se as importações aumentarem mais do que as exportações.</p><!--sebenta--><h4>Da sebenta (Luís Francisco Carvalho)</h4><p>Já no séc. XVII William Petty fazia estimativas («aritmética política»), mas os sistemas modernos nascem com <b>James Meade e Richard Stone (1941)</b>. A contabilidade nacional é uma <b>técnica de síntese estatística</b> que dá uma representação quantificada e coerente da atividade económica de um país. Afirma-se no pós-guerra, com o keynesianismo e o planeamento (URSS, Plano Marshall).</p><p>No produto, o critério é o <b>tipo de utilização</b> do bem (final ou intermédio), não a sua natureza: a mesma farinha é intermédia na padaria e final na cozinha de casa. Só entram bens com valor monetário ou a que se possa atribuir um. O PNB e o PNL também se chamam Rendimento Nacional Bruto e Líquido.</p><p>Variáveis muito sensíveis ao ciclo: investimento, bens de consumo duráveis, desemprego, inflação. Limite do PIB nos serviços públicos: são contados pelo custo (salários, equipamentos), que pode ser maior ou menor do que um preço de mercado, ou nem ter preço concebível (segurança, justiça). Exemplo clássico da produção doméstica: o professor de economia que casa com a empregada doméstica faz descer o PIB, embora o trabalho feito seja o mesmo. Debate: Comissão Stiglitz–Sen–Fitoussi (2009, a pedido de Sarkozy), «Mismeasuring our lives».</p>",
+   "conceitos": [
+    [
+     "Termos de troca",
+     "Preço das exportações / preço das importações."
+    ],
+    [
+     "Grau de abertura",
+     "(Exportações + Importações) / PIB."
+    ],
+    [
+     "PIB potencial",
+     "PIB estimado com plena utilização da capacidade produtiva."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e9a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Salários 40, juros 6, lucros 18, rendas 6, amortizações 10, dívida pública 90 (milhões de €). Qual o PIB?",
+     "resposta": 70,
+     "tol": 0.01,
+     "explicacao": "Y = Salários + Juros + Lucros + Rendas = 40 + 6 + 18 + 6 = <b>70 M€</b>. Amortizações e dívida pública são distratores."
+    },
+    {
+     "id": "e9b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "PIB = 200, I = 40, G = 30, X = 60, M = 70 (M€). Qual o consumo privado?",
+     "resposta": 140,
+     "tol": 0.01,
+     "explicacao": "C = Y − I − G − X + M = 200 − 40 − 30 − 60 + 70 = <b>140 M€</b>."
+    },
+    {
+     "id": "e9c",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Investimento líquido = 4 M€, amortizações = 6 M€, FBCF não dada. Qual o investimento bruto?",
+     "resposta": 10,
+     "tol": 0.01,
+     "explicacao": "Investimento bruto = líquido + amortizações = <b>10 M€</b>."
+    },
+    {
+     "id": "e9d",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Exportações 30, importações 50, PIB 160. Qual o grau de abertura (em %)?",
+     "resposta": 50,
+     "tol": 0.1,
+     "explicacao": "(X + M)/PIB = 80/160 = <b>50%</b>."
+    },
+    {
+     "id": "e9e",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Índice de preço das exportações 120, das importações 80. Termos de troca (em %)?",
+     "resposta": 150,
+     "tol": 0.1,
+     "explicacao": "120/80 = 1,5 = <b>150%</b>. Acima de 100%: perfil tecnológico mais avançado."
+    },
+    {
+     "id": "e9f",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "O Parlamento pondera usar 1 M€ para (i) tornar gratuita a educação, substituindo o que as famílias pagam no privado, ou (ii) comprar aviões militares a outro país. Qual o impacto estático de cada medida no PIB?",
+     "criterios": [
+      "(i) PIB igual: o valor passa de C para G",
+      "(ii) PIB igual: G aumenta mas M aumenta no mesmo valor"
+     ],
+     "modelo": "<p>Na medida (i), o PIB mantém-se: o milhão passa do consumo privado para os gastos públicos. Na medida (ii), o PIB também se mantém: os gastos públicos aumentam 1 M€, mas as importações aumentam o mesmo valor e subtraem ao PIB, com efeito nulo.</p>"
+    },
+    {
+     "id": "e9g",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Apresenta quatro limitações do PIB: duas enquanto medida da produção e duas enquanto medida do bem-estar.",
+     "criterios": [
+      "Produção: trocas não monetizadas, economia informal, produção doméstica, voluntariado, serviços públicos (2)",
+      "Bem-estar: lazer, distribuição, externalidades negativas, condições de produção (2)"
+     ],
+     "modelo": "<p>Como medida da produção, o PIB ignora a <b>produção doméstica</b> e a <b>economia informal</b>. Como medida do bem-estar, ignora a <b>distribuição do rendimento</b> (social e territorial) e as <b>externalidades negativas</b>, como os custos ambientais do crescimento.</p>"
+    },
+    {
+     "id": "e9s1",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "O PIB de um país cresceu 1% e a população 2%. Em que percentagem variou, aproximadamente, o PIB per capita? (use sinal)",
+     "resposta": -1,
+     "tol": 0.05,
+     "explicacao": "1,01/1,02 − 1 ≈ −0,98% ≈ <b>−1%</b>. Cada habitante tem, em média, menos."
+    },
+    {
+     "id": "e9s2",
+     "tipo": "mc",
+     "enunciado": "Uma recessão técnica é…",
+     "opcoes": [
+      "um trimestre de crescimento negativo",
+      "dois trimestres consecutivos de variação negativa do produto",
+      "três anos de recessão",
+      "uma queda da inflação"
+     ],
+     "correta": 1,
+     "explicacao": "Depressão é uma recessão prolongada (comum: mais de três anos)."
+    },
+    {
+     "id": "e9s3",
+     "tipo": "mc",
+     "enunciado": "Um país que queira aumentar o investimento público, segundo Heimberger, procura mostrar…",
+     "opcoes": [
+      "um hiato do produto negativo maior",
+      "um hiato positivo",
+      "um produto potencial menor",
+      "inflação mais alta"
+     ],
+     "correta": 0,
+     "explicacao": "Quanto mais negativo o hiato, mais a economia está abaixo do potencial e mais espaço há para política expansionista."
+    },
+    {
+     "id": "e9s4",
+     "tipo": "mc",
+     "enunciado": "A dimensão nível de vida do IDH é medida atualmente por…",
+     "opcoes": [
+      "PIB nominal",
+      "RNB (PNB) per capita em dólares PPC",
+      "salário mínimo",
+      "taxa de desemprego"
+     ],
+     "correta": 1,
+     "explicacao": "Antes usava-se o PIB per capita em PPC."
+    },
+    {
+     "id": "e9s5",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "PIB = 500, SRE = −20. Qual o PNB?",
+     "resposta": 480,
+     "tol": 0.01,
+     "explicacao": "PN = PI + SRE = 500 − 20 = <b>480</b>."
+    },
+    {
+     "id": "e9s6",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Em 2022 o PIB do país X era 100 M€. Em 2023 as exportações aumentaram 5 M€ e as importações 10 M€. O que se pode dizer sobre o PIB de 2023?",
+     "criterios": [
+      "Y = C + I + G + X − M",
+      "Ceteris paribus, cairia 5 M€",
+      "Mas não sabemos C, I e G; as importações podem alimentar consumo/investimento",
+      "Não se pode concluir sem mais dados"
+     ],
+     "modelo": "<p>Pela ótica da despesa, Y = C + I + G + X − M. Se tudo o resto se mantivesse constante, as exportações líquidas desceriam 5 M€ e o PIB passaria para 95 M€. Mas não se pode concluir isso: não sabemos o que aconteceu ao consumo, ao investimento e aos gastos públicos, e o aumento das importações pode até ser sinal de que a procura interna (C, I ou G) cresceu. A afirmação ceteris paribus tem pouca adesão à realidade.</p>"
+    },
+    {
+     "id": "e9s7",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Quais são as principais críticas ao IDH?",
+     "criterios": [
+      "Abstrato (número-índice sintético)",
+      "Médias que ignoram desigualdades",
+      "Base limitada (sem ambiente) e arbitrária",
+      "Desenvolvimento tem dimensão qualitativa e de valores"
+     ],
+     "modelo": "<p>É um indicador sintético, expresso num número-índice abstrato e difícil de interpretar; trabalha com médias e ignora as desigualdades; a base de indicadores é limitada (deixa de fora o ambiente) e arbitrária (porquê saúde, educação e rendimento e não outros?). Além disso, o desenvolvimento tem uma dimensão qualitativa e envolve escalas de valores discutíveis. O PNUD respondeu com o IDH ajustado à desigualdade, o Índice de Desigualdade de Género e o Índice Multidimensional de Pobreza.</p>"
+    },
+    {
+     "id": "e9t1",
+     "tipo": "mc",
+     "enunciado": "Na contabilidade nacional, um bem é classificado como final ou intermédio segundo…",
+     "opcoes": [
+      "a sua natureza física",
+      "o tipo de utilização que lhe é dado",
+      "o seu preço",
+      "o setor que o produz"
+     ],
+     "correta": 1,
+     "explicacao": "A mesma farinha é consumo intermédio na padaria e bem final para quem cozinha em casa."
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "titulo": "Preços, inflação e bancos centrais",
+   "aula": "Aula 12",
+   "min": 45,
+   "guia": "<p><b>Nominal vs real</b>: um depósito de 100 mil € a 2% só aumenta a riqueza real se a inflação for inferior a 2%.</p><h4>O debate de aula (Lagarde e Guindos vs Martins e Ferreira)</h4><p><b>Pressupostos comuns</b>: inflação alta face às décadas anteriores (invasão da Ucrânia); a inflação tem impactos sociais; a política monetária restritiva penaliza a atividade; a inflação começou nos preços da energia e propagou-se.</p><p><b>Discordância</b>: o <b>BCE</b> sobe as taxas de juro diretoras para retrair o crédito, o investimento e o consumo e baixar a inflação. <b>Martins e Ferreira</b> («Esta inflação não é salarial»): essa solução tem custos sociais fortes e é errada; defendem aumentar salários (negociação coletiva), limitar margens de lucro e taxar lucros extraordinários.</p><h4>Independência dos bancos centrais</h4><table><tr><th>A favor</th><th>Contra</th></tr><tr><td>Credibilidade no combate à inflação; evita ciclos eleitorais (imprimir moeda antes de eleições); visão de longo prazo</td><td>Défice democrático (não eleitos decidem algo com grande impacto); objetivo único da inflação ignora emprego e crescimento; separa política monetária da orçamental</td></tr></table><p>Com <b>depressão + inflação alta</b>: um banco central independente (foco na inflação) tende a <b>subir</b> os juros; um dependente do poder político tende a mantê-los ou <b>descê-los</b> para apoiar a atividade e o emprego.</p><h4>Instrumentos de política monetária</h4><p>Taxa de juro diretora; operações de open-market; taxa de reserva legal; regras prudenciais; cedência de liquidez aos governos. Objetivo monetarista: inflação. Objetivo keynesiano: crescimento e emprego.</p><!--slides--><h4>Dos slides da aula 12</h4>\n<p><b>Funções da moeda:</b> meio de troca; unidade de cálculo; reserva de valor (reduzida pela inflação); meio de pagamento diferido (facilita o crédito); definição de valores ao longo do tempo (atualizar valores futuros, decisões de investimento).</p>\n<p><b>Evolução «clássica»:</b> troca direta (exige coincidência de vontades) → moeda-mercadoria (sal, gado, conchas) → moeda metálica (durável, divisível) → moeda representativa (certificados convertíveis em metal) → moeda escritural (registo contabilístico). <b>Moeda fiduciária (#19):</b> o valor vem da confiança no emissor; os banqueiros perceberam que os depositantes não levantavam todos ao mesmo tempo e emitiram notas acima do metal depositado.</p>\n<p><b>Criação de moeda:</b> depósitos são operações passivas, créditos são operações ativas; o banco ganha porque cobra mais nas ativas (ex.: 5%) do que paga nas passivas (ex.: 1%). Exemplo do multiplicador: 1000 €, r = 10%, c = 5% → m = 1,05/0,15 = 7 → até 7000 € (condicional à procura). Tabela: 1000 → −50 notas → 950 depósitos → −95 reserva → 855 disponível…</p>\n<p><b>Inflação:</b> medida pelo IPC (cabaz representativo). Inflação subjacente (core) exclui energia e alimentos não transformados. Taxas: mensal, homóloga (face ao mesmo mês do ano anterior), média anual (média das 12 homólogas). <b>Desinflação (#20):</b> a inflação abranda (8% → 3%: os preços continuam a subir, mais devagar). <b>Hiperinflação (#21):</b> Cagan: mais de 50% ao mês (quase 130 vezes num ano). <b>Reduflação (#22):</b> mesmo preço, menos produto.</p>\n<p><b>Efeitos redistributivos:</b> a inflação beneficia rendimentos variáveis face aos fixos e devedores face a credores (se os juros não subirem); a deflação o contrário.</p>\n<p><b>Preços correntes</b> (cada ano aos seus preços) vs <b>constantes</b> (aos preços de um ano-base).</p>\n<p><b>Taxa de juro:</b> «preço do dinheiro». Passivas (o banco paga aos clientes) vs ativas (os clientes pagam ao banco). As taxas diretoras do BCE diferem da <b>Euribor</b> (mercado interbancário sem garantia, prazos de 1 semana a 1 ano; em Portugal usa-se a 6 meses no crédito à habitação) por causa do prazo, das garantias exigidas e da disponibilidade/confiança entre bancos.</p>\n<p><b>Para a inflação arrefecer, não é preciso os preços descerem:</b> basta subirem mais devagar (desinflação).</p><!--sebenta--><h4>Da sebenta: regras prudenciais e instrumentos</h4><ul><li>Além das reservas e do coeficiente de circulação, os bancos cumprem <b>regras prudenciais</b>. O <b>rácio de solvabilidade core tier one</b> = capital principal (capitais próprios e reservas) / ativos ponderados pelo risco.</li><li><b>Rácio de transformação</b> = créditos / depósitos: mede a alavancagem. Exigir que desça é um processo de <b>desalavancagem</b>.</li><li>Instrumentos da política monetária: taxa diretora (principal), <b>operações de open-market</b> (comprar/vender títulos para injetar/retirar moeda), taxas de reserva legal, regras prudenciais. Emprestar diretamente aos governos é proibido pelos estatutos do BCE. O <b>quantitative easing</b> pós-2008 é uma variante de open-market, prolongada e em enorme volume.</li><li>Política cambial: comprar/vender moeda nacional para a valorizar ou desvalorizar.</li><li>Objetivos: <b>monetaristas</b> privilegiam o controlo da inflação; <b>keynesianos</b>, o crescimento e o emprego.</li><li>O IPC é uma média: a inflação de cada grupo pode ser muito diferente, o que explica a divergência entre a inflação «sentida» e a oficial.</li></ul><!--leitura--><h4>Martins e Ferreira, «Esta inflação não é salarial» (lido na íntegra)</h4><p><b>Contexto:</b> entre os anos 90 e a pandemia a inflação esteve ausente do debate, e o sucesso foi atribuído ao <b>banco central independente</b> com mandato de estabilidade de preços. Os autores comparam este consenso a outros que caíram (o pós-guerra julgava ter resolvido o desemprego; o início do séc. XXI julgava as crises coisa do passado, até 2007-08). Depois da reabertura e da guerra na Ucrânia, a inflação chega a 10,6% na zona euro e 10,1% em Portugal (out. 2022).</p><table><tr><th></th><th>Economia neoclássica (BCE, FED)</th><th>Economia política crítica (keynesiana, marxista, institucionalista)</th></tr><tr><td>Origem</td><td>Procura: liquidez dos bancos centrais (minoria) ou estímulos orçamentais e monetários excessivos na pandemia → «sobreaquecimento»</td><td>Oferta: disrupções nas cadeias de distribuição e falta de energia e matérias-primas</td></tr><tr><td>Propagação</td><td>Salários: «desancoragem» das expectativas → espiral salários-preços</td><td>Ligações intersetoriais (energia entra em tudo), poder oligopolista, especulação, conflito distributivo. Os salários sobem depois e só em parte: são <b>consequência</b>, não causa</td></tr><tr><td>Resposta</td><td>Restrição monetária (subir juros) e orçamental (cortar apoios) para comprimir a procura e o emprego</td><td>Combater a desigualdade: controlar margens em setores estratégicos, subir salários, reforçar a contratação coletiva, taxar lucros extraordinários, investimento público na transição energética</td></tr></table><p><b>Três provas na economia portuguesa:</b> (1) a subida começou na energia, depois nos alimentos e só depois no resto: preços «sistemicamente importantes», não excesso de procura (que daria subidas homogéneas); (2) em 2022 os salários nominais subiram pouco, os reais caíram, e as famílias cortaram na alimentação pela primeira vez em 10 anos (desde a troika); (3) lucros extraordinários na energia, grande distribuição e banca, e a parte do trabalho no rendimento desceu: <b>o trabalho sofreu uma pesada derrota</b> no conflito distributivo.</p><p><b>Porque é errado subir os juros:</b> não resolve problemas de oferta; tem custos económicos (menos consumo e investimento) e sociais regressivos; trava o investimento na transição energética; e é pior na periferia (Portugal): crédito privado mais caro, mais juros da dívida pública, pressão para cortar investimento público, mais divergência face ao Norte e mais dependência do BCE.</p><p><b>Conclusão:</b> o problema não é a inflação em si, é a <b>crise do custo de vida</b> por compressão dos salários reais, explicada pela fraca sindicalização e negociação coletiva e pelos aumentos baixos dados pelo Governo à função pública. Lagarde quer «um aperto suficiente»; os autores defendem trazer a política monetária de volta para o debate democrático.</p>",
+   "conceitos": [
+    [
+     "Taxa de juro diretora",
+     "Taxa a que o banco central empresta aos bancos."
+    ],
+    [
+     "Riqueza real",
+     "Valor da riqueza corrigido da inflação."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e10a",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "«Há um ano tinha 100 mil € num depósito a 2%. Não levantei nada nem poupei mais. Por isso, a minha riqueza real aumentou.» Comenta.",
+     "criterios": [
+      "Não necessariamente",
+      "Depende da inflação",
+      "Se a inflação ≥ 2%, a riqueza real não aumentou"
+     ],
+     "modelo": "<p>Não necessariamente. A riqueza nominal aumentou 2%, mas a real depende da inflação: se esta tiver sido igual ou superior a 2%, a riqueza real não aumentou.</p>"
+    },
+    {
+     "id": "e10b",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Considerando a conferência de imprensa do BCE (Lagarde e Guindos, julho de 2023) e o artigo «Esta inflação não é salarial» (Martins e Ferreira), explica (i) os pressupostos comuns e (ii) em que discordam na política monetária.",
+     "criterios": [
+      "Comum: inflação alta (Ucrânia)",
+      "Comum: impactos socioeconómicos da inflação",
+      "Comum: política restritiva penaliza a atividade",
+      "Comum: origem nos preços da energia",
+      "BCE: subir juros para contrair crédito, investimento e consumo",
+      "Martins e Ferreira: custos sociais; subir salários, limitar margens, taxar lucros extraordinários"
+     ],
+     "modelo": "<p>(i) Ambos partem de uma inflação alta face às últimas décadas, no contexto da invasão da Ucrânia; reconhecem os seus impactos socioeconómicos; admitem que a política monetária restritiva penaliza a atividade; e concordam que a inflação começou nos preços da energia. (ii) O BCE considera necessário subir as taxas de juro diretoras para contrair o crédito, o investimento e o consumo e assim baixar a inflação. Martins e Ferreira consideram que essa solução tem fortes custos sociais e é errada: defendem aumentar salários, promover a negociação coletiva, limitar as margens de lucro e taxar os lucros extraordinários.</p>"
+    },
+    {
+     "id": "e10c",
+     "tipo": "mc",
+     "enunciado": "Num contexto de depressão e inflação alta, um banco central independente, focado na inflação, tenderá a…",
+     "opcoes": [
+      "descer as taxas de juro",
+      "subir as taxas de juro",
+      "imprimir moeda para financiar o governo",
+      "não fazer nada"
+     ],
+     "correta": 1,
+     "explicacao": "O objetivo da estabilidade de preços leva-o a subir juros, mesmo à custa da atividade. Um banco dependente do poder político tenderia a apoiar o emprego."
+    },
+    {
+     "id": "e10s1",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "r = 10% e c = 5%. Um banco obtém 1000 € do banco central. Qual a criação monetária máxima (em €)?",
+     "resposta": 7000,
+     "tol": 1,
+     "explicacao": "m = (1 + 0,05)/(0,10 + 0,05) = 7 → <b>7000 €</b>."
+    },
+    {
+     "id": "e10s2",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "No mesmo exemplo (1000 €, c = 5%, r = 10%), quanto fica disponível para novo crédito após a primeira volta (em €)?",
+     "resposta": 855,
+     "tol": 0.5,
+     "explicacao": "1000 − 50 (notas) = 950 depósitos; 950 − 95 (reserva) = <b>855 €</b>."
+    },
+    {
+     "id": "e10s3",
+     "tipo": "mc",
+     "enunciado": "A inflação passa de 8% para 3%. Isto é…",
+     "opcoes": [
+      "deflação",
+      "desinflação",
+      "hiperinflação",
+      "reduflação"
+     ],
+     "correta": 1,
+     "explicacao": "Os preços continuam a subir, mas mais devagar."
+    },
+    {
+     "id": "e10s4",
+     "tipo": "mc",
+     "enunciado": "A inflação, se os juros não subirem, beneficia…",
+     "opcoes": [
+      "credores e rendimentos fixos",
+      "devedores e rendimentos variáveis",
+      "só o Estado",
+      "ninguém"
+     ],
+     "correta": 1,
+     "explicacao": "A dívida vale menos em termos reais; quem tem rendimentos que acompanham os preços perde menos."
+    },
+    {
+     "id": "e10s5",
+     "tipo": "mc",
+     "enunciado": "A taxa de inflação homóloga compara o IPC…",
+     "opcoes": [
+      "com o mês anterior",
+      "com o mesmo mês do ano anterior",
+      "com a média dos últimos 12 meses",
+      "com o ano-base"
+     ],
+     "correta": 1,
+     "explicacao": "A média anual é a média das 12 taxas homólogas."
+    },
+    {
+     "id": "e10s6",
+     "tipo": "mc",
+     "enunciado": "Um pacote de bolachas mantém o preço mas passa de 200 g para 170 g. Isto é…",
+     "opcoes": [
+      "deflação",
+      "reduflação",
+      "desinflação",
+      "arbitragem"
+     ],
+     "correta": 1,
+     "explicacao": "Inflação camuflada: o preço por unidade de medida sobe."
+    },
+    {
+     "id": "e10s7",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Porque é que as taxas diretoras do BCE e a Euribor não são iguais?",
+     "criterios": [
+      "Prazo (BCE muito curto)",
+      "Garantias/colateral (maiores no BCE)",
+      "Disponibilidade e confiança entre bancos (oferta e procura de fundos)"
+     ],
+     "modelo": "<p>Porque diferem em três aspetos: o prazo dos empréstimos (os do banco central são muito curtos, até uma semana, enquanto a Euribor vai de uma semana a um ano); as garantias exigidas (o banco central exige mais colateral, e a Euribor é sem garantia); e a disponibilidade dos bancos para emprestar uns aos outros, que depende da liquidez e da confiança, ou seja, da oferta e procura de fundos em cada momento. Numa crise de confiança, a Euribor afasta-se mais da taxa diretora.</p>"
+    },
+    {
+     "id": "e10t1",
+     "tipo": "mc",
+     "enunciado": "O rácio de transformação de um banco é…",
+     "opcoes": [
+      "capital / ativos ponderados pelo risco",
+      "créditos / depósitos",
+      "reservas / depósitos",
+      "notas / depósitos"
+     ],
+     "correta": 1,
+     "explicacao": "Mede a alavancagem; reduzi-lo é desalavancar."
+    },
+    {
+     "id": "e10t2",
+     "tipo": "mc",
+     "enunciado": "O quantitative easing é…",
+     "opcoes": [
+      "uma subida das reservas legais",
+      "uma variante das operações de open-market, prolongada e de grande volume",
+      "um empréstimo direto do BCE aos governos",
+      "uma desvalorização cambial"
+     ],
+     "correta": 1,
+     "explicacao": "Os bancos centrais compraram títulos em larga escala depois de 2008."
+    },
+    {
+     "id": "e10t3",
+     "tipo": "mc",
+     "enunciado": "Porque é que a inflação sentida por uma família pode ser diferente da oficial?",
+     "opcoes": [
+      "Porque o INE erra sempre",
+      "Porque o IPC é a variação média de um cabaz e cada família consome de forma diferente",
+      "Porque a inflação oficial exclui a alimentação",
+      "Porque o IPC é calculado de 10 em 10 anos"
+     ],
+     "correta": 1,
+     "explicacao": "Quem gasta mais em energia ou alimentação sente mais a inflação quando esses preços sobem."
+    },
+    {
+     "id": "e10r1",
+     "tipo": "mc",
+     "enunciado": "Para Martins e Ferreira, a subida dos salários nominais depois do choque inflacionário é…",
+     "opcoes": [
+      "a principal causa da inflação",
+      "uma consequência e uma recuperação apenas parcial do poder de compra",
+      "irrelevante",
+      "um sinal de excesso de procura"
+     ],
+     "correta": 1,
+     "explicacao": "Os salários sobem depois e menos do que os preços; por isso os salários reais caíram."
+    },
+    {
+     "id": "e10r2",
+     "tipo": "mc",
+     "enunciado": "Que prova dão os autores de que a inflação portuguesa não veio de excesso de procura?",
+     "opcoes": [
+      "Os preços subiram todos ao mesmo ritmo",
+      "A subida começou na energia, depois nos alimentos e só depois no resto",
+      "O desemprego subiu muito",
+      "As exportações caíram"
+     ],
+     "correta": 1,
+     "explicacao": "Excesso de procura daria subidas homogéneas; aqui foram os preços «sistemicamente importantes» a puxar."
+    },
+    {
+     "id": "e10r3",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Porque é que, segundo Martins e Ferreira, a subida das taxas de juro é particularmente prejudicial para países periféricos como Portugal?",
+     "criterios": [
+      "Crédito mais caro reduz investimento privado",
+      "Mais juros da dívida pública → pressão para cortar investimento público",
+      "Aumenta divergência face ao Centro/Norte",
+      "Mais instabilidade financeira e dependência do BCE"
+     ],
+     "modelo": "<p>Porque, além de travar o consumo e o investimento em toda a zona euro, a subida dos juros encarece o financiamento das empresas e, sobretudo, o serviço da dívida pública. Isso cria pressão para cortar o investimento público precisamente nos países que mais precisariam dele para recuperar a distância face ao Centro e ao Norte da Europa. Os juros da dívida periférica tendem a subir mais, o que aumenta a instabilidade financeira e a dependência das decisões do BCE.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "titulo": "Atividade, emprego e desemprego",
+   "aula": "Aula 13",
+   "min": 50,
+   "guia": "<p>Definições do Inquérito ao Emprego do INE.</p><ul><li><b>População ativa</b> = empregados + desempregados (15+ anos, mão-de-obra disponível). <b>Inativos</b>: estudantes, domésticos, reformados, outros.</li><li><b>Empregado</b>: trabalhou pelo menos 1 hora na semana de referência (ou tinha ligação formal a um emprego).</li><li><b>Desempregado</b>: sem trabalho, procurou <i>ativamente</i> e está disponível.</li><li><b>Desencorajado</b>: quer trabalhar mas não procura por achar que não encontra. Conta como <b>inativo</b>: não entra na taxa de desemprego nem na de atividade.</li><li><b>Subemprego</b>: trabalha menos do que o tempo integral e quer trabalhar mais.</li></ul><h4>As taxas</h4><p>$$\\text{Taxa de atividade} = \\frac{\\text{Pop. ativa}}{\\text{Pop. em idade ativa}}$$ $$\\text{Taxa de desemprego} = \\frac{\\text{Desempregados}}{\\text{Pop. ativa}}$$ $$\\text{Taxa de emprego} = \\frac{\\text{Empregados}}{\\text{Pop. em idade ativa}}$$</p><p>As taxas de desemprego e de emprego <b>não somam 100%</b>: têm denominadores diferentes (pop. ativa vs pop. em idade ativa).</p><p><b>Armadilha clássica</b>: desemprego a cair com a taxa de atividade a cair → pode haver mais <b>desencorajados</b>, que saem da população ativa e baixam artificialmente a taxa de desemprego.</p><h4>Tipos e causas</h4><ul><li>Voluntário vs involuntário.</li><li><b>Friccional</b>: rotatividade normal; assimetrias de informação, tempo de procura; voluntário, temporário, curto. Combate: melhor circulação de informação (TIC, centros de emprego).</li><li><b>Cíclico/conjuntural</b>: abrandamento da atividade. Combate: políticas de estabilização. (Subir juros gera desemprego cíclico.)</li><li><b>Estrutural</b>: desequilíbrio persistente (tecnologia, concorrência internacional, demografia). Combate: qualificação e requalificação, infraestruturas, subsídios, proteção aduaneira.</li></ul><p><b>Longa duração</b>: ≥ 12 meses; <b>muito longa</b>: ≥ 24 meses. Políticas <b>ativas</b> (formação, incentivos à contratação, criação de emprego, apoio a empresas) vs <b>passivas</b> (subsídio de desemprego, reformas antecipadas).</p><!--sebenta--><h4>Da sebenta</h4><p>A fonte oficial é o <b>Inquérito ao Emprego do INE</b>. O <b>IEFP</b> também produz dados, mas só sobre quem está inscrito nos centros de emprego (por isso os números diferem).</p><ul><li>Taxa de atividade = ativos / população total</li><li>Taxa de desemprego = desempregados / ativos</li><li>Taxa de emprego = empregados / população 15-64</li><li>Taxa de participação = ativos / população 15-64</li></ul><p>Desemprego de longa duração: mais de 12 meses; de muito longa duração: mais de 24. Combate: friccional → melhor informação (centros de emprego, tecnologias); conjuntural → políticas de estabilização; estrutural → qualificação e requalificação, infraestruturas, subsídios ou isenções, proteção aduaneira.</p>",
+   "conceitos": [
+    [
+     "Desencorajado",
+     "Quer trabalhar mas não procura; conta como inativo."
+    ],
+    [
+     "Desemprego estrutural",
+     "Desequilíbrio persistente entre oferta e procura de trabalho."
+    ],
+    [
+     "Desemprego friccional",
+     "Rotatividade normal do mercado de trabalho."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e11a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Desempregados 1 M, empregados 9 M, pop. em idade ativa 18 M, pop. total 20 M. Taxa de desemprego (%)?",
+     "resposta": 10,
+     "tol": 0.05,
+     "explicacao": "Desempregados / pop. ativa = 1/(1+9) = <b>10%</b>."
+    },
+    {
+     "id": "e11b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Com os mesmos dados (1 M desempregados, 9 M empregados, 18 M em idade ativa), qual a taxa de emprego (%)?",
+     "resposta": 50,
+     "tol": 0.05,
+     "explicacao": "Empregados / pop. em idade ativa = 9/18 = <b>50%</b>."
+    },
+    {
+     "id": "e11c",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Ainda com os mesmos dados, qual a taxa de atividade (%)?",
+     "resposta": 55.56,
+     "tol": 0.1,
+     "explicacao": "Pop. ativa / pop. em idade ativa = 10/18 ≈ <b>55,6%</b>."
+    },
+    {
+     "id": "e11d",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "«A taxa de desemprego e a taxa de emprego somam necessariamente 100%.» Comenta.",
+     "criterios": [
+      "Falso",
+      "Denominadores diferentes: pop. ativa vs pop. em idade ativa",
+      "Exemplo numérico"
+     ],
+     "modelo": "<p>Falso. A taxa de desemprego divide os desempregados pela população ativa; a taxa de emprego divide os empregados pela população em idade ativa. Com denominadores diferentes, não têm de somar 100%: no exemplo, 10% + 50% = 60%.</p>"
+    },
+    {
+     "id": "e11e",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "O governo elogia a descida do desemprego de 10% para 9% (e do de muito longa duração de 4% para 3,5%). No mesmo período, a taxa de atividade caiu de 57% para 51%. Como pode a oposição refutar?",
+     "criterios": [
+      "Definir desencorajados",
+      "Não contam na pop. ativa nem na taxa de desemprego (inativos)",
+      "Descida forte da taxa de atividade sugere aumento de desencorajados",
+      "A descida do desemprego é artificial"
+     ],
+     "modelo": "<p>Os desencorajados são pessoas que querem trabalhar mas deixaram de procurar por acreditarem que não encontram emprego. Não contam como população ativa (são inativos), por isso não entram na taxa de desemprego nem na de atividade. A forte descida da taxa de atividade, de 57% para 51%, sugere um aumento grande de desencorajados, o que reduz artificialmente a taxa de desemprego. A melhoria pode não refletir mais emprego, mas mais pessoas a desistir de procurar.</p>"
+    },
+    {
+     "id": "e11f",
+     "tipo": "mc",
+     "enunciado": "O desemprego criado pelo aumento das taxas de juro é sobretudo…",
+     "opcoes": [
+      "friccional",
+      "cíclico/conjuntural",
+      "estrutural",
+      "voluntário"
+     ],
+     "correta": 1,
+     "explicacao": "Os juros mais altos abrandam a atividade económica, gerando desemprego conjuntural."
+    },
+    {
+     "id": "e11t1",
+     "tipo": "mc",
+     "enunciado": "Porque é que os números de desemprego do IEFP e do INE são diferentes?",
+     "opcoes": [
+      "O IEFP conta só os inscritos nos centros de emprego; o INE faz um inquérito à população",
+      "O INE conta só os desempregados de longa duração",
+      "São iguais por lei",
+      "O IEFP inclui os inativos"
+     ],
+     "correta": 0,
+     "explicacao": "Quem procura emprego sem se inscrever no IEFP conta para o INE mas não para o IEFP."
+    },
+    {
+     "id": "e11t2",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "População 15-64 = 6,5 M; ativos = 5,2 M; empregados = 4,8 M. Qual a taxa de participação (em %)?",
+     "resposta": 80,
+     "tol": 0.1,
+     "explicacao": "5,2/6,5 = <b>80%</b>. (Taxa de emprego seria 4,8/6,5 ≈ 73,8%.)"
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "titulo": "Balança de pagamentos e inserção internacional",
+   "aula": "Aula 14",
+   "min": 50,
+   "guia": "<p>A <b>balança de pagamentos</b> regista os fluxos entre residentes e não residentes. Entradas de divisas = crédito (+); saídas = débito (−).</p><ul><li><b>Balança corrente (BC)</b> = bens + serviços + rendimentos primários (juros, dividendos) + rendimentos secundários/transferências correntes (remessas de emigrantes, transferências correntes da UE).</li><li><b>Balança de capital (BK)</b> = transferências de capital (fundos da UE para infraestruturas, perdão de dívida).</li><li><b>Balança financeira (BF)</b> = investimento direto, de carteira, outro investimento, <b>ativos de reserva</b>.</li></ul><p><b>Equilíbrio fundamental</b>: $$BC + BK + BF = 0$$ (com «erros e omissões» como residual). Se BC + BK > 0 → <b>capacidade de financiamento</b>: o país está a investir no exterior, a BF é negativa e o país <b>aumenta os seus ativos líquidos</b> face ao exterior. Se BC + BK < 0 → necessidade de financiamento.</p><p>Bens <b>transacionáveis</b> (máquinas, turismo) vs <b>não transacionáveis</b> (pão, jornal desportivo em português).</p><h4>Indicadores de inserção internacional</h4><ul><li><b>Taxa de cobertura</b> = X/M × 100.</li><li><b>Grau de abertura</b> = (X+M)/PIB.</li><li><b>Dívida externa</b> (residentes face a não residentes, públicos e privados) ≠ <b>dívida pública</b> (administrações públicas face a todos).</li><li><b>Termos de troca</b> = Pexp/Pimp.</li></ul><p><b>FT, défice do Reino Unido</b>: um défice corrente grande pressiona a moeda em baixa, alimenta inflação importada e baixa o nível de vida; a depreciação é muitas vezes parte da solução. <b>«Privilégio exorbitante» do dólar</b>: os EUA financiam défices enormes porque o mundo precisa de dólares; défice corrente compensado por excedente financeiro.</p><!--leitura--><h4>FT (Romei, set. 2022), «UK's yawning current account deficit»</h4><p>O défice da balança corrente do Reino Unido atingiu um recorde de <b>8,3% do PIB</b> (1.º trim. 2022), sobretudo por causa das importações de energia depois da invasão da Ucrânia. O país nunca dependeu tanto de dinheiro estrangeiro desde que há registos (1955).</p><ul><li>Com consumo muito acima da produção, a libra só mantém o valor se os estrangeiros continuarem a <b>emprestar</b> ao Reino Unido ou a <b>comprar ativos</b> (terrenos, casas, empresas). Se a confiança cair, os capitais saem, os ativos desvalorizam e a libra cai (já estava no mínimo de 37 anos face ao dólar).</li><li>No início do século, o défice comercial era em parte compensado por rendimentos de investimentos no estrangeiro; agora os rendimentos primários e as transferências também são negativos.</li><li>Vender ativos não é estratégia de longo prazo: o país fica mais pobre e aumenta os rendimentos que saem para o exterior, piorando a balança corrente no futuro, o que pressiona a moeda, alimenta inflação importada e baixa o nível de vida.</li><li>A depreciação é muitas vezes parte da solução: torna as exportações competitivas, mas funciona sobretudo porque encarece as importações e os consumidores compram menos lá fora.</li><li>A dependência de financiamento externo pressiona o Banco de Inglaterra a subir os juros. A favor do Reino Unido: instituições sólidas e Estado de direito.</li><li>Crises passadas: final dos anos 70 (ajuda do FMI) e 1992 (saída do mecanismo de taxas de câmbio europeu).</li></ul>",
+   "conceitos": [
+    [
+     "Capacidade de financiamento",
+     "BC + BK > 0: o país empresta ou investe no exterior."
+    ],
+    [
+     "Taxa de cobertura",
+     "Exportações / importações × 100."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e12a",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Exp. bens 8, exp. serviços 5, imp. bens 7, imp. serviços 6, rend. primários +2, rend. secundários −3 (M€). Saldo da balança corrente?",
+     "resposta": -1,
+     "tol": 0.01,
+     "explicacao": "BC = (8 + 5) − (7 + 6) + 2 − 3 = <b>−1 M€</b>."
+    },
+    {
+     "id": "e12b",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Com BC = −1 M€ e transferências de capital = +2 M€, qual o saldo da balança financeira?",
+     "resposta": -1,
+     "tol": 0.01,
+     "explicacao": "BC + BK + BF = 0 → BF = −(−1 + 2) = <b>−1 M€</b>."
+    },
+    {
+     "id": "e12c",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Nesse caso (BC + BK = +1), o país está a aumentar ou a reduzir os seus ativos líquidos face ao exterior? Explica.",
+     "criterios": [
+      "BC + BK > 0: capacidade de financiamento",
+      "BF negativa: investe mais no exterior do que capta",
+      "Aumenta os ativos líquidos"
+     ],
+     "modelo": "<p>Está a aumentar. BC + BK = +1 M€ indica capacidade de financiamento face ao exterior. Isso reflete-se numa balança financeira negativa (−1 M€): o país investe mais no exterior do que capta, aumentando os seus ativos líquidos face ao resto do mundo.</p>"
+    },
+    {
+     "id": "e12d",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Exportações 45, importações 60. Taxa de cobertura (%)?",
+     "resposta": 75,
+     "tol": 0.1,
+     "explicacao": "45/60 × 100 = <b>75%</b>: importa mais do que exporta."
+    },
+    {
+     "id": "e12e",
+     "tipo": "mc",
+     "enunciado": "As remessas dos emigrantes registam-se na…",
+     "opcoes": [
+      "balança de capital",
+      "balança financeira",
+      "balança corrente (rendimentos secundários)",
+      "dívida externa"
+     ],
+     "correta": 2,
+     "explicacao": "São transferências correntes, na balança corrente."
+    },
+    {
+     "id": "e12r1",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Segundo o FT, que défice da balança corrente atingiu o Reino Unido no 1.º trimestre de 2022 (em % do PIB)?",
+     "resposta": 8.3,
+     "tol": 0.05,
+     "explicacao": "Recorde de <b>8,3%</b> do PIB, impulsionado pela energia importada."
+    },
+    {
+     "id": "e12r2",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Porque é que vender ativos a estrangeiros não é uma solução de longo prazo para financiar um défice corrente, segundo o artigo do FT?",
+     "criterios": [
+      "O país fica mais pobre (perde ativos)",
+      "Aumentam os rendimentos pagos ao exterior (rendimentos primários negativos)",
+      "Piora a balança corrente no futuro",
+      "Pressão na moeda, inflação importada, nível de vida"
+     ],
+     "modelo": "<p>Vender terrenos, casas ou empresas a estrangeiros traz divisas no imediato, mas o país fica com menos património e passa a pagar ao exterior os lucros, rendas e juros gerados por esses ativos. Esses rendimentos primários negativos pioram a balança corrente nos anos seguintes, o que volta a pressionar a moeda em baixa, alimenta a inflação importada e reduz o nível de vida.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "titulo": "Stocks, fluxos e causalidade",
+   "aula": "Aulas 15–16",
+   "min": 35,
+   "guia": "<h4>Stocks e fluxos</h4><p><b>Fluxos</b> ocorrem durante um período (vídeo); <b>stocks</b> são a situação num momento (fotografia), em geral no fim do período.</p><table><tr><th>Stock</th><th>Fluxo</th></tr><tr><td>Dívida pública</td><td>Défice/excedente orçamental</td></tr><tr><td>Número de desempregados</td><td>Pessoas que perderam o emprego</td></tr><tr><td>Capital</td><td>Investimento do ano</td></tr><tr><td>Riqueza; quantidade de moeda; população total</td><td>Rendimento; PIB; exportações e importações; variação da população</td></tr></table><p>Ambos podem crescer em termos <b>nominais</b> e cair em termos <b>reais</b>. Atenção ao <b>ano base</b> (com a covid, usar 2019 e não 2020).</p><p><b>Dívida em valor vs em % do PIB</b>: «a dívida passou de 280 para 282 mil milhões, logo o governo mentiu» → não necessariamente: se o PIB cresceu mais do que 2/280 ≈ 0,7%, o <b>rácio</b> dívida/PIB desceu.</p><h4>Causalidade e correlação</h4><p>Uma correlação entre A e B pode resultar de: A causa B; B causa A; causalidade bidirecional; ou <b>correlação espúria</b> (causa comum C, ou coincidência). Provar causalidade exige testes robustos e uma explicação lógica.</p><p>Noções de causalidade: econometria básica; <b>Granger</b> (através do tempo: a(t−1) → b(t)); avaliações de impacto (contrafactual, grupos de controlo); <b>realismo crítico</b> (regularidades; a causalidade está nos mecanismos sociais). Ex.: salário mínimo e desemprego. A teoria neoclássica prevê mais desemprego, mas Card e Krueger (1994, New Jersey) não o confirmam.</p>",
+   "conceitos": [
+    [
+     "Stock",
+     "Grandeza medida num momento (ex.: dívida)."
+    ],
+    [
+     "Fluxo",
+     "Grandeza medida durante um período (ex.: défice)."
+    ],
+    [
+     "Causalidade de Granger",
+     "X causa Y se valores passados de X ajudam a prever Y."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e13a",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "«O governo está a mentir: disse que ia reduzir o peso da dívida pública no PIB, mas a dívida passou de 280 para 282 mil milhões.» Comenta.",
+     "criterios": [
+      "Não necessariamente",
+      "O compromisso é sobre o rácio dívida/PIB",
+      "Se o PIB nominal crescer mais (≈ 0,7%) do que a dívida, o rácio desce"
+     ],
+     "modelo": "<p>Não necessariamente. O compromisso era reduzir o <b>peso</b> da dívida no PIB, isto é, o rácio. A dívida aumentou cerca de 0,7% (2/280); se o PIB nominal tiver crescido mais do que isso, o rácio dívida/PIB desceu e o compromisso foi cumprido.</p>"
+    },
+    {
+     "id": "e13b",
+     "tipo": "mc",
+     "enunciado": "Qual destes é um stock?",
+     "opcoes": [
+      "O défice orçamental de 2026",
+      "As exportações de 2026",
+      "A dívida pública a 31 de dezembro",
+      "O investimento de 2026"
+     ],
+     "correta": 2,
+     "explicacao": "A dívida é uma posição num momento; as outras são fluxos ao longo do ano."
+    },
+    {
+     "id": "e13c",
+     "tipo": "mc",
+     "enunciado": "Países com mais gelados vendidos têm mais afogamentos. A explicação mais provável é…",
+     "opcoes": [
+      "os gelados causam afogamentos",
+      "os afogamentos causam a venda de gelados",
+      "uma causa comum: o calor/verão",
+      "causalidade bidirecional"
+     ],
+     "correta": 2,
+     "explicacao": "É uma correlação espúria por causa comum (C causa A e B)."
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "titulo": "Produtividade e competitividade",
+   "aula": "Aula 17",
+   "min": 40,
+   "guia": "<p><b>Destruição criativa</b> (Schumpeter): empresas que não acompanham a inovação vão à falência. <b>Paradoxo de Solow</b>: «vê-se a era dos computadores em todo o lado menos nas estatísticas de produtividade».</p><p><b>Produtividade</b>: relação entre inputs e outputs; fazer mais com menos meios (eficiência). Indicador mais usado: <b>produtividade aparente do trabalho</b> = produção ou VAB / trabalhadores ou horas. Depende muito do <b>capital por trabalhador</b> (intensidade capitalística), da tecnologia, organização, instituições, infraestruturas… Não mede o esforço dos trabalhadores.</p><ul><li><b>Rendimentos marginais crescentes</b>: cada aumento de input dá aumentos cada vez maiores de output (economias de escala, <i>learning by doing</i>); curva convexa.</li><li><b>Rendimentos marginais decrescentes</b>: aumentos cada vez menores (saturação); curva côncava.</li><li><b>Taylorismo</b>: racionalização do trabalho e vigilância para intensificar a produção.</li></ul><h4>Competitividade</h4><p>Conceito não consensual: capacidade de enfrentar ou vencer a concorrência, ou de vender nos mercados internacionais. Indicadores: saldo comercial, quota de exportações, IDE. Formas: pelos <b>custos</b> (preço; taxa de câmbio real efetiva) e pela <b>qualidade</b> (tecnologia, design). <b>Krugman</b>: aplicada a países, a competitividade é um conceito vazio; o que importa é a produtividade.</p><p>Mais produtividade não garante mais competitividade: reputação (vinho francês vs português), escala, proximidade aos mercados (Leste europeu perto da Alemanha), financiamento, câmbio. E ganhos de produtividade podem não chegar aos salários.</p><p><b>Balassa-Samuelson</b> (Big Mac): os transacionáveis têm preços iguais entre países; ganhos de produtividade nos transacionáveis sobem os salários, que se propagam ao setor não transacionável (onde a produtividade é parecida) → preços mais altos nos países ricos e apreciação da taxa de câmbio real.</p><p><b>FT</b>: os EUA alargaram o diferencial de produtividade face à zona euro e ao Reino Unido; Isabel Schnabel defende mais investimento em tecnologia e inovação.</p><!--leitura--><h4>FT (mar. 2024), «Europe faces competitiveness crisis»</h4><ul><li>No 4.º trim. 2023 a produtividade da zona euro caiu 1,2% face ao ano anterior e a dos EUA subiu 2,6%. Em 20 anos, a produtividade do trabalho nos EUA cresceu mais do dobro da da zona euro e do Reino Unido; desde 2019, +6% nos EUA contra cerca de 1% na Europa.</li><li>Parte da diferença de crescimento vem da demografia (população americana mais jovem, a crescer e a trabalhar mais horas), mas uma grande parte é produzir mais <b>por hora</b>.</li><li><b>Causas nos EUA:</b> grande estímulo orçamental centrado na indústria verde, recontratações, vaga de criação de empresas; os empregadores automatizam quando falta mão-de-obra.</li><li><b>Causas na Europa:</b> menos apoio orçamental, choque energético muito maior, fragmentação dos mercados financeiros, da política orçamental e da regulação; não aproveitou os ganhos das tecnologias digitais; contratou para tapar buracos mesmo com desajuste de competências; investimento público e privado abaixo dos EUA.</li><li><b>Respostas:</b> Schnabel (BCE) fala de «crise de competitividade» e pede mais concorrência e execução rápida do Next Generation EU; Draghi diz que é preciso muitíssimo dinheiro, público e privado, em pouco tempo. Se o atraso continuar, o PIB europeu cresceria menos um ponto percentual por ano.</li><li><b>Céticos:</b> a fraqueza europeia pode ser estatística (empresas a reter trabalhadores na desaceleração); a força americana vem da procura, com um défice orçamental acima de 6%; a IA pode não passar ao lado da Europa.</li></ul>",
+   "conceitos": [
+    [
+     "Produtividade aparente do trabalho",
+     "Produção (ou VAB) por trabalhador ou por hora."
+    ],
+    [
+     "Destruição criativa",
+     "Falência de empresas que não acompanham a inovação (Schumpeter)."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e14a",
+     "tipo": "mc",
+     "enunciado": "Para Krugman, aplicada às economias nacionais, a competitividade…",
+     "opcoes": [
+      "é o principal objetivo da política económica",
+      "é um conceito vazio; o que importa é a produtividade",
+      "mede-se pela taxa de câmbio",
+      "é igual ao saldo comercial"
+     ],
+     "correta": 1,
+     "explicacao": "«A obsessão com a competitividade é perigosa e errada.» O nível de vida depende da produtividade."
+    },
+    {
+     "id": "e14b",
+     "tipo": "mc",
+     "enunciado": "Rendimentos marginais crescentes correspondem a uma curva de produção…",
+     "opcoes": [
+      "côncava",
+      "convexa",
+      "horizontal",
+      "decrescente"
+     ],
+     "correta": 1,
+     "explicacao": "Cada aumento de input gera aumentos cada vez maiores de output (economias de escala)."
+    },
+    {
+     "id": "e14c",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Uma empresa ou país mais produtivo é necessariamente mais competitivo? Dá três exemplos de outros fatores.",
+     "criterios": [
+      "Não necessariamente",
+      "Capacidade de escoar a produção / proximidade aos mercados",
+      "Reputação",
+      "Escala",
+      "Financiamento, rapidez, câmbio"
+     ],
+     "modelo": "<p>Não necessariamente. A competitividade depende de outros fatores: a capacidade de escoar a produção (os países do Leste europeu estão mais perto da Alemanha do que Portugal), a reputação (vinho ou perfume francês), a escala e a promoção comercial, o acesso a financiamento, a rapidez nos negócios e o valor da moeda.</p>"
+    },
+    {
+     "id": "e14r1",
+     "tipo": "mc",
+     "enunciado": "Segundo o FT, porque é que a produtividade europeia ficou atrás da americana?",
+     "opcoes": [
+      "Porque a Europa investiu demasiado",
+      "Menos estímulo orçamental, choque energético maior e fragmentação financeira e regulatória",
+      "Porque os europeus trabalham mais horas",
+      "Porque o euro está forte"
+     ],
+     "correta": 1,
+     "explicacao": "Também não aproveitou tão cedo os ganhos das tecnologias digitais."
+    },
+    {
+     "id": "e14r2",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Que argumentos usam os céticos para dizer que a vantagem de produtividade dos EUA pode não ser estrutural?",
+     "criterios": [
+      "Retenção de trabalhadores na Europa (fenómeno estatístico)",
+      "Força dos EUA vem da procura (défice >6%)",
+      "IA pode beneficiar também a Europa"
+     ],
+     "modelo": "<p>Alguns economistas acham que a fraqueza europeia é sobretudo estatística: as empresas, que tiveram dificuldade em contratar depois da Covid, estão a reter trabalhadores durante a desaceleração, o que baixa a produção por trabalhador. Outros dizem que a produtividade americana é empurrada pela procura, alimentada por um défice orçamental acima de 6% do PIB, e que a Europa e o Reino Unido têm a procura deprimida. Há ainda quem acredite que um eventual salto de produtividade ligado à inteligência artificial não deixará a zona euro de fora.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "titulo": "Orçamento do Estado e dívida pública",
+   "aula": "Aula 18",
+   "min": 55,
+   "guia": "<p><b>Objetivos da intervenção do Estado</b>: eficiência; redistribuição; estabilização macroeconómica; inserção internacional equilibrada; soberania (controlo de recursos). <b>Políticas</b>: monetária, orçamental (neoliberal: equilíbrio; keynesiana: contra-cíclica), comercial, regulação (ERSE, ANACOM, ERC, Banco de Portugal, CMVM), rendimentos, sociais, coesão, industrial, ciência.</p><h4>Orçamento do Estado</h4><p>Despesas correntes (pessoal, bens e serviços, juros, transferências, subsídios) e de capital (investimento, transferências de capital). Receitas correntes (impostos diretos e indiretos, contribuições, taxas, rendimentos de propriedade, transferências, vendas) e de capital. Classificação funcional: soberania, sociais, económicas.</p><ul><li><b>Saldo global</b> = receitas − despesas (sem emissão/amortização de dívida).</li><li><b>Saldo primário</b> = saldo global sem os juros.</li><li><b>Saldo estrutural</b> (corrigido do ciclo): o que haveria com o PIB no potencial, sem medidas temporárias.</li><li><b>Estabilizadores automáticos</b>: se o PIB sobe, receitas ↑ e despesas ↓ (saldo melhora), e o contrário em recessão.</li></ul><h4>Dívida pública e sustentabilidade</h4><p>A dívida é o <b>stock</b> acumulado de empréstimos para financiar défices passados; pesa no orçamento pelos juros.</p><p>Dinâmica do rácio dívida/PIB (fórmula da aula):</p><p>$$\\text{Estacionariedade: } i = g + \\beta$$ $$\\text{Descendente: } i < g + \\beta \\qquad \\text{Ascendente: } i > g + \\beta$$</p><p><b>i</b> = taxa de juro média do stock da dívida; <b>g</b> = crescimento nominal do PIB; <b>β</b> = saldo primário em relação ao PIB. Se o rácio estava estacionário e <b>i aumenta</b> (ceteris paribus) → i > g + β → trajetória <b>ascendente</b>.</p><p><b>Mercado secundário</b>: se os juros da dívida caem no secundário e o Estado não emitiu dívida nova → <b>nenhum efeito direto</b> no OE; efeito <b>indireto</b>: financiamento futuro mais barato (e o contrário se subirem).</p><!--sebenta--><h4>Da sebenta: as políticas no quadro europeu</h4><p>Em Portugal, as receitas de <b>privatizações</b> vão obrigatoriamente para reduzir a dívida pública e não entram no orçamento. Na zona euro, a autonomia nacional está muito condicionada:</p><ul><li><b>Política comercial:</b> a UE é uma união aduaneira (pauta exterior comum); negoceia a Comissão Europeia.</li><li><b>Política monetária e cambial:</b> conduzida pelo BCE.</li><li><b>Política orçamental:</b> limitada pelo Pacto de Estabilidade e Crescimento e pelo <b>Tratado Orçamental (2012)</b>, com limites ao défice e à dívida e revisão prévia dos orçamentos pela Comissão.</li><li><b>Regulação:</b> respeita o direito europeu da concorrência; a União Bancária leva a supervisão bancária para a escala europeia.</li></ul><p>Política comercial: instrumentos são direitos aduaneiros, quotas, subsídios à exportação e normas técnicas; objetivos podem ser o equilíbrio externo, a política industrial, o emprego ou razões estratégicas (segurança alimentar, indústria militar).</p>",
+   "conceitos": [
+    [
+     "Saldo primário",
+     "Saldo orçamental excluindo os juros da dívida."
+    ],
+    [
+     "Estabilizadores automáticos",
+     "Receitas e despesas que reagem ao ciclo e o atenuam."
+    ],
+    [
+     "Estacionariedade da dívida",
+     "i = g + β: o rácio dívida/PIB fica constante."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e15a",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "O rácio dívida/PIB do país Z estava estacionário em 2022-2024. Em 2025, ceteris paribus, a taxa de juro média do stock de dívida aumentou. Qual o efeito na trajetória? Apresenta a fórmula da estacionariedade.",
+     "criterios": [
+      "Fórmula: i = g + β",
+      "Definir i, g e β",
+      "Com i maior: i > g + β",
+      "Trajetória ascendente do rácio"
+     ],
+     "modelo": "<p>A estacionariedade do rácio dívida/PIB verifica-se quando <b>i = g + β</b>, sendo i a taxa de juro média do stock da dívida, g a taxa de crescimento nominal do PIB e β o saldo primário em relação ao PIB. Se i aumenta e o resto se mantém, passa a ser i > g + β, e o rácio entra numa trajetória <b>ascendente</b>.</p>"
+    },
+    {
+     "id": "e15b",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "No mercado secundário, a taxa de juro média da dívida do país X caiu de 3% para 2%, sem novas emissões. Efeitos diretos e indiretos no Orçamento do Estado?",
+     "criterios": [
+      "Efeito direto: nenhum",
+      "Mercado secundário e sem novas emissões",
+      "Indireto: financiamento futuro em condições mais favoráveis"
+     ],
+     "modelo": "<p>Diretamente não há impacto, porque o Estado não emitiu dívida nova e a variação ocorreu no mercado secundário, onde se transacionam títulos já emitidos. Indiretamente, a descida indica que o Estado poderá financiar-se no futuro em condições mais favoráveis, reduzindo o custo das próximas emissões.</p>"
+    },
+    {
+     "id": "e15c",
+     "tipo": "mc",
+     "enunciado": "Numa recessão, sem nenhuma medida nova, o saldo orçamental tende a…",
+     "opcoes": [
+      "melhorar",
+      "piorar",
+      "manter-se",
+      "ficar sempre positivo"
+     ],
+     "correta": 1,
+     "explicacao": "Os estabilizadores automáticos fazem cair a receita e subir a despesa (subsídios de desemprego)."
+    },
+    {
+     "id": "e15d",
+     "tipo": "mc",
+     "enunciado": "i = 3%, g = 4%, β = 1%. A trajetória do rácio dívida/PIB é…",
+     "opcoes": [
+      "estacionária",
+      "descendente",
+      "ascendente",
+      "impossível de saber"
+     ],
+     "correta": 1,
+     "explicacao": "g + β = 5% > i = 3% → trajetória descendente."
+    },
+    {
+     "id": "e15t1",
+     "tipo": "mc",
+     "enunciado": "Em Portugal, as receitas das privatizações…",
+     "opcoes": [
+      "entram como receita corrente",
+      "vão obrigatoriamente para a redução da dívida pública e não são contabilizadas no orçamento",
+      "financiam o SNS",
+      "são transferidas para a UE"
+     ],
+     "correta": 1,
+     "explicacao": "Por isso não melhoram o saldo orçamental."
+    },
+    {
+     "id": "e15t2",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Que limitações tem um Estado da zona euro na condução das suas políticas económicas?",
+     "criterios": [
+      "Comercial: união aduaneira, Comissão Europeia",
+      "Monetária/cambial: BCE",
+      "Orçamental: PEC e Tratado Orçamental",
+      "Regulação: concorrência europeia, União Bancária"
+     ],
+     "modelo": "<p>A política comercial é feita à escala europeia, porque a UE é uma união aduaneira com pauta exterior comum e é a Comissão que negoceia os acordos. A política monetária e cambial pertence ao BCE. A política orçamental fica condicionada pelo Pacto de Estabilidade e Crescimento e pelo Tratado Orçamental de 2012, que limitam o défice e a dívida e obrigam a submeter os orçamentos à Comissão. A regulação tem de respeitar o direito europeu da concorrência, e a União Bancária transfere a supervisão dos bancos para o nível europeu.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e16",
+   "titulo": "Mercados de trabalho",
+   "aula": "Aula 19",
+   "min": 40,
+   "guia": "<p>O trabalho como domínio separado da vida é <b>histórico</b>: com as fábricas do capitalismo industrial, o local de trabalho separa-se da casa, o relógio define o ritmo e a produção separa-se da reprodução (e amplifica-se a diferença entre homens e mulheres).</p><h4>Hipóteses do paradigma neoclássico (concorrência pura e perfeita)</h4><ul><li><b>Atomicidade</b>: muitos compradores e vendedores pequenos, nenhum influencia sozinho o preço (o salário).</li><li><b>Homogeneidade</b>: mão-de-obra idêntica e intersubstituível.</li><li><b>Mobilidade perfeita</b> de capital e trabalho.</li><li><b>Informação perfeita</b>.</li><li>O salário como único regulador.</li><li>Independência entre oferta e procura.</li></ul><h4>Flexibilidade</h4><p>Neoclássicos: salários reais ↓ → procura de trabalho ↑ → desemprego ↓. Keynesianos (efeito bola de neve): salários ↓ → rendimentos ↓ → consumo ↓ → procura efetiva ↓ → produção ↓ → desemprego ↑. Visões: autonomia e empreendedorismo vs insegurança, precariedade e exploração.</p><p><b>Segmentação</b> (Doeringer, Piore): mercado imperfeito com segmento <b>primário</b> (estável, bons salários e condições, qualificado) e <b>secundário</b> (precário, instável, desqualificado).</p><p><b>Formas atípicas</b>: tempo parcial, contratos a prazo, estágios, <b>falsos recibos verdes</b> (trabalhador classificado como independente mas que responde a uma hierarquia; ilegal; perde férias e subsídios). A mobilidade é flexibilidade positiva ou precariedade?</p>",
+   "conceitos": [
+    [
+     "Atomicidade",
+     "Muitos agentes pequenos; nenhum influencia sozinho o preço."
+    ],
+    [
+     "Segmentação",
+     "Divisão entre empregos estáveis (primário) e precários (secundário)."
+    ],
+    [
+     "Falso recibo verde",
+     "Trabalhador dependente disfarçado de independente."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e16a",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "O paradigma neoclássico pressupõe a atomicidade no mercado de trabalho. Explica em que consiste.",
+     "criterios": [
+      "Número elevado de compradores e vendedores",
+      "De reduzida dimensão",
+      "Nenhum consegue individualmente influenciar o preço (salário)",
+      "O preço resulta da ação conjunta"
+     ],
+     "modelo": "<p>A atomicidade significa que no mercado de trabalho há um número elevado de compradores (empregadores) e vendedores (trabalhadores) de reduzida dimensão, nenhum dos quais consegue, individualmente, influenciar de forma significativa o preço, isto é, o salário. Este resulta da ação conjunta de todos, e não da atuação de cada um.</p>"
+    },
+    {
+     "id": "e16b",
+     "tipo": "mc",
+     "enunciado": "Na análise keynesiana, uma descida generalizada dos salários tende a…",
+     "opcoes": [
+      "reduzir o desemprego",
+      "aumentar o desemprego, pela queda da procura",
+      "não ter efeitos",
+      "aumentar a procura de produtos"
+     ],
+     "correta": 1,
+     "explicacao": "Efeito bola de neve: menos rendimento → menos consumo → menos procura → menos produção → mais desemprego."
+    }
+   ]
+  },
+  {
+   "id": "e17",
+   "titulo": "Mercados financeiros",
+   "aula": "Aula 21",
+   "min": 40,
+   "guia": "<p><b>Financiamento indireto</b> (via intermediários: bancos, seguradoras, fundos de pensões, que executam pagamentos, transformam maturidades e processam informação) vs <b>direto</b> (mercados financeiros: empresas e Estados emitem títulos).</p><h4>As três características teóricas que tornam os mercados potencialmente mais favoráveis do que os bancos</h4><ul><li><b>Eficiência</b>: transações a preços que correspondem ao valor intrínseco do ativo.</li><li><b>Liquidez</b>: capacidade de um ativo se transformar em dinheiro rapidamente.</li><li><b>Profundidade</b>: negociar montantes grandes sem alterar os preços.</li></ul><p><b>Classificação</b>: por segmento (monetário < 1 ano; capitais > 1 ano, obrigações e ações; cambial; commodities); por tipo (<b>primário</b>: emissão; <b>secundário</b>: títulos já emitidos, de balcão ou em bolsa); por prazo (spot vs futuros).</p><p><b>Instrumentos</b>: ações (capital próprio), obrigações (dívida), <b>derivados</b> (valor ligado a um ativo subjacente; cobrir risco ou especular; alavancagem): futuros, opções, swaps. <b>CDS</b>: paga ao portador em caso de falência; o preço sobe com o risco. <b>Empréstimos hipotecários</b> e a crise de 2008 (subprime, mortgage-backed securities, falhas de regulação; filme <i>Inside Job</i>).</p><p><b>Financeirização</b> (Epstein): crescente importância dos mercados, motivos, instituições e elites financeiras na economia e na sua governação. Bem público ou fonte de instabilidade?</p><p><b>Rigging the Game</b>: as empresas americanas competem, no fim, contra o Estado chinês (intervenção, investimento coordenado, procura protegida, controlo de cadeias estratégicas). Pergunta crítica: é único na história industrial? (os EUA e a Europa também usaram política industrial e protecionismo).</p>",
+   "conceitos": [
+    [
+     "Liquidez",
+     "Facilidade de transformar um ativo em dinheiro."
+    ],
+    [
+     "Derivado",
+     "Contrato cujo valor depende de um ativo subjacente."
+    ],
+    [
+     "Financeirização",
+     "Peso crescente das finanças na economia e na governação."
+    ]
+   ],
+   "ex": [
+    {
+     "id": "e17a",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Apresenta de forma sucinta as três características que, no plano teórico, definem os mercados financeiros e os tornam potencialmente mais favoráveis do que o recurso aos bancos.",
+     "criterios": [
+      "Eficiência",
+      "Liquidez",
+      "Profundidade"
+     ],
+     "modelo": "<p><b>Eficiência</b>: as transações fazem-se a preços que correspondem ao valor intrínseco do ativo. <b>Liquidez</b>: os ativos transformam-se em dinheiro no menor tempo possível. <b>Profundidade</b>: é possível negociar montantes significativos sem provocar alterações de preço.</p>"
+    },
+    {
+     "id": "e17b",
+     "tipo": "mc",
+     "enunciado": "A emissão de obrigações do Tesouro pela primeira vez ocorre no…",
+     "opcoes": [
+      "mercado secundário",
+      "mercado primário",
+      "mercado cambial",
+      "mercado de commodities"
+     ],
+     "correta": 1,
+     "explicacao": "O primário é o da emissão; o secundário é o da negociação de títulos já emitidos."
+    },
+    {
+     "id": "e17c",
+     "tipo": "mc",
+     "enunciado": "Se o risco de falência de um Estado aumenta, o preço do CDS sobre a sua dívida…",
+     "opcoes": [
+      "desce",
+      "sobe",
+      "não muda",
+      "passa a zero"
+     ],
+     "correta": 1,
+     "explicacao": "O CDS paga em caso de default; quanto maior o risco, mais caro."
+    }
+   ]
+  }
+ ],
+ "antigos": [
+  {
+   "id": "ecoT26",
+   "titulo": "Teste intercalar 2026/27 (12 nov) – com soluções",
+   "url": "https://drive.google.com/file/d/127N84HERZXK2CUq1i_paOc8oufpMA-n4/view",
+   "nota": "O teu teste deste ano. 1h30. Foi até à aula 14.",
+   "ex": [
+    "e1c",
+    "e3b",
+    "e5a",
+    {
+     "id": "x26_4a",
+     "tema": "e7",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Contrasta a teoria das vantagens absolutas (Smith) com a das vantagens comparativas (Ricardo).",
+     "criterios": [
+      "Absolutas: com os mesmos recursos, produz mais por unidade de tempo",
+      "Comparativas: o que produz comparativamente mais eficientemente face aos outros"
+     ],
+     "modelo": "<p>A teoria das vantagens absolutas diz que, com os mesmos recursos, um país produz mais de um bem numa unidade de tempo do que outro. A das vantagens comparativas analisa quais os bens que um país produz de forma comparativamente mais eficiente face aos outros, isto é, com menor custo de oportunidade.</p>"
+    },
+    {
+     "id": "x26_4b",
+     "tema": "e7",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "País A: X = 105, Y = 110; País B: X = 50, Y = 100 (pessoas-ano por unidade). Quais as consequências para as relações económicas segundo cada teoria?",
+     "criterios": [
+      "Absolutas: B é melhor em ambos, não há troca",
+      "Comparativas: A tem vantagem em Y (1 Y = 110/105 X vs 2 X em B)",
+      "B especializa-se em X",
+      "Cada um exporta o excedente"
+     ],
+     "modelo": "<p>Segundo as vantagens absolutas, não há razão para trocar: B produz ambos os bens com menos trabalho. Segundo as vantagens comparativas, A é «menos mau» a produzir Y: em A, 1 Y vale 110/105 ≈ 1,05 X, enquanto em B vale 100/50 = 2 X. A especializa-se em Y e B em X; cada um produz mais do que consome do seu bem e exporta o excedente.</p>"
+    },
+    "e6a",
+    {
+     "id": "x26_6",
+     "tema": "e6",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Quando começou a recolha sistemática de indicadores de contabilidade nacional? Para que servem? Na crise de 1929, compara a necessidade de dados do laissez faire com a dos defensores do planeamento.",
+     "criterios": [
+      "Século XX",
+      "Sintetizar a atividade e a sua evolução",
+      "1929 sem dados fiáveis",
+      "Laissez faire não precisa (não quer intervir)",
+      "Planeamento (keynesiano/socialista) precisa: contexto e avaliação"
+     ],
+     "modelo": "<p>A recolha sistemática só começa no século XX; os indicadores sintetizam a atividade económica, o seu estado e a sua evolução. Em 1929 não havia dados fiáveis sobre emprego ou rendimento. Com o laissez faire não há grande necessidade de dados, porque não se pretende intervir; o planeamento, keynesiano ou socialista, precisa deles para conhecer o contexto onde vai atuar e avaliar os resultados.</p>"
+    },
+    {
+     "id": "x26_71",
+     "tema": "e9",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Consumo 70, dívida pública 120, EBE 30, X 50, M 60, Pexp 60, Pimp 100, I 20, juros 10, lucros 15, salários 70, rend. exterior −10 (M€). Qual o PIB?",
+     "resposta": 100,
+     "tol": 0.01,
+     "explicacao": "Y = Salários + EBE = 70 + 30 = <b>100 M€</b>. O EBE já inclui juros, lucros e rendas, por isso não se somam outra vez."
+    },
+    {
+     "id": "x26_72",
+     "tema": "e9",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Com os dados anteriores, qual o valor dos gastos públicos?",
+     "resposta": 20,
+     "tol": 0.01,
+     "explicacao": "G = Y − C − I − X + M = 100 − 70 − 20 − 50 + 60 = <b>20 M€</b>."
+    },
+    {
+     "id": "x26_73",
+     "tema": "e9",
+     "tipo": "num",
+     "pontos": 1.5,
+     "enunciado": "Ainda com esses dados, qual o grau de abertura ao exterior (%)?",
+     "resposta": 110,
+     "tol": 0.1,
+     "explicacao": "(X + M)/PIB = 110/100 = <b>110%</b>. Mostra a exposição da economia ao que acontece no exterior."
+    },
+    "e9g",
+    {
+     "id": "x26_9",
+     "tema": "e7",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Elenca e explica brevemente três fatores para a especialização produtiva entre países.",
+     "criterios": [
+      "Economias de escala",
+      "Economias de aglomeração",
+      "Diferenças entre regiões (clima, solos, fatores, políticas, pontos de partida)"
+     ],
+     "modelo": "<p><b>Economias de escala</b>: o custo por unidade cai à medida que se produz mais, porque se dilui o capital fixo. <b>Economias de aglomeração</b>: as empresas beneficiam de ter outras do mesmo setor por perto, por exemplo pela mão-de-obra especializada. <b>Diferenças entre regiões</b>: clima, fertilidade dos solos, abundância de fatores produtivos, políticas públicas e pontos de partida diferentes.</p>"
+    },
+    "e10b",
+    {
+     "id": "x26_11",
+     "tema": "e11",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "Explica o conceito de desemprego friccional e as medidas que podem ajudar a reduzi-lo.",
+     "criterios": [
+      "Rotatividade normal do mercado de trabalho",
+      "Assimetrias de informação, tempo de procura, mudança de região",
+      "Voluntário, temporário, curta duração",
+      "Melhorar a circulação de informação (TIC, centros de emprego)"
+     ],
+     "modelo": "<p>É o desemprego que resulta da rotatividade normal do mercado de trabalho, no ajustamento entre oferta e procura: assimetrias e limitações de informação, tempo de procura e seleção, mudança de atividade ou de região. É voluntário, temporário e de curta duração. Combate-se melhorando a circulação de informação entre trabalhadores e empregadores (tecnologias de informação, centros de emprego mais eficazes).</p>"
+    }
+   ],
+   "min": 75,
+   "plano": false
+  },
+  {
+   "id": "ecoE25",
+   "titulo": "Exame 1.ª época 2025/26 (14 jan 2026)",
+   "url": "https://drive.google.com/file/d/1OjOyx0AHJ4OgBzDqcf7EDlCi_YdEzm0X/view",
+   "nota": "O modelo mais próximo do teu exame: 2h15, toda a matéria. O enunciado não tem soluções; as respostas modelo são minhas.",
+   "ex": [
+    "e2a",
+    {
+     "id": "x25_21",
+     "tema": "e7",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Explica a teoria das vantagens comparativas.",
+     "criterios": [
+      "Ricardo",
+      "Especializar no bem com menor custo de oportunidade / comparativamente menos mau",
+      "Mesmo sem vantagem absoluta, a troca beneficia ambos"
+     ],
+     "modelo": "<p>Proposta por David Ricardo, defende que cada país deve especializar-se no bem que produz de forma comparativamente mais eficiente, ou seja, com menor custo de oportunidade face aos outros países, e obter os restantes pela troca. Mesmo um país sem vantagem absoluta em nenhum bem ganha com a especialização e o comércio.</p>"
+    },
+    "e7a",
+    "e7c",
+    "e15a",
+    "e8b",
+    "e12a",
+    "e12b",
+    "e12c",
+    "e11a",
+    "e11b",
+    "e11d",
+    "e13a",
+    "e8c",
+    {
+     "id": "x25_91",
+     "tema": "e10",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Contrasta os principais argumentos a favor e contra a independência dos bancos centrais.",
+     "criterios": [
+      "A favor: credibilidade anti-inflação, evitar ciclos eleitorais, longo prazo",
+      "Contra: défice democrático, foco único na inflação ignora emprego/crescimento, descoordenação com a política orçamental"
+     ],
+     "modelo": "<p>A favor: dá credibilidade ao combate à inflação, protege a política monetária dos ciclos eleitorais (a tentação de expandir antes de eleições) e permite uma visão de longo prazo. Contra: cria um défice democrático, porque responsáveis não eleitos tomam decisões com enorme impacto social; o foco quase exclusivo na inflação ignora o emprego e o crescimento; e separa a política monetária da orçamental. Martins e Ferreira criticam o BCE por subir juros com custos sociais elevados numa inflação que não era salarial.</p>"
+    },
+    {
+     "id": "x25_92",
+     "tema": "e10",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Num contexto de depressão económica e inflação acima do normal, que diferenças se esperam nas taxas de juro definidas por um banco central independente e por um dependente do poder político?",
+     "criterios": [
+      "Independente: prioriza a inflação → sobe juros",
+      "Dependente: prioriza atividade/emprego (pressão eleitoral) → mantém ou desce juros"
+     ],
+     "modelo": "<p>Um banco central independente, focado na estabilidade de preços, tenderá a <b>subir</b> as taxas de juro para travar a inflação, mesmo agravando a depressão. Um banco central dependente do poder político tenderá a manter ou <b>descer</b> as taxas, para estimular a atividade e o emprego, que pesam mais nas eleições.</p>"
+    },
+    "e16a",
+    "e17a"
+   ],
+   "min": 135,
+   "plano": true
+  },
+  {
+   "id": "ecoF24",
+   "titulo": "Teste final 2024/25 (6 jan 2025) – com soluções",
+   "url": "https://drive.google.com/file/d/1fBlzLnuxHgussRv8ph1YdA80G1iS30Ay/view",
+   "nota": "2h15. Soluções oficiais.",
+   "ex": [
+    {
+     "id": "x24_1",
+     "tema": "e1",
+     "tipo": "aberta",
+     "pontos": 1,
+     "enunciado": "Apresenta, de forma concisa, a definição de economia de John Stuart Mill.",
+     "criterios": [
+      "Humano enquanto ser que deseja obter riqueza",
+      "Capaz de julgar a eficácia comparativa dos meios",
+      "Abstração de todos os outros motivos e paixões"
+     ],
+     "modelo": "<p>A economia ocupa-se do humano enquanto ser que deseja obter riqueza e que é capaz de julgar a eficácia comparativa dos meios para alcançar esse fim, fazendo inteira abstração de todos os outros motivos e paixões humanas.</p>"
+    },
+    "e10a",
+    "e4c",
+    {
+     "id": "x24_4",
+     "tema": "e3",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "No seio de uma empresa, como é dividido pelos diferentes agentes o valor obtido?",
+     "criterios": [
+      "Trabalhadores: salários",
+      "Gestores: salários, bónus, possivelmente ações",
+      "Proprietários: valor residual (lucro) depois de pagar todos"
+     ],
+     "modelo": "<p>Os trabalhadores recebem salários. Os gestores recebem salários e, muitas vezes, bónus associados aos resultados, podendo deter parte da empresa. Os proprietários recebem o valor residual, depois de pagar a trabalhadores, gestores, fornecedores, credores e Estado, sob a forma de lucro.</p>"
+    },
+    {
+     "id": "x24_5",
+     "tema": "e7",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Elenca quatro tipos de políticas protecionistas do Estado.",
+     "criterios": [
+      "Quatro entre: tarifas, quotas, política migratória, política monetária, controlo de capitais, promoção de setores"
+     ],
+     "modelo": "<p>Imposição de tarifas; imposição de quotas; política monetária (taxa de câmbio); controlo dos movimentos de capitais com o exterior. (Também: política migratória e promoção de determinados setores.)</p>"
+    },
+    "e8a",
+    {
+     "id": "x24_71",
+     "tema": "e9",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "País A: amortizações 10, C 30, dívida 70, X 25, FBCF 30, M 25, juros 5, lucros 15, rendas 10, salários 20, variação de existências −5. Qual o PIB?",
+     "resposta": 50,
+     "tol": 0.01,
+     "explicacao": "PIB = Salários + Juros + Lucros + Rendas = 20 + 5 + 15 + 10 = <b>50 M€</b>."
+    },
+    {
+     "id": "x24_72",
+     "tema": "e9",
+     "tipo": "num",
+     "pontos": 1,
+     "enunciado": "Com os dados do país A, qual o investimento?",
+     "resposta": 25,
+     "tol": 0.01,
+     "explicacao": "I = FBCF + Variação de existências = 30 − 5 = <b>25 M€</b>."
+    },
+    {
+     "id": "x24_73",
+     "tema": "e9",
+     "tipo": "aberta",
+     "pontos": 2,
+     "enunciado": "Preços das exportações: A = 80, B = 150; das importações: A = 100, B = 100. Qual o país com termos de troca mais elevados? Elenca três fatores que expliquem diferenças de especialização.",
+     "criterios": [
+      "TT A = 0,8; TT B = 1,5",
+      "B tem termos de troca mais elevados",
+      "Três fatores: economias de escala, aglomeração, clima, solos, fatores, políticas, pontos de partida"
+     ],
+     "modelo": "<p>Termos de troca = Pexp/Pimp: A = 80/100 = 0,8 e B = 150/100 = 1,5. O país B tem termos de troca mais elevados. Fatores de especialização: economias de escala, economias de aglomeração e diferenças de clima ou fertilidade dos solos (também abundância de fatores, políticas públicas e pontos de partida).</p>"
+    },
+    {
+     "id": "x24_74",
+     "tema": "e9",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "País A: X = 25, M = 25, PIB = 50. País B: X = 25, M = 25, PIB = 100. Numa crise internacional, qual deverá ser mais perturbado? Qual o indicador mais adequado?",
+     "criterios": [
+      "Grau de abertura ao exterior",
+      "A: 100%; B: 50%",
+      "A mais exposto, mais afetado (ceteris paribus)"
+     ],
+     "modelo": "<p>O indicador mais adequado é o grau de abertura ao exterior, (X + M)/PIB, que mede o peso das trocas externas no PIB. A: 50/50 = 100%; B: 50/100 = 50%. O país A é mais suscetível ao que acontece no exterior e, ceteris paribus, será mais afetado por uma crise internacional.</p>"
+    },
+    {
+     "id": "x24_8",
+     "tema": "e9",
+     "tipo": "aberta",
+     "pontos": 2.5,
+     "enunciado": "À luz de Heimberger (2019), «Output gap nonsense», explica como diferentes valores atribuídos ao PIB potencial levam a diferentes políticas e têm consequências no bem-estar. Que se esperaria de um estudo encomendado por uma exportadora que beneficia de refrear a atividade interna (A) face a uma empresa focada no mercado interno (B)?",
+     "criterios": [
+      "PIB potencial é estimado mas tem forte materialidade",
+      "Potencial acima do efetivo → política expansionista",
+      "Potencial abaixo → política restritiva",
+      "Expansionista aprofunda o bem-estar social; restritiva encolhe-o",
+      "A estimaria potencial mais baixo (política restritiva)",
+      "B estimaria mais alto (expansionista, mais poder de compra interno)"
+     ],
+     "modelo": "<p>O PIB potencial é uma estimativa, mas tem forte materialidade na política económica. Se for estimado acima do PIB efetivo, indica uma política orçamental e monetária expansionista para fechar o diferencial; se estiver abaixo, indica uma política restritiva. A expansionista tende a aprofundar as políticas de bem-estar social e a restritiva a encolhê-las. Um estudo encomendado pela exportadora A tenderia a estimar um PIB potencial mais baixo, justificando uma política mais restritiva que refreie a atividade interna; a empresa B, dependente do mercado interno, teria interesse num PIB potencial mais alto, que justificasse uma política expansionista e mais poder de compra.</p>"
+    },
+    {
+     "id": "x24_9",
+     "tema": "e11",
+     "tipo": "aberta",
+     "pontos": 1.5,
+     "enunciado": "O que é o desemprego estrutural? Refere duas políticas de atenuação.",
+     "criterios": [
+      "Desequilíbrio persistente entre oferta e procura (região, setor, economia)",
+      "Causas: tecnologia, concorrência internacional, demografia",
+      "Qualificação/requalificação",
+      "Outras: infraestruturas, subsídios, isenções, proteção aduaneira"
+     ],
+     "modelo": "<p>É o desemprego que resulta de um desequilíbrio persistente entre a oferta e a procura de trabalho numa região, setor ou na economia como um todo, devido a fatores como a mudança tecnológica, a concorrência internacional ou a demografia. Pode atenuar-se com políticas de qualificação e requalificação da mão-de-obra e com outras políticas públicas, como infraestruturas, subsídios ou isenções fiscais.</p>"
+    },
+    "e15b"
+   ],
+   "min": 120,
+   "plano": true
+  }
+ ]
+}
