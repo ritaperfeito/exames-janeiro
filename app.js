@@ -446,6 +446,7 @@ function vAnalise() {
       <div class="row" style="margin-top:14px"><button class="pri" data-dirigido="${id}" ${s.n < 6 ? 'disabled' : ''}>Treino dirigido</button>${s.n < 6 ? `<span class="small mute">Precisa de pelo menos 6 exercícios corrigidos (faltam ${6 - s.n}).</span>` : ''}</div>`
       : `<p class="mute">Ainda não corrigiste exercícios desta cadeira.</p>`}</div>`;
   }).join('') + `</div>`;
+  html += paraRever();
   html += `<section class="card" style="margin-top:16px"><h2>Ficha personalizada</h2><p class="mute">Escolhe a matéria, por exemplo a do próximo exame, e a plataforma monta a ficha.</p>
     <div class="ctl"><div><label for="fsubj">Cadeira</label><select id="fsubj">${ATIV().map(id => `<option value="${id}">${esc(S[id].nome)}</option>`).join('')}</select></div>
     <div><label for="fn">Quantos exercícios</label><select id="fn"><option>5</option><option selected>10</option><option>15</option><option>20</option></select></div>
@@ -455,6 +456,21 @@ function vAnalise() {
     <div class="row" style="margin-top:12px"><button class="pri" id="fcriar">Criar ficha</button><span class="small mute" id="fmsg"></span></div></section>`;
   setTimeout(fTemas, 0);
   return html;
+}
+function paraRever() {
+  const blocos = ATIV().map(id => {
+    const d = S[id], porTema = {};
+    for (const t of d.temas) for (const e of t.ex) {
+      const r = R(id, e.id); if (!r || e.tipo !== 'aberta') continue;
+      let itens = [];
+      if (r.critMarcado && e.criterios) itens = e.criterios.filter((c, k) => !(r.crit && r.crit[k])).map(strip);
+      else if (r.falta && r.falta.length) itens = r.falta.map(String);
+      if (itens.length) (porTema[t.id] = porTema[t.id] || { t, itens: [] }).itens.push(...itens);
+    }
+    const L = Object.values(porTema); if (!L.length) return '';
+    return `<div class="card" style="--c:${d.cor}"><h3 style="margin:0 0 6px">${esc(d.curto)}</h3>${L.map(x => `<p class="small" style="margin:10px 0 4px"><b>${esc(x.t.titulo)}</b></p><ul class="crit" style="margin:0">${[...new Set(x.itens)].map(i => `<li>${esc(i)}</li>`).join('')}</ul>`).join('')}</div>`;
+  }).filter(Boolean);
+  return `<section style="margin-top:16px"><h2>Para rever</h2><p class="mute">O que faltou nas tuas respostas de desenvolvimento: os critérios que não marcaste e o que a correção por IA apontou.</p>${blocos.length ? `<div class="grid2">${blocos.join('')}</div>` : '<p class="small mute">Ainda nada. Depois de corrigires uma pergunta de desenvolvimento, marca os critérios que puseste e o resto aparece aqui.</p>'}</section>`;
 }
 function fTemas() {
   const s = $('#fsubj'); if (!s) return; const d = S[s.value];
@@ -496,7 +512,8 @@ function vRun() {
     fb = `<div class="fb ${okc}"><div class="score">${fmtN(r.pts)} / ${fmtN(max)} ${max === 1 ? 'ponto' : 'valores'}</div>`;
     if (r.coment) fb += `<p id="coment"></p>`;
     if (e.explicacao) fb += `<p>${e.explicacao}</p>`;
-    if (e.criterios) fb += `<h4>Critérios de correção</h4><ul class="crit">${e.criterios.map(c => `<li>${c}</li>`).join('')}</ul>`;
+    if (e.criterios && e.tipo === 'aberta') fb += `<h4>Critérios de correção</h4><p class="small mute" style="margin:0 0 6px">Opcional: marca o que puseste na tua resposta. O que ficar por marcar aparece na Análise, em «Para rever».</p><ul class="crit critchk">${e.criterios.map((c, k) => `<li><label><input type="checkbox" data-crit="${k}" ${r.crit && r.crit[k] ? 'checked' : ''}> <span>${c}</span></label></li>`).join('')}</ul>`;
+    else if (e.criterios) fb += `<h4>Critérios de correção</h4><ul class="crit">${e.criterios.map(c => `<li>${c}</li>`).join('')}</ul>`;
     if (r.falta && r.falta.length) fb += `<p class="small"><b>Faltou:</b> <span id="falta"></span></p>`;
     if (e.modelo) fb += `<div class="modelo"><b>Resposta modelo</b>${e.modelo}</div>`;
     if (r.self) fb += `<div class="notabox"><label for="notaclaude"><b>Nota que o Claude te deu</b></label><div class="row" style="margin-top:6px"><input id="notaclaude" type="text" inputmode="decimal" placeholder="ex.: 1,5" style="width:110px"><span>/ ${fmtN(max)} ${max === 1 ? "ponto" : "valores"}</span><button class="pri" data-nota>Registar nota</button></div><p class="small" id="notamsg" style="margin:6px 0 0;color:var(--acc)"></p></div>`;
@@ -604,6 +621,7 @@ document.addEventListener('change', ev => {
   if (t.dataset.papel) { const v = parseFloat(t.value); if (isNaN(v)) delete st.papel[t.dataset.papel]; else st.papel[t.dataset.papel] = Math.max(0, Math.min(20, v)); guardar(); }
   if (t.id === 'fsubj') fTemas();
   if (t.id === 'cap') { st.cap = +t.value; guardar(); render(); }
+  if (t.dataset.crit !== undefined && run) { const id = run.ids[run.i], x = EX[id], r = R(x.subj, id); if (r) { const c = { ...(r.crit || {}) }; c[t.dataset.crit] = t.checked; setR(x.subj, id, { ...r, crit: c, critMarcado: true }); } return; }
   if (t.dataset.cad) { const sel = new Set(ATIV()); if (t.checked) sel.add(t.dataset.cad); else sel.delete(t.dataset.cad); if (!sel.size) { t.checked = true; return; } st.cadeiras = ORDEM.filter(i => sel.has(i)); guardar(); render(); }
 });
 document.addEventListener('input', ev => { if (ev.target.id === 'cap') { const v = $('#capv'); if (v) v.textContent = hm(+ev.target.value); } });
