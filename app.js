@@ -154,7 +154,7 @@ A MINHA RESPOSTA:
 ${txt}
 
 Diz-me a nota de 0 a ${e.pontos} (com uma casa decimal), o que está bem e o que falta para a cotação máxima.`;
-  const ok = () => { $('#iamsg').textContent = 'Copiado. Cola numa conversa com o Claude e depois regista aqui a nota com «Ver resposta modelo e autoavaliar».'; };
+  const ok = () => { $('#iamsg').textContent = 'Copiado. Cola numa conversa com o Claude. Quando tiveres a nota, carrega em «Ver resposta modelo e autoavaliar» e escreve-a em «Nota que o Claude te deu».'; };
   try { navigator.clipboard.writeText(p).then(ok, () => fallbackCopy(p, ok)); } catch (err) { fallbackCopy(p, ok); }
 }
 function fallbackCopy(t, ok) { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); ok(); } catch (e) { $('#iamsg').textContent = 'Não consegui copiar automaticamente.'; } ta.remove(); }
@@ -499,7 +499,8 @@ function vRun() {
     if (e.criterios) fb += `<h4>Critérios de correção</h4><ul class="crit">${e.criterios.map(c => `<li>${c}</li>`).join('')}</ul>`;
     if (r.falta && r.falta.length) fb += `<p class="small"><b>Faltou:</b> <span id="falta"></span></p>`;
     if (e.modelo) fb += `<div class="modelo"><b>Resposta modelo</b>${e.modelo}</div>`;
-    if (r.self) fb += `<div class="row" style="margin-top:10px"><span class="small">Quanto acertaste?</span>${[1, 0.5, 0].map(f => `<button data-self="${f}">${f === 1 ? 'Tudo' : f === 0.5 ? 'Metade' : 'Pouco ou nada'}</button>`).join('')}</div>`;
+    if (r.self) fb += `<div class="notabox"><label for="notaclaude"><b>Nota que o Claude te deu</b></label><div class="row" style="margin-top:6px"><input id="notaclaude" type="text" inputmode="decimal" placeholder="ex.: 1,5" style="width:110px"><span>/ ${fmtN(max)} ${max === 1 ? "ponto" : "valores"}</span><button class="pri" data-nota>Registar nota</button></div><p class="small" id="notamsg" style="margin:6px 0 0;color:var(--acc)"></p></div>`;
+    if (r.self) fb += `<div class="row" style="margin-top:10px"><span class="small">Ou autoavalia-te: quanto acertaste?</span>${[1, 0.5, 0].map(f => `<button data-self="${f}">${f === 1 ? 'Tudo' : f === 0.5 ? 'Metade' : 'Pouco ou nada'}</button>`).join('')}</div>`;
     fb += `<div class="row" style="margin-top:10px"><button data-refazer>Refazer</button></div></div>`;
   }
   el.innerHTML = `<div class="rtop"><div class="wrap"><button data-fechar>← Voltar</button><b>${esc(run.titulo)}</b><span class="prog">${run.ids.filter(i => R(EX[i].subj, i)).length} de ${run.ids.length} feitos</span></div>
@@ -587,6 +588,11 @@ document.addEventListener('click', ev => {
   if (ds.branco !== undefined) { const mx = e.tipo === 'mc' ? 1 : e.pontos; setR(x.subj, id, { resp: e.tipo === 'num' ? ($('#numresp').value || '') : null, pts: 0, max: mx, ts: Date.now() }); verificarAutoEx(x.subj, x.tema); vRun(); return; }
   if (ds.ia !== undefined) { corrigirIA(); return; }
   if (ds.auto !== undefined) { const txt = $('#abresp').value; setR(x.subj, id, { resp: txt, pts: 0, max: e.pontos, self: true, ts: Date.now() }); vRun(); return; }
+  if (ds.nota !== undefined) {
+    const v = parseFloat(($('#notaclaude').value || '').replace(',', '.'));
+    if (isNaN(v) || v < 0 || v > e.pontos) { $('#notamsg').textContent = `Escreve um número entre 0 e ${fmtN(e.pontos)}.`; return; }
+    const r = R(x.subj, id); setR(x.subj, id, { ...r, pts: Math.round(v * 10) / 10, self: false, fonte: 'claude' }); verificarAutoEx(x.subj, x.tema); vRun(); return;
+  }
   if (ds.self !== undefined) { const r = R(x.subj, id); setR(x.subj, id, { ...r, pts: Math.round(e.pontos * +ds.self * 10) / 10, self: false }); verificarAutoEx(x.subj, x.tema); vRun(); return; }
   if (ds.refazer !== undefined) { const r = R(x.subj, id); run.rascunho[id] = e.tipo === 'mc' ? undefined : (r && r.resp) || ''; delete st.resp[x.subj][id]; guardar(); vRun(); return; }
 });
