@@ -1,6 +1,7 @@
 {
 /* ===== Dados e estado ===== */
 const ORDEM = ['cp', 'eco', 'soc', 'mat'];
+const ATIV = () => (Array.isArray(st.cadeiras) && st.cadeiras.length) ? ORDEM.filter(i => st.cadeiras.includes(i)) : ORDEM;
 const S = {};          // cadeiras
 const EX = {};         // exercícios por id: {e, subj, tema}
 const FOLGAS_BASE = ['2026-12-24', '2026-12-25', '2026-12-31', '2027-01-01'];
@@ -202,7 +203,7 @@ async function iniciar() {
   carregarConta();
   window.claude?.use?.('sample')?.then(s => { sample = s; render(); if (run) vRun(); }).catch(() => {});
 }
-function lerRota() { const h = location.hash.replace('#', ''); rota = ['plano', ...ORDEM, 'analise', ...(SITE ? ['ranking'] : [])].includes(h) ? h : 'plano'; }
+function lerRota() { const h = location.hash.replace('#', ''); rota = ['plano', ...ATIV(), 'analise', ...(SITE ? ['ranking'] : [])].includes(h) ? h : 'plano'; }
 
 /* ===== Tarefas e plano ===== */
 const minEx = e => e.tipo === 'mc' ? 2 : e.tipo === 'num' ? 4 : (e.pontos >= 4 ? 15 : 7);
@@ -219,19 +220,19 @@ function tarefas(id) {
 }
 function capDia(dia, cap) {
   if (st.off[dia]) return 0;
-  const exame = ORDEM.some(id => dataPrincipal(id) === dia);
+  const exame = ATIV().some(id => dataPrincipal(id) === dia);
   return exame ? Math.round(cap / 2 / 5) * 5 : cap;
 }
 function agendar(cap) {
   const ini = hoje();
-  const fim = ORDEM.map(dataPrincipal).sort().pop();
+  const fim = ATIV().map(dataPrincipal).sort().pop();
   const dias = []; for (let d = ini; d <= fim; d = addD(d, 1)) dias.push(d);
   const livre = {}; dias.forEach(d => livre[d] = capDia(d, cap));
   const plano = {}; dias.forEach(d => plano[d] = []);
   const fila = {}, prazo = {};
-  ORDEM.forEach(id => { prazo[id] = dataPrincipal(id); fila[id] = tarefas(id).filter(t => !st.done[t.id]).map(t => ({ ...t })); });
+  ATIV().forEach(id => { prazo[id] = dataPrincipal(id); fila[id] = tarefas(id).filter(t => !st.done[t.id]).map(t => ({ ...t })); });
   // revisão final fixa no último dia útil antes do exame
-  ORDEM.forEach(id => {
+  ATIV().forEach(id => {
     const i = fila[id].findIndex(t => t.pin); if (i < 0) return;
     const t = fila[id][i];
     for (let d = addD(prazo[id], -1); d >= ini; d = addD(d, -1)) if (livre[d] >= 30) { plano[d].push(t); livre[d] -= t.min; fila[id].splice(i, 1); break; }
@@ -239,7 +240,7 @@ function agendar(cap) {
   const rem = id => fila[id].reduce((a, t) => a + t.min, 0);
   const slackDe = (id, d, left) => {
     let capS = left; for (let x = addD(d, 1); x < prazo[id]; x = addD(x, 1)) capS += livre[x] || 0;
-    return capS - ORDEM.filter(o => prazo[o] <= prazo[id]).reduce((a, o) => a + rem(o), 0);
+    return capS - ATIV().filter(o => prazo[o] <= prazo[id]).reduce((a, o) => a + rem(o), 0);
   };
   const colocar = (d, id, left, limite) => {
     const t = fila[id][0];
@@ -249,14 +250,14 @@ function agendar(cap) {
   };
   for (const d of dias) {
     let left = livre[d], guard = 0;
-    const ativos = ORDEM.filter(id => fila[id].length && prazo[id] > d).sort((a, b) => prazo[a] < prazo[b] ? -1 : 1);
+    const ativos = ATIV().filter(id => fila[id].length && prazo[id] > d).sort((a, b) => prazo[a] < prazo[b] ? -1 : 1);
     if (ativos.length && left >= 15) {
       const pri = ativos[0], quota = diff(d, prazo[pri]) <= 2 ? left : Math.round(left * 0.6);
       let usado = 0;
       while (fila[pri].length && usado < quota - 10 && guard++ < 30) { const m = colocar(d, pri, left, quota - usado); if (!m) break; usado += m; left -= m; }
     }
     while (left >= 15 && guard++ < 60) {
-      const cands = ORDEM.filter(id => fila[id].length && prazo[id] > d);
+      const cands = ATIV().filter(id => fila[id].length && prazo[id] > d);
       if (!cands.length) break;
       let best = null, bs = Infinity;
       for (const id of cands) { const sl = slackDe(id, d, left); if (sl < bs || (sl === bs && prazo[id] < prazo[best])) { bs = sl; best = id; } }
@@ -264,7 +265,7 @@ function agendar(cap) {
     }
     livre[d] = left;
   }
-  const avisos = ORDEM.filter(id => fila[id].length).map(id => ({ id, falta: rem(id) }));
+  const avisos = ATIV().filter(id => fila[id].length).map(id => ({ id, falta: rem(id) }));
   return { dias, plano, avisos };
 }
 function capAuto() {
@@ -288,7 +289,7 @@ function verificarAutoEx(subj, temaId) {
 
 /* ===== Render ===== */
 function tabs() {
-  const it = [['plano', 'Plano', 'todas'], ...ORDEM.map(id => [id, S[id].curto, fmtC(dataPrincipal(id))]), ['analise', 'Análise', 'treino'], ...(SITE ? [['ranking', 'Ranking', 'todas']] : [])];
+  const it = [['plano', 'Plano', 'todas'], ...ATIV().map(id => [id, S[id].curto, fmtC(dataPrincipal(id))]), ['analise', 'Análise', 'treino'], ...(SITE ? [['ranking', 'Ranking', 'todas']] : [])];
   $('#tabs').innerHTML = it.map(([h, n, s]) => `<a href="#${h}" style="--c:${S[h]?.cor || 'var(--acc)'}" ${rota === h ? 'aria-current="page"' : ''}><b>${esc(n)}</b><span>${esc(s)}</span></a>`).join('');
 }
 function render() {
@@ -313,11 +314,11 @@ function vPlano() {
   const cap = st.cap || auto;
   const { dias, plano, avisos } = agendar(cap);
   const h = hoje();
-  const prox = ORDEM.map(id => ({ id, d: dataPrincipal(id) })).filter(x => x.d >= h).sort((a, b) => a.d < b.d ? -1 : 1);
+  const prox = ATIV().map(id => ({ id, d: dataPrincipal(id) })).filter(x => x.d >= h).sort((a, b) => a.d < b.d ? -1 : 1);
   const p0 = prox[0];
-  const todas = ORDEM.flatMap(tarefas); const feitas = todas.filter(t => st.done[t.id]).length;
+  const todas = ATIV().flatMap(tarefas); const feitas = todas.filter(t => st.done[t.id]).length;
   const tot = todas.filter(t => !st.done[t.id]).reduce((a, t) => a + t.min, 0);
-  const segundas = ORDEM.map(id => ({ id, e: S[id].exames.find(x => !x.principal) })).filter(x => x.e);
+  const segundas = ATIV().map(id => ({ id, e: S[id].exames.find(x => !x.principal) })).filter(x => x.e);
   const conflito = (() => { const m = {}; segundas.forEach(x => (m[x.e.data] = m[x.e.data] || []).push(x.id)); return Object.entries(m).filter(([, v]) => v.length > 1); })();
   const pct = Math.round(100 * feitas / todas.length);
   const fr = FRASES[diff('2026-01-01', h) % FRASES.length];
@@ -333,29 +334,31 @@ function vPlano() {
       <div class="stats">
         <div class="stat"><div class="ring" style="--p:${pct}"><i>${pct}%</i></div><span>do plano feito</span></div>
         <div class="stat"><b>${sequencia()}</b><span>${sequencia() === 1 ? 'dia seguido' : 'dias seguidos'} a estudar</span></div>
-        <div class="stat"><b>${hm(tot).replace(' min', 'm')}</b><span>por fazer até ${fmtC(ORDEM.map(dataPrincipal).sort().pop())}</span></div>
+        <div class="stat"><b>${hm(tot).replace(' min', 'm')}</b><span>por fazer até ${fmtC(ATIV().map(dataPrincipal).sort().pop())}</span></div>
       </div>
       <div class="card" style="padding:16px 18px"><b>2.ª época</b><p class="small mute" style="margin:4px 0 0">${segundas.map(x => esc(S[x.id].curto) + ' ' + fmtC(x.e.data)).join(' · ')}</p>
       ${conflito.map(([d, v]) => `<p class="small" style="margin:6px 0 0;color:var(--acc)"><b>Atenção:</b> ${v.map(i => esc(S[i].curto)).join(' e ')} têm 2.ª época no mesmo dia (${fmtC(d)}).</p>`).join('')}</div>
     </div></section>
-  <section class="tiles">${ORDEM.map(id => ({ id, d: dataPrincipal(id) })).sort((x, y) => x.d < y.d ? -1 : 1).map(x => `<a class="tile" href="#${x.id}" style="--c:${S[x.id].cor}"><span class="l">${fmt(x.d)} · ${esc(exameOf(x.id).peso)}</span><h3>${esc(S[x.id].curto)}</h3><span class="n">${Math.max(0, diff(h, x.d))}<span style="font-size:16px;font-weight:500"> dias</span></span>${ILUS[x.id]}</a>`).join('')}</section>`;
+  <section class="tiles">${ATIV().map(id => ({ id, d: dataPrincipal(id) })).sort((x, y) => x.d < y.d ? -1 : 1).map(x => `<a class="tile" href="#${x.id}" style="--c:${S[x.id].cor}"><span class="l">${fmt(x.d)} · ${esc(exameOf(x.id).peso)}</span><h3>${esc(S[x.id].curto)}</h3><span class="n">${Math.max(0, diff(h, x.d))}<span style="font-size:16px;font-weight:500"> dias</span></span>${ILUS[x.id]}</a>`).join('')}</section>`;
+  if (SITE && !st.cadeirasOk) html = `<section class="card" style="border:2px solid var(--acc);margin-bottom:18px"><h2 style="font-style:italic">Que exames vais fazer?</h2><p class="mute">Desmarca as cadeiras a que não vais. O plano, os separadores e o ritmo diário passam a contar só com as que ficarem. Podes mudar isto depois em «O teu ritmo».</p><div class="cadbox">${ORDEM.map(id => `<label class="cadchk" style="--c:${S[id].cor}"><input type="checkbox" data-cad="${id}" ${ATIV().includes(id) ? 'checked' : ''}> ${esc(S[id].nome)}</label>`).join('')}</div><div class="row" style="margin-top:12px"><button class="pri" id="cadok">Confirmar</button></div></section>` + html;
   html += `<section class="card"><details class="cfg" ${avisos.length ? 'open' : ''}><summary>⚙ O teu ritmo: ${hm(cap)} por dia${avisos.length ? ' · há avisos' : ''}</summary>
     <div class="ctl" style="margin-top:10px">
       <div><label for="cap">Tempo de estudo por dia: <span id="capv">${hm(cap)}</span></label><input type="range" id="cap" min="45" max="300" step="15" value="${cap}"><div class="small mute">Mínimo para caber tudo: ${hm(auto)}. ${st.cap ? '<button class="offbtn" id="capauto">Voltar ao mínimo</button>' : 'Estás no mínimo.'}</div></div>
-      <div><label>Datas dos exames (1.ª época)</label>${ORDEM.map(id => `<div class="row" style="margin:4px 0"><span class="chip" style="--c:${S[id].cor};min-width:130px"><span class="dot"></span>${esc(S[id].curto)}</span><input type="date" data-data="${id}" value="${dataPrincipal(id)}" style="width:auto;flex:1"></div>`).join('')}</div>
+      <div><label>As tuas cadeiras</label><div class="cadbox">${ORDEM.map(id => `<label class="cadchk" style="--c:${S[id].cor}"><input type="checkbox" data-cad="${id}" ${ATIV().includes(id) ? 'checked' : ''}> ${esc(S[id].nome)}</label>`).join('')}</div></div>
+      <div><label>Datas dos exames (1.ª época)</label>${ATIV().map(id => `<div class="row" style="margin:4px 0"><span class="chip" style="--c:${S[id].cor};min-width:130px"><span class="dot"></span>${esc(S[id].curto)}</span><input type="date" data-data="${id}" value="${dataPrincipal(id)}" style="width:auto;flex:1"></div>`).join('')}</div>
     </div>
     <p class="small mute" style="margin:10px 0 0">Nos dias de exame conto metade do tempo. 24, 25 e 31 de dezembro e 1 de janeiro começam como folga; carrega em «Folga» ou «Estudar» em qualquer dia para mudar.</p></details>
     ${avisos.map(a => `<div class="warn">Com ${hm(cap)} por dia não chega para <b>${esc(S[a.id].nome)}</b>: ficam ${hm(a.falta)} por encaixar antes de ${fmtC(dataPrincipal(a.id))}. Aumenta o tempo diário ou tira uma folga.</div>`).join('')}
   </section>`;
   html += `<section class="days">` + dias.map(d => {
-    const ts = plano[d], ex = ORDEM.filter(id => dataPrincipal(id) === d);
+    const ts = plano[d], ex = ATIV().filter(id => dataPrincipal(id) === d);
     const feitosHoje = d === h ? Object.keys(st.doneAt).filter(k => st.doneAt[k] === h && st.done[k]) : [];
     const mins = ts.reduce((a, t) => a + t.min, 0);
     return `<article class="day ${d === h ? 'today' : ''} ${ex.length ? 'exam' : ''} ${st.off[d] ? 'off' : ''}" style="--c:${ex.length ? S[ex[0]].cor : 'var(--acc)'}">
       <div class="dayhead"><b>${d === h ? 'Hoje · ' : ''}${fmt(d)}</b><span class="row"><span class="mute small">${st.off[d] ? 'Folga' : hm(mins)}</span><button class="offbtn" data-off="${d}">${st.off[d] ? 'Estudar' : 'Folga'}</button></span></div>
       ${ex.map(id => `<span class="examtag" style="--c:${S[id].cor}">Exame de ${esc(S[id].curto)}</span>`).join('')}
       ${ts.map(t => tarefaHTML(t, false)).join('')}
-      ${feitosHoje.map(k => { const t = ORDEM.flatMap(tarefas).find(x => x.id === k); return t ? tarefaHTML(t, true) : ''; }).join('')}
+      ${feitosHoje.map(k => { const t = ATIV().flatMap(tarefas).find(x => x.id === k); return t ? tarefaHTML(t, true) : ''; }).join('')}
       ${!ts.length && !ex.length && !feitosHoje.length ? `<p class="mute small" style="margin:4px 0 0">${st.off[d] ? 'Dia livre.' : reserva(d)}</p>` : ''}
     </article>`;
   }).join('') + `</section>`;
@@ -375,7 +378,7 @@ function festa(x, y) {
   for (let i = 0; i < 18; i++) { const c = document.createElement('i'); c.className = 'conf'; c.style.left = x + 'px'; c.style.top = y + 'px'; c.style.background = cs[i % cs.length]; c.style.setProperty('--dx', (Math.random() * 220 - 110) + 'px'); c.style.setProperty('--dy', (Math.random() * -160 - 30) + 'px'); document.body.appendChild(c); setTimeout(() => c.remove(), 1200); }
 }
 function reserva(d) {
-  const id = ORDEM.filter(i => dataPrincipal(i) > d).sort((a, b) => dataPrincipal(a) < dataPrincipal(b) ? -1 : 1)[0];
+  const id = ATIV().filter(i => dataPrincipal(i) > d).sort((a, b) => dataPrincipal(a) < dataPrincipal(b) ? -1 : 1)[0];
   if (!id) return 'Nada marcado.';
   return `Dia de reserva. Se tiveres tempo, refaz os exercícios que erraste de ${esc(S[id].curto)} (Análise → Treino dirigido).`;
 }
@@ -433,7 +436,7 @@ function stats(id) {
 }
 function vAnalise() {
   let html = `<h1>Análise</h1><p class="mute">Calculada a partir dos exercícios que já corrigiste. Os pontos perdidos mostram onde a nota sobe mais depressa.</p>`;
-  html += `<div class="grid2">` + ORDEM.map(id => {
+  html += `<div class="grid2">` + ATIV().map(id => {
     const s = stats(id), d = S[id];
     const temas = Object.entries(s.porTema).map(([tid, v]) => ({ t: d.temas.find(x => x.id === tid), ...v })).filter(x => x.t).sort((a, b) => (b.m - b.p) - (a.m - a.p));
     return `<div class="card" style="--c:${d.cor}"><div class="row" style="justify-content:space-between"><h3 style="margin:0">${esc(d.curto)}</h3><span class="chip"><span class="dot"></span>${s.n} corrigidos</span></div>
@@ -444,7 +447,7 @@ function vAnalise() {
       : `<p class="mute">Ainda não corrigiste exercícios desta cadeira.</p>`}</div>`;
   }).join('') + `</div>`;
   html += `<section class="card" style="margin-top:16px"><h2>Ficha personalizada</h2><p class="mute">Escolhe a matéria, por exemplo a do próximo exame, e a plataforma monta a ficha.</p>
-    <div class="ctl"><div><label for="fsubj">Cadeira</label><select id="fsubj">${ORDEM.map(id => `<option value="${id}">${esc(S[id].nome)}</option>`).join('')}</select></div>
+    <div class="ctl"><div><label for="fsubj">Cadeira</label><select id="fsubj">${ATIV().map(id => `<option value="${id}">${esc(S[id].nome)}</option>`).join('')}</select></div>
     <div><label for="fn">Quantos exercícios</label><select id="fn"><option>5</option><option selected>10</option><option>15</option><option>20</option></select></div>
     <div><label for="ftipo">Tipo</label><select id="ftipo"><option value="mix">Misturado</option><option value="auto">Só escolha múltipla e cálculo</option><option value="aberta">Só desenvolvimento</option></select></div>
     <div><label><input type="checkbox" id="fnovos" checked style="width:auto;min-height:auto"> Só os que ainda não fiz</label></div></div>
@@ -544,6 +547,7 @@ document.addEventListener('click', ev => {
   if (b.id === 'lentrar') { acaoLogin(false); return; }
   if (b.id === 'lcriar') { acaoLogin(true); return; }
   if (b.id === 'sair') { supa.auth.signOut().then(() => location.reload()); return; }
+  if (b.id === 'cadok') { st.cadeirasOk = true; if (!Array.isArray(st.cadeiras)) st.cadeiras = ATIV(); guardar(); render(); return; }
   if (b.id === 'rankrefresh') { rankCache = null; render(); return; }
   if (ds.copiar !== undefined) { copiarParaClaude(); return; }
   if (ds.off) { st.off[ds.off] = !st.off[ds.off]; guardar(); render(); return; }
@@ -594,6 +598,7 @@ document.addEventListener('change', ev => {
   if (t.dataset.papel) { const v = parseFloat(t.value); if (isNaN(v)) delete st.papel[t.dataset.papel]; else st.papel[t.dataset.papel] = Math.max(0, Math.min(20, v)); guardar(); }
   if (t.id === 'fsubj') fTemas();
   if (t.id === 'cap') { st.cap = +t.value; guardar(); render(); }
+  if (t.dataset.cad) { const sel = new Set(ATIV()); if (t.checked) sel.add(t.dataset.cad); else sel.delete(t.dataset.cad); if (!sel.size) { t.checked = true; return; } st.cadeiras = ORDEM.filter(i => sel.has(i)); guardar(); render(); }
 });
 document.addEventListener('input', ev => { if (ev.target.id === 'cap') { const v = $('#capv'); if (v) v.textContent = hm(+ev.target.value); } });
 document.addEventListener('keydown', ev => {
