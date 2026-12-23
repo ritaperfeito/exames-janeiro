@@ -401,11 +401,12 @@ function vCadeira(id) {
     <p style="margin:14px 0 0"><span class="cnt">${Math.max(0, diff(h, dp))}</span> dias · ${temasFeitos} de ${d.temas.length} temas estudados</p></div>${ILUS[id]}</section>
     <section class="duo" style="--c:${d.cor}"><div class="card"><h3>Como é a prova</h3><p style="margin:0">${esc(d.formato)}</p><div class="bar" style="margin-top:14px"><i style="width:${Math.round(100 * temasFeitos / d.temas.length)}%"></i></div></div>
     <div class="postit"><p style="font-size:24px;margin-bottom:6px">o que importa</p><ul class="small" style="padding-left:18px;margin:0;font-family:var(--serif)">${d.dicas.map(x => `<li style="margin:4px 0">${x}</li>`).join('')}</ul></div></section>`;
-  const sv = [['guia', 'Guia de estudo'], ['ex', 'Exercícios'], ['ant', 'Exames anteriores'], ['mat', 'Slides e bibliografia']];
+  const sv = [['guia', 'Guia de estudo'], ['ex', 'Exercícios'], ['ant', 'Exames anteriores'], ...(d.ficha ? [['ficha', 'Ficha resolvida']] : []), ['mat', 'Slides e bibliografia']];
   html += `<div class="sub" style="--c:${d.cor}" role="tablist">${sv.map(([k, n]) => `<button aria-pressed="${v === k}" data-sv="${id}:${k}">${n}</button>`).join('')}</div>`;
   if (v === 'guia') html += d.temas.map((t, i) => temaHTML(id, t, i + 1)).join('');
   if (v === 'ex') html += `<div class="masonry" style="--c:${d.cor}">${d.temas.map(t => { const p = progTema(id, t); return `<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(t.titulo)}</b><span class="prog">${p.f}/${p.n}</span></div><div class="bar" style="margin:10px 0"><i style="width:${Math.round(100 * p.f / p.n)}%"></i></div><div class="row"><button class="pri" data-treinotema="${id}:${t.id}">${p.f ? 'Continuar' : 'Começar'}</button>${p.pct != null ? `<span class="small mute">${Math.round(p.pct * 100)}% dos pontos</span>` : ''}</div></div>`; }).join('')}</div>`;
   if (v === 'ant') html += `<div class="masonry" style="--c:${d.cor}">${d.antigos.map(a => { const ids = a.ex.map(e => typeof e === 'string' ? e : e.id); let p = 0, m = 0, f = 0; ids.forEach(x => { const r = R(id, x); if (r && r.pts != null) { p += r.pts; m += r.max; f++; } }); return `<div class="card"><b>${esc(a.titulo)}</b><p class="small mute">${esc(a.nota)}</p><p class="small" style="margin:0 0 8px">${ids.length} perguntas · cerca de ${hm(a.min)}${f ? ` · feitas ${f}, ${(20 * p / m).toFixed(1).replace('.', ',')}/20 nas corrigidas` : ''}</p><div class="row"><button class="pri" data-ant="${id}:${a.id}">Fazer na plataforma</button>${a.url ? `<a class="small" href="${esc(a.url)}" target="_blank" rel="noopener">Enunciado original</a>` : ''}</div><div class="row" style="margin-top:10px"><label class="small" for="pp_${a.id}">Fiz em papel, nota /20:</label><input id="pp_${a.id}" type="number" min="0" max="20" step="0.1" style="width:100px" data-papel="${a.id}" value="${st.papel[a.id] ?? ''}"></div></div>`; }).join('')}</div>`;
+  if (v === 'ficha' && d.ficha) html += fichaHTML(id);
   if (v === 'mat') {
     html += `<div class="grid2" style="--c:${d.cor}"><div class="card"><h3>Bibliografia e apoio</h3><div class="links">${(d.leiturasTodas || []).map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener"><span class="k">${esc(l.tipo)}</span>${esc(l.t)}</a>`).join('')}${d.temas.flatMap(t => t.leituras || []).map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener"><span class="k">${esc(l.tipo)}</span>${esc(l.t)}</a>`).join('')}</div></div>
       <div class="card"><h3>Slides</h3><div class="links">${(d.slidesTodos || d.temas.flatMap(t => t.slides || [])).map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener"><span class="k">slides</span>${esc(l.t)}</a>`).join('')}</div>
@@ -413,6 +414,11 @@ function vCadeira(id) {
       <p class="small mute">Os ficheiros abrem na tua Google Drive.</p>`;
   }
   return html;
+}
+function fichaHTML(id) {
+  const d = S[id], f = d.ficha;
+  return `<section class="card" style="--c:${d.cor};margin-bottom:14px"><h3>${esc(f.titulo)}</h3><p class="small" style="margin:0">${esc(f.intro)}</p><p class="small mute" style="margin:8px 0 0">As referências entre parênteses dizem onde está cada informação: Giddens (2013), caps. 1 e 3 e glossário; Mills (1959); Wieviorka (2010); slides das aulas, pela página do PDF.</p></section>` +
+    f.respostas.map(r => { const t = d.temas.find(x => x.id === r.tema) || {}; return `<details class="tema ficha" style="--c:${t.cor || d.cor}"><summary><span class="tnum">${esc(r.n)}</span><div class="tt">${esc(r.pergunta)}<small>${esc(t.titulo || '')}</small></div></summary><div class="tbody">${r.html}<div class="row" style="margin-top:12px"><button class="pri" data-treinotema="${id}:${r.tema}">Treinar este tema</button></div></div></details>`; }).join('');
 }
 function temaHTML(id, t, n) {
   const p = progTema(id, t), feito = st.done['st:' + t.id];
