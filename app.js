@@ -416,7 +416,7 @@ function vCadeira(id) {
 }
 function temaHTML(id, t, n) {
   const p = progTema(id, t), feito = st.done['st:' + t.id];
-  return `<details class="tema" id="tema_${t.id}" style="--c:${S[id].cor}"><summary><span class="tnum">${n}</span><div class="tt">${esc(t.titulo)}<small>${esc(t.aula)} · ${hm(t.min)} de estudo · ${p.f}/${p.n} exercícios</small></div><span class="chip">${feito ? '✓ Estudado' : 'Por estudar'}</span></summary>
+  return `<details class="tema" id="tema_${t.id}" style="--c:${t.cor || S[id].cor}"><summary><span class="tnum">${n}</span><div class="tt">${esc(t.titulo)}<small>${esc(t.aula)} · ${hm(t.min)} de estudo · ${p.f}/${p.n} exercícios</small></div><span class="chip">${feito ? '✓ Estudado' : 'Por estudar'}</span></summary>
   <div class="tbody">${t.guia}
   ${t.conceitos && t.conceitos.length ? `<h4>Conceitos para decorar</h4><div class="conc">${t.conceitos.map(([a, b]) => `<div><b>${esc(a)}</b>${esc(b)}</div>`).join('')}</div>` : ''}
   ${(t.slides || []).length || (t.leituras || []).length ? `<h4>Materiais</h4><div class="links">${(t.slides || []).map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener"><span class="k">slides</span>${esc(l.t)}</a>`).join('')}${(t.leituras || []).map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener"><span class="k">${esc(l.tipo)}</span>${esc(l.t)}</a>`).join('')}</div>` : ''}
