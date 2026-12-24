@@ -277,8 +277,9 @@ function capAuto() {
 const R = (subj, id) => (st.resp[subj] || {})[id];
 function setR(subj, id, v) { (st.resp[subj] = st.resp[subj] || {})[id] = v; guardar(); }
 function progTema(subj, t) {
-  const n = t.ex.length; let f = 0, p = 0, m = 0;
-  t.ex.forEach(e => { const r = R(subj, e.id); if (r && r.pts != null) { f++; p += r.pts; m += r.max; } });
+  const L = t.pratica ? t.pratica.map(i => ({ id: i })) : t.ex;
+  const n = L.length; let f = 0, p = 0, m = 0;
+  L.forEach(e => { const r = R(subj, e.id); if (r && r.pts != null) { f++; p += r.pts; m += r.max; } });
   return { n, f, pct: m ? p / m : null };
 }
 function verificarAutoEx(subj, temaId) {
@@ -426,7 +427,7 @@ function temaHTML(id, t, n) {
   <div class="tbody">${t.guia}
   ${t.conceitos && t.conceitos.length ? `<h4>Conceitos para decorar</h4><div class="conc">${t.conceitos.map(([a, b]) => `<div><b>${esc(a)}</b>${esc(b)}</div>`).join('')}</div>` : ''}
   ${(t.slides || []).length || (t.leituras || []).length ? `<h4>Materiais</h4><div class="links">${(t.slides || []).map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener"><span class="k">slides</span>${esc(l.t)}</a>`).join('')}${(t.leituras || []).map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener"><span class="k">${esc(l.tipo)}</span>${esc(l.t)}</a>`).join('')}</div>` : ''}
-  <div class="row" style="margin-top:14px"><button class="pri" data-treinotema="${id}:${t.id}">Praticar este tema (${t.ex.length})</button><button data-estudei="${t.id}">${feito ? 'Desmarcar «já estudei»' : 'Já estudei'}</button></div></div></details>`;
+  <div class="row" style="margin-top:14px"><button class="pri" data-treinotema="${id}:${t.id}">Praticar este tema (${(t.pratica || t.ex).length})</button><button data-estudei="${t.id}">${feito ? 'Desmarcar «já estudei»' : 'Já estudei'}</button></div></div></details>`;
 }
 
 /* ----- Análise ----- */
@@ -579,7 +580,7 @@ document.addEventListener('click', ev => {
   if (ds.sv) { const [s, v] = ds.sv.split(':'); subview[s] = v; render(); return; }
   if (ds.estudei) { const k = 'st:' + ds.estudei; st.done[k] = !st.done[k]; if (st.done[k]) { st.doneAt[k] = hoje(); const r = b.getBoundingClientRect(); festa(r.left, r.top); } guardar(); const open = ds.estudei; render(); const t = $('#tema_' + open); if (t) { t.open = true; t.scrollIntoView(); } return; }
   if (ds.abrirtema) { ev.preventDefault(); const [s] = [b.getAttribute('href').slice(1)]; subview[s] = 'guia'; location.hash = s; setTimeout(() => { const t = $('#tema_' + ds.abrirtema); if (t) { t.open = true; t.scrollIntoView(); } }, 50); return; }
-  if (ds.treinotema) { ev.preventDefault(); const [s, tid] = ds.treinotema.split(':'); const t = S[s].temas.find(x => x.id === tid); const ids = t.ex.map(e => e.id); const k = ids.findIndex(i => !R(s, i)); abrirRunner(t.titulo, s, ids, Math.max(0, k)); return; }
+  if (ds.treinotema) { ev.preventDefault(); const [s, tid] = ds.treinotema.split(':'); const t = S[s].temas.find(x => x.id === tid); const ids = t.pratica ? t.pratica.slice() : t.ex.map(e => e.id); const k = ids.findIndex(i => !R(s, i)); abrirRunner(t.titulo, s, ids, Math.max(0, k)); return; }
   if (ds.ant) { ev.preventDefault(); const [s, aid] = ds.ant.split(':'); const a = S[s].antigos.find(x => x.id === aid); abrirRunner(a.titulo, s, a.ex.map(e => typeof e === 'string' ? e : e.id)); return; }
   if (ds.dirigido) {
     const s = ds.dirigido, stt = stats(s), d = S[s];
