@@ -421,6 +421,22 @@ function fichaHTML(id) {
   return `<section class="card" style="--c:${d.cor};margin-bottom:14px"><h3>${esc(f.titulo)}</h3><p class="small" style="margin:0">${esc(f.intro)}</p><p class="small mute" style="margin:8px 0 0">As referências entre parênteses dizem onde está cada informação: Giddens (2013), caps. 1 e 3 e glossário; Mills (1959); Wieviorka (2010); slides das aulas, pela página do PDF.</p></section>` +
     f.respostas.map(r => { const t = d.temas.find(x => x.id === r.tema) || {}; return `<details class="tema ficha" style="--c:${t.cor || d.cor}"><summary><span class="tnum">${esc(r.n)}</span><div class="tt">${esc(r.pergunta)}<small>${esc(t.titulo || '')}</small></div></summary><div class="tbody">${r.html}<div class="row" style="margin-top:12px"><button class="pri" data-treinotema="${id}:${r.tema}">Treinar este tema</button></div></div></details>`; }).join('');
 }
+function fichaNav(b, ds) {
+  const w = b.closest('.fichaw'); if (!w) return;
+  let g = ds.fgrp, q = ds.fq;
+  if (ds.fir) { [g, q] = ds.fir.split('|'); }
+  if (g) {
+    w.querySelectorAll('.fsub button').forEach(x => x.setAttribute('aria-pressed', x.dataset.fgrp === g));
+    w.querySelectorAll('.fpan').forEach(x => { x.hidden = x.dataset.g !== g; });
+    if (!q) q = 'all';
+  }
+  const pan = w.querySelector('.fpan:not([hidden])'); if (!pan) return;
+  if (q) {
+    pan.querySelectorAll('.fqchips button').forEach(x => x.setAttribute('aria-pressed', x.dataset.fq === q));
+    pan.querySelectorAll('.fq').forEach(x => { x.hidden = q !== 'all' && x.dataset.q !== q; });
+  }
+  if (ds.fir || ds.fq) (ds.fir ? w.querySelector('.fsub') : pan).scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
 function temaHTML(id, t, n) {
   const p = progTema(id, t), feito = st.done['st:' + t.id];
   return `<details class="tema" id="tema_${t.id}" style="--c:${t.cor || S[id].cor}"><summary><span class="tnum">${n}</span><div class="tt">${esc(t.titulo)}<small>${esc(t.aula)} · ${hm(t.min)} de estudo · ${p.f}/${p.n} exercícios</small></div><span class="chip">${feito ? '✓ Estudado' : 'Por estudar'}</span></summary>
@@ -577,6 +593,7 @@ document.addEventListener('click', ev => {
   if (ds.copiar !== undefined) { copiarParaClaude(); return; }
   if (ds.off) { st.off[ds.off] = !st.off[ds.off]; guardar(); render(); return; }
   if (b.id === 'capauto') { st.cap = null; guardar(); render(); return; }
+  if (ds.fgrp || ds.fq || ds.fir) { fichaNav(b, ds); return; }
   if (ds.sv) { const [s, v] = ds.sv.split(':'); subview[s] = v; render(); return; }
   if (ds.estudei) { const k = 'st:' + ds.estudei; st.done[k] = !st.done[k]; if (st.done[k]) { st.doneAt[k] = hoje(); const r = b.getBoundingClientRect(); festa(r.left, r.top); } guardar(); const open = ds.estudei; render(); const t = $('#tema_' + open); if (t) { t.open = true; t.scrollIntoView(); } return; }
   if (ds.abrirtema) { ev.preventDefault(); const [s] = [b.getAttribute('href').slice(1)]; subview[s] = 'guia'; location.hash = s; setTimeout(() => { const t = $('#tema_' + ds.abrirtema); if (t) { t.open = true; t.scrollIntoView(); } }, 50); return; }
