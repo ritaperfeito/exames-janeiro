@@ -34,7 +34,9 @@ const exameOf = id => S[id].exames.find(x => x.principal);
 
 /* ===== Guardar ===== */
 let saveT = null;
+let ultimaGravacao = null, erroGravacao = null;
 function guardar() {
+  st._t = Date.now();
   try { localStorage.setItem(LKEY(), JSON.stringify(st)); } catch (e) {}
   if (SITE) { if (supa && uid) guardarSite(); return; }
   if (!db || !uid) { setSync('Guardado neste navegador'); return; }
@@ -63,8 +65,10 @@ function guardarSite() {
       const a1 = await supa.from('estado').upsert({ id: uid, dados: st, atualizado: agora });
       const a2 = await supa.from('ranking').upsert({ id: uid, nome, ...statsRank(), atualizado: agora });
       if (a1.error || a2.error) throw a1.error || a2.error;
+      ultimaGravacao = new Date(); erroGravacao = null;
       rankCache = null; setSync('Guardado na tua conta');
-    } catch (e) { setSync('Não consegui guardar na conta; fica neste navegador'); }
+    } catch (e) { erroGravacao = (e && e.message) || String(e); setSync('Não consegui guardar na conta; fica neste navegador'); }
+    if (rota === 'conta') render();
   }, 800);
 }
 async function entrarSite() {
@@ -103,8 +107,14 @@ async function acaoLogin(criar) {
 async function posLogin(user) {
   uid = user.id; nome = (user.user_metadata && user.user_metadata.nome) || user.email.split('@')[0];
   st = { done: {}, doneAt: {}, off: null, cap: null, datas: {}, resp: {}, papel: {} };
-  try { const l = localStorage.getItem(LKEY()); if (l) Object.assign(st, JSON.parse(l)); } catch (e) {}
-  try { const { data } = await supa.from('estado').select('dados').eq('id', uid).maybeSingle(); if (data && data.dados) Object.assign(st, data.dados); } catch (e) {}
+  let L = null, D = null;
+  try { const l = localStorage.getItem(LKEY()); if (l) L = JSON.parse(l); } catch (e) {}
+  try { const { data } = await supa.from('estado').select('dados').eq('id', uid).maybeSingle(); if (data && data.dados) D = data.dados; } catch (e) {}
+  // fica a versão mais recente; a escolha de cadeiras, uma vez confirmada, nunca se perde
+  const novo = (L && (!D || (L._t || 0) > (D._t || 0))) ? L : D;
+  if (novo) Object.assign(st, novo);
+  const comCad = [L, D].filter(x => x && x.cadeirasOk).sort((a, b) => (b._t || 0) - (a._t || 0))[0];
+  if (comCad) { st.cadeirasOk = true; if (Array.isArray(comCad.cadeiras)) st.cadeiras = comCad.cadeiras; }
   migrarDatas();
   if (!st.off) { st.off = {}; FOLGAS_BASE.forEach(d => st.off[d] = true); }
   if (!$('#sair')) $('.top .wrap').insertAdjacentHTML('beforeend', '<button id="sair" class="offbtn">Sair</button>');
@@ -203,7 +213,7 @@ async function iniciar() {
   carregarConta();
   window.claude?.use?.('sample')?.then(s => { sample = s; render(); if (run) vRun(); }).catch(() => {});
 }
-function lerRota() { const h = location.hash.replace('#', ''); rota = ['plano', ...ATIV(), 'analise', ...(SITE ? ['ranking'] : [])].includes(h) ? h : 'plano'; }
+function lerRota() { const h = location.hash.replace('#', ''); rota = ['plano', ...ATIV(), 'analise', ...(SITE ? ['ranking'] : []), 'conta'].includes(h) ? h : 'plano'; }
 
 /* ===== Tarefas e plano ===== */
 const minEx = e => e.tipo === 'mc' ? 2 : e.tipo === 'num' ? 4 : (e.pontos >= 4 ? 15 : 7);
@@ -290,7 +300,7 @@ function verificarAutoEx(subj, temaId) {
 
 /* ===== Render ===== */
 function tabs() {
-  const it = [['plano', 'Plano', 'todas'], ...ATIV().map(id => [id, S[id].curto, fmtC(dataPrincipal(id))]), ['analise', 'Análise', 'treino'], ...(SITE ? [['ranking', 'Ranking', 'todas']] : [])];
+  const it = [['plano', 'Plano', 'todas'], ...ATIV().map(id => [id, S[id].curto, fmtC(dataPrincipal(id))]), ['analise', 'Análise', 'treino'], ...(SITE ? [['ranking', 'Ranking', 'todas']] : []), ['conta', 'Definições', SITE ? 'a tua conta' : 'as tuas']];
   $('#tabs').innerHTML = it.map(([h, n, s]) => `<a href="#${h}" style="--c:${S[h]?.cor || 'var(--acc)'}" ${rota === h ? 'aria-current="page"' : ''}><b>${esc(n)}</b><span>${esc(s)}</span></a>`).join('');
 }
 function render() {
@@ -300,6 +310,7 @@ function render() {
   if (rota === 'plano') app.innerHTML = vPlano();
   else if (rota === 'analise') app.innerHTML = vAnalise();
   else if (rota === 'ranking') app.innerHTML = vRanking();
+  else if (rota === 'conta') app.innerHTML = vConta();
   else app.innerHTML = vCadeira(rota);
   math(app);
   if (rota !== ultimaRota) { window.scrollTo?.(0, 0); ultimaRota = rota; }
@@ -341,12 +352,11 @@ function vPlano() {
       ${conflito.map(([d, v]) => `<p class="small" style="margin:6px 0 0;color:var(--acc)"><b>Atenção:</b> ${v.map(i => esc(S[i].curto)).join(' e ')} têm 2.ª época no mesmo dia (${fmtC(d)}).</p>`).join('')}</div>
     </div></section>
   <section class="tiles">${ATIV().map(id => ({ id, d: dataPrincipal(id) })).sort((x, y) => x.d < y.d ? -1 : 1).map(x => `<a class="tile" href="#${x.id}" style="--c:${S[x.id].cor}"><span class="l">${fmt(x.d)} · ${esc(exameOf(x.id).peso)}</span><h3>${esc(S[x.id].curto)}</h3><span class="n">${Math.max(0, diff(h, x.d))}<span style="font-size:16px;font-weight:500"> dias</span></span>${ILUS[x.id]}</a>`).join('')}</section>`;
-  if (SITE && !st.cadeirasOk) html = `<section class="card" style="border:2px solid var(--acc);margin-bottom:18px"><h2 style="font-style:italic">Que exames vais fazer?</h2><p class="mute">Desmarca as cadeiras a que não vais. O plano, os separadores e o ritmo diário passam a contar só com as que ficarem. Podes mudar isto depois em «O teu ritmo».</p><div class="cadbox">${ORDEM.map(id => `<label class="cadchk" style="--c:${S[id].cor}"><input type="checkbox" data-cad="${id}" ${ATIV().includes(id) ? 'checked' : ''}> ${esc(S[id].nome)}</label>`).join('')}</div><div class="row" style="margin-top:12px"><button class="pri" id="cadok">Confirmar</button></div></section>` + html;
+  if (SITE && !st.cadeirasOk) html = `<section class="card" style="border:2px solid var(--acc);margin-bottom:18px"><h2 style="font-style:italic">Que exames vais fazer?</h2><p class="mute">Desmarca as cadeiras a que não vais. O plano, os separadores e o ritmo diário passam a contar só com as que ficarem. Só te pergunto isto uma vez; podes mudar depois em «Definições».</p><div class="cadbox">${ORDEM.map(id => `<label class="cadchk" style="--c:${S[id].cor}"><input type="checkbox" data-cad="${id}" ${ATIV().includes(id) ? 'checked' : ''}> ${esc(S[id].nome)}</label>`).join('')}</div><div class="row" style="margin-top:12px"><button class="pri" id="cadok">Confirmar</button></div></section>` + html;
   html += `<section class="card"><details class="cfg" ${avisos.length ? 'open' : ''}><summary>⚙ O teu ritmo: ${hm(cap)} por dia${avisos.length ? ' · há avisos' : ''}</summary>
     <div class="ctl" style="margin-top:10px">
       <div><label for="cap">Tempo de estudo por dia: <span id="capv">${hm(cap)}</span></label><input type="range" id="cap" min="45" max="300" step="15" value="${cap}"><div class="small mute">Mínimo para caber tudo: ${hm(auto)}. ${st.cap ? '<button class="offbtn" id="capauto">Voltar ao mínimo</button>' : 'Estás no mínimo.'}</div></div>
-      <div><label>As tuas cadeiras</label><div class="cadbox">${ORDEM.map(id => `<label class="cadchk" style="--c:${S[id].cor}"><input type="checkbox" data-cad="${id}" ${ATIV().includes(id) ? 'checked' : ''}> ${esc(S[id].nome)}</label>`).join('')}</div></div>
-      <div><label>Datas dos exames (1.ª época)</label>${ATIV().map(id => `<div class="row" style="margin:4px 0"><span class="chip" style="--c:${S[id].cor};min-width:130px"><span class="dot"></span>${esc(S[id].curto)}</span><input type="date" data-data="${id}" value="${dataPrincipal(id)}" style="width:auto;flex:1"></div>`).join('')}</div>
+      <div class="small mute">As cadeiras que vais fazer, as datas dos exames e o teu nome estão em <a href="#conta">Definições</a>.</div>
     </div>
     <p class="small mute" style="margin:10px 0 0">Nos dias de exame conto metade do tempo. 24, 25 e 31 de dezembro e 1 de janeiro começam como folga; carrega em «Folga» ou «Estudar» em qualquer dia para mudar.</p></details>
     ${avisos.map(a => `<div class="warn">Com ${hm(cap)} por dia não chega para <b>${esc(S[a.id].nome)}</b>: ficam ${hm(a.falta)} por encaixar antes de ${fmtC(dataPrincipal(a.id))}. Aumenta o tempo diário ou tira uma folga.</div>`).join('')}
@@ -420,6 +430,26 @@ function fichaHTML(id) {
   const d = S[id], f = d.ficha;
   return `<section class="card" style="--c:${d.cor};margin-bottom:14px"><h3>${esc(f.titulo)}</h3><p class="small" style="margin:0">${esc(f.intro)}</p><p class="small mute" style="margin:8px 0 0">As referências entre parênteses dizem onde está cada informação: Giddens (2013), caps. 1 e 3 e glossário; Mills (1959); Wieviorka (2010); slides das aulas, pela página do PDF.</p></section>` +
     f.respostas.map(r => { const t = d.temas.find(x => x.id === r.tema) || {}; return `<details class="tema ficha" style="--c:${t.cor || d.cor}"><summary><span class="tnum">${esc(r.n)}</span><div class="tt">${esc(r.pergunta)}<small>${esc(t.titulo || '')}</small></div></summary><div class="tbody">${r.html}<div class="row" style="margin-top:12px"><button class="pri" data-treinotema="${id}:${r.tema}">Treinar este tema</button></div></div></details>`; }).join('');
+}
+function vConta() {
+  const cap = st.cap || capAuto();
+  const estado = !SITE ? 'O teu progresso fica guardado neste navegador e na tua conta Claude.' : erroGravacao ? `<span style="color:var(--acc)">Não consegui guardar na conta (${esc(erroGravacao)}). O progresso fica neste navegador até voltar a ligar.</span>` : ultimaGravacao ? `Guardado na tua conta às ${ultimaGravacao.toLocaleTimeString('pt-PT', { hour: '2-digit', minute: '2-digit' })}.` : 'Sincronizado com a tua conta.';
+  return `<h1>Definições</h1><p class="mute">Tudo o que é teu e podes mudar quando quiseres. As alterações ficam guardadas logo.</p>
+  ${SITE ? `<section class="card" style="margin-bottom:14px"><h2>Conta</h2><div class="ctl" style="display:grid;gap:12px">
+    <div><label for="cnome">Nome (aparece no ranking)</label><div class="row"><input id="cnome" type="text" maxlength="30" value="${esc(nome)}" style="flex:1"><button class="pri" id="gnome">Guardar nome</button></div><p class="small" id="cnomemsg"></p></div>
+    <p class="small mute" style="margin:0">${estado}</p>
+    <div><button class="offbtn" id="sair2">Sair da conta</button></div></div></section>` : `<section class="card" style="margin-bottom:14px"><h2>Gravação</h2><p class="small mute" style="margin:0">${estado}</p></section>`}
+  <section class="card" style="margin-bottom:14px"><h2>Que exames vais fazer</h2><p class="small mute">O plano, os separadores e o tempo por dia contam só com as cadeiras marcadas.</p><div class="cadbox">${ORDEM.map(id => `<label class="cadchk" style="--c:${S[id].cor}"><input type="checkbox" data-cad="${id}" ${ATIV().includes(id) ? 'checked' : ''}> ${esc(S[id].nome)}</label>`).join('')}</div></section>
+  <section class="card" style="margin-bottom:14px"><h2>Datas dos exames</h2><p class="small mute">1.ª época. Se alguma data mudar, corrige-a aqui e o plano reorganiza-se.</p>${ATIV().map(id => `<div class="row" style="margin:6px 0"><span class="chip" style="--c:${S[id].cor};min-width:130px"><span class="dot"></span>${esc(S[id].curto)}</span><input type="date" data-data="${id}" value="${dataPrincipal(id)}" style="width:auto;flex:1"></div>`).join('')}</section>
+  <section class="card" style="margin-bottom:14px"><h2>Ritmo de estudo</h2><div class="ctl"><div><label for="cap">Tempo de estudo por dia: <span id="capv">${hm(cap)}</span></label><input type="range" id="cap" min="45" max="300" step="15" value="${cap}"><div class="small mute">Mínimo para caber tudo: ${hm(capAuto())}. ${st.cap ? '<button class="offbtn" id="capauto">Voltar ao mínimo</button>' : 'Estás no mínimo.'}</div></div></div>
+    <p class="small mute" style="margin:10px 0 0">Folgas: ${Object.keys(st.off || {}).filter(d => st.off[d]).sort().map(d => fmtC(d)).join(', ') || 'nenhuma'}. Mudam-se no Plano, com o botão «Folga» ou «Estudar» de cada dia.</p></section>`;
+}
+async function guardarNome() {
+  const n = ($('#cnome').value || '').trim(), m = $('#cnomemsg');
+  if (!n) { m.textContent = 'Escreve um nome.'; return; }
+  m.textContent = 'A guardar…';
+  try { const { error } = await supa.auth.updateUser({ data: { nome: n } }); if (error) throw error; nome = n; guardarSite(); m.textContent = 'Nome guardado.'; }
+  catch (e) { m.textContent = 'Não consegui guardar o nome: ' + ((e && e.message) || e); }
 }
 function fichaNav(b, ds) {
   const w = b.closest('.fichaw'); if (!w) return;
@@ -587,8 +617,10 @@ document.addEventListener('click', ev => {
   const ds = b.dataset;
   if (b.id === 'lentrar') { acaoLogin(false); return; }
   if (b.id === 'lcriar') { acaoLogin(true); return; }
+  if (b.id === 'sair2') { supa.auth.signOut().then(() => location.reload()); return; }
   if (b.id === 'sair') { supa.auth.signOut().then(() => location.reload()); return; }
   if (b.id === 'cadok') { st.cadeirasOk = true; if (!Array.isArray(st.cadeiras)) st.cadeiras = ATIV(); guardar(); render(); return; }
+  if (b.id === 'gnome') { guardarNome(); return; }
   if (b.id === 'rankrefresh') { rankCache = null; render(); return; }
   if (ds.copiar !== undefined) { copiarParaClaude(); return; }
   if (ds.off) { st.off[ds.off] = !st.off[ds.off]; guardar(); render(); return; }
