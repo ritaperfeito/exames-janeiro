@@ -279,8 +279,8 @@ function agendar(cap) {
   return { dias, plano, avisos };
 }
 function capAuto() {
-  for (let c = 60; c <= 300; c += 5) if (!agendar(c).avisos.length) return c;
-  return 300;
+  for (let c = 60; c <= 720; c += 5) if (!agendar(c).avisos.length) return c;
+  return 720;
 }
 
 /* ===== Respostas ===== */
@@ -355,7 +355,7 @@ function vPlano() {
   if (SITE && !st.cadeirasOk) html = `<section class="card" style="border:2px solid var(--acc);margin-bottom:18px"><h2 style="font-style:italic">Que exames vais fazer?</h2><p class="mute">Desmarca as cadeiras a que não vais. O plano, os separadores e o ritmo diário passam a contar só com as que ficarem. Só te pergunto isto uma vez; podes mudar depois em «Definições».</p><div class="cadbox">${ORDEM.map(id => `<label class="cadchk" style="--c:${S[id].cor}"><input type="checkbox" data-cad="${id}" ${ATIV().includes(id) ? 'checked' : ''}> ${esc(S[id].nome)}</label>`).join('')}</div><div class="row" style="margin-top:12px"><button class="pri" id="cadok">Confirmar</button></div></section>` + html;
   html += `<section class="card"><details class="cfg" ${avisos.length ? 'open' : ''}><summary>⚙ O teu ritmo: ${hm(cap)} por dia${avisos.length ? ' · há avisos' : ''}</summary>
     <div class="ctl" style="margin-top:10px">
-      <div><label for="cap">Tempo de estudo por dia: <span id="capv">${hm(cap)}</span></label><input type="range" id="cap" min="45" max="300" step="15" value="${cap}"><div class="small mute">Mínimo para caber tudo: ${hm(auto)}. ${st.cap ? '<button class="offbtn" id="capauto">Voltar ao mínimo</button>' : 'Estás no mínimo.'}</div></div>
+      <div><label for="cap">Tempo de estudo por dia: <span id="capv">${hm(cap)}</span></label><input type="range" id="cap" min="45" max="720" step="15" value="${cap}"><div class="small mute">Mínimo para caber tudo: ${hm(auto)}. ${st.cap ? '<button class="offbtn" id="capauto">Voltar ao mínimo</button>' : 'Estás no mínimo.'}</div></div>
       <div class="small mute">As cadeiras que vais fazer, as datas dos exames e o teu nome estão em <a href="#conta">Definições</a>.</div>
     </div>
     <p class="small mute" style="margin:10px 0 0">Nos dias de exame conto metade do tempo. 24, 25 e 31 de dezembro e 1 de janeiro começam como folga; carrega em «Folga» ou «Estudar» em qualquer dia para mudar.</p></details>
@@ -441,7 +441,7 @@ function vConta() {
     <div><button class="offbtn" id="sair2">Sair da conta</button></div></div></section>` : `<section class="card" style="margin-bottom:14px"><h2>Gravação</h2><p class="small mute" style="margin:0">${estado}</p></section>`}
   <section class="card" style="margin-bottom:14px"><h2>Que exames vais fazer</h2><p class="small mute">O plano, os separadores e o tempo por dia contam só com as cadeiras marcadas.</p><div class="cadbox">${ORDEM.map(id => `<label class="cadchk" style="--c:${S[id].cor}"><input type="checkbox" data-cad="${id}" ${ATIV().includes(id) ? 'checked' : ''}> ${esc(S[id].nome)}</label>`).join('')}</div></section>
   <section class="card" style="margin-bottom:14px"><h2>Datas dos exames</h2><p class="small mute">1.ª época. Se alguma data mudar, corrige-a aqui e o plano reorganiza-se.</p>${ATIV().map(id => `<div class="row" style="margin:6px 0"><span class="chip" style="--c:${S[id].cor};min-width:130px"><span class="dot"></span>${esc(S[id].curto)}</span><input type="date" data-data="${id}" value="${dataPrincipal(id)}" style="width:auto;flex:1"></div>`).join('')}</section>
-  <section class="card" style="margin-bottom:14px"><h2>Ritmo de estudo</h2><div class="ctl"><div><label for="cap">Tempo de estudo por dia: <span id="capv">${hm(cap)}</span></label><input type="range" id="cap" min="45" max="300" step="15" value="${cap}"><div class="small mute">Mínimo para caber tudo: ${hm(capAuto())}. ${st.cap ? '<button class="offbtn" id="capauto">Voltar ao mínimo</button>' : 'Estás no mínimo.'}</div></div></div>
+  <section class="card" style="margin-bottom:14px"><h2>Ritmo de estudo</h2><div class="ctl"><div><label for="cap">Tempo de estudo por dia: <span id="capv">${hm(cap)}</span></label><input type="range" id="cap" min="45" max="720" step="15" value="${cap}"><div class="small mute">Mínimo para caber tudo: ${hm(capAuto())}. ${st.cap ? '<button class="offbtn" id="capauto">Voltar ao mínimo</button>' : 'Estás no mínimo.'}</div></div></div>
     <p class="small mute" style="margin:10px 0 0">Folgas: ${Object.keys(st.off || {}).filter(d => st.off[d]).sort().map(d => fmtC(d)).join(', ') || 'nenhuma'}. Mudam-se no Plano, com o botão «Folga» ou «Estudar» de cada dia.</p></section>`;
 }
 async function guardarNome() {
